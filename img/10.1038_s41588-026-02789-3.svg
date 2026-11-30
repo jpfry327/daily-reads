@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">Suicidality GWAS: from variants to brain cells</text>
+<g font-size="13" fill="#2B3138" text-anchor="middle">
+<rect x="20" y="70" width="130" height="34" rx="17" fill="#fff" stroke="#1E5FA8" stroke-width="2"/><text x="85" y="92">Ideation</text>
+<rect x="20" y="116" width="130" height="34" rx="17" fill="#fff" stroke="#1E5FA8" stroke-width="2"/><text x="85" y="138">Attempt</text>
+<rect x="20" y="162" width="130" height="34" rx="17" fill="#fff" stroke="#1E5FA8" stroke-width="2"/><text x="85" y="184">Death</text>
+<rect x="20" y="208" width="130" height="34" rx="17" fill="#fff" stroke="#1E5FA8" stroke-width="2"/><text x="85" y="230">Behaviour</text>
+<text x="85" y="268" fill="#8A949E">54 cohorts</text>
+<text x="85" y="286" fill="#8A949E">multi-ancestry</text>
+</g>
+<g stroke="#8A949E" stroke-width="2" fill="none"><path d="M152 87 L205 150"/><path d="M152 133 L205 160"/><path d="M152 179 L205 170"/><path d="M152 225 L205 180"/></g>
+<rect x="205" y="115" width="130" height="100" rx="10" fill="#EAF1FA" stroke="#1E5FA8" stroke-width="2"/>
+<text x="270" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#1E5FA8">Meta-analysis</text>
+<g fill="#C8323F"><circle cx="232" cy="190" r="3"/><circle cx="256" cy="176" r="3"/><circle cx="282" cy="184" r="3"/><circle cx="306" cy="170" r="3"/></g>
+<g fill="#8A949E"><circle cx="225" cy="200" r="2.5"/><circle cx="245" cy="198" r="2.5"/><circle cx="268" cy="200" r="2.5"/><circle cx="292" cy="199" r="2.5"/><circle cx="315" cy="200" r="2.5"/></g>
+<line x1="218" y1="168" x2="322" y2="168" stroke="#C8323F" stroke-dasharray="4 3"/>
+<path d="M337 165 L372 165" stroke="#8A949E" stroke-width="2"/><path d="M366 159 L374 165 L366 171" fill="none" stroke="#8A949E" stroke-width="2"/>
+<g text-anchor="middle" font-size="13" fill="#2B3138">
+<rect x="376" y="75" width="110" height="46" rx="8" fill="#fff" stroke="#C8323F" stroke-width="2"/><text x="431" y="96" font-weight="700" fill="#C8323F">77 loci</text><text x="431" y="113">59 new</text>
+<rect x="376" y="142" width="110" height="46" rx="8" fill="#fff" stroke="#D98A00" stroke-width="2"/><text x="431" y="162" font-weight="700" fill="#D98A00">Fine-mapping</text><text x="431" y="180">20 credible genes</text>
+<rect x="376" y="209" width="110" height="46" rx="8" fill="#fff" stroke="#3C9A2E" stroke-width="2"/><text x="431" y="229" font-weight="700" fill="#3C9A2E">Enrichment</text><text x="431" y="247">pathways, cells</text>
+</g>
+<g stroke="#8A949E" stroke-width="2"><path d="M431 123 L431 140"/><path d="M431 190 L431 207"/></g>
+<path d="M488 232 L498 232" stroke="#8A949E" stroke-width="2"/>
+<g font-size="13" fill="#2B3138">
+<rect x="500" y="190" width="134" height="28" rx="6" fill="#EAF5E8" stroke="#3C9A2E"/><text x="567" y="209" text-anchor="middle">Synaptic pathways</text>
+<rect x="500" y="224" width="134" height="28" rx="6" fill="#EAF5E8" stroke="#3C9A2E"/><text x="567" y="243" text-anchor="middle">Amygdala</text>
+<rect x="500" y="258" width="134" height="28" rx="6" fill="#EAF5E8" stroke="#3C9A2E"/><text x="567" y="277" text-anchor="middle">Medium spiny</text>
+<rect x="500" y="292" width="134" height="28" rx="6" fill="#EAF5E8" stroke="#3C9A2E"/><text x="567" y="311" text-anchor="middle">Hippocampal CA1-3</text>
+</g>
+<text x="320" y="372" text-anchor="middle" font-size="13" fill="#8A949E">Schematic of the study design and findings; no effect sizes implied</text>
+</svg>

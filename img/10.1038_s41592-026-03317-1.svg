@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">Finding the best FFPE staining recipe</text>
+<text x="190" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#2B3138">Antibody staining</text>
+<text x="132" y="86" text-anchor="middle" font-size="13" fill="#2B3138">Other</text>
+<text x="248" y="86" text-anchor="middle" font-size="13" fill="#2B3138">Overnight 4 °C</text>
+<text x="52" y="124" text-anchor="middle" font-size="13" fill="#2B3138">Other</text>
+<text x="52" y="204" text-anchor="middle" font-size="13" fill="#2B3138">Tris-EDTA</text>
+<text x="20" y="260" font-size="13" font-weight="700" fill="#2B3138">Antigen retrieval</text>
+<g stroke="#8A949E" stroke-width="2">
+<rect x="90" y="96" width="84" height="64" rx="6" fill="#F4F6F8"/>
+<rect x="206" y="96" width="84" height="64" rx="6" fill="#F4F6F8"/>
+<rect x="90" y="176" width="84" height="64" rx="6" fill="#F4F6F8"/>
+</g>
+<rect x="206" y="176" width="84" height="64" rx="6" fill="#EAF5E8" stroke="#3C9A2E" stroke-width="3"/>
+<text x="248" y="213" text-anchor="middle" font-size="13" font-weight="700" fill="#3C9A2E">Best</text>
+<g fill="#C8323F"><circle cx="110" cy="116" r="3"/><circle cx="150" cy="140" r="3"/><circle cx="226" cy="120" r="3"/><circle cx="270" cy="146" r="3"/><circle cx="116" cy="200" r="3"/><circle cx="156" cy="224" r="3"/></g>
+<text x="190" y="282" text-anchor="middle" font-size="13" fill="#C8323F">red dot = marker failure</text>
+<text x="190" y="304" text-anchor="middle" font-size="13" fill="#8A949E">24 conditions compared</text>
+<path d="M312 168 L350 168" stroke="#8A949E" stroke-width="2"/><path d="M344 162 L352 168 L344 174" fill="none" stroke="#8A949E" stroke-width="2"/>
+<rect x="362" y="70" width="258" height="44" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="491" y="97" text-anchor="middle" font-size="13" fill="#2B3138">27-marker immune panel</text>
+<rect x="362" y="130" width="258" height="44" rx="8" fill="#fff" stroke="#D98A00" stroke-width="2"/>
+<text x="491" y="152" text-anchor="middle" font-size="13" fill="#2B3138">Signal, variability,</text><text x="491" y="168" text-anchor="middle" font-size="13" fill="#2B3138">marker failure ranked</text>
+<rect x="362" y="190" width="258" height="44" rx="8" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="491" y="217" text-anchor="middle" font-size="13" fill="#2B3138">Validated across labs</text>
+<g fill="none" stroke="#3C9A2E" stroke-width="2"><rect x="380" y="262" width="62" height="40" rx="5"/><rect x="460" y="262" width="62" height="40" rx="5"/><rect x="540" y="262" width="62" height="40" rx="5"/></g>
+<g font-size="13" fill="#2B3138" text-anchor="middle"><text x="411" y="287">Platform</text><text x="491" y="287">Platform</text><text x="571" y="287">Platform</text></g>
+<path d="M491 236 L491 260" stroke="#8A949E" stroke-width="2"/>
+<text x="320" y="372" text-anchor="middle" font-size="13" fill="#8A949E">Schematic of the benchmark design; no scores implied</text>
+</svg>

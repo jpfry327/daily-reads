@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">Pooled prime-editing protein tagging</text>
+<text x="20" y="66" font-size="13" font-weight="700" fill="#1E5FA8">1  Edit endogenous gene</text>
+<rect x="20" y="78" width="250" height="14" rx="3" fill="#8A949E"/>
+<rect x="120" y="74" width="46" height="22" rx="3" fill="#3C9A2E"/>
+<text x="143" y="90" text-anchor="middle" font-size="13" fill="#fff">tag</text>
+<text x="60" y="114" font-size="13" fill="#2B3138">gene</text>
+<path d="M143 122 L143 150" stroke="#C8323F" stroke-width="2"/><path d="M137 144 L143 152 L149 144" fill="none" stroke="#C8323F" stroke-width="2"/>
+<path d="M30 160 Q90 140 143 152" fill="none" stroke="#D98A00" stroke-width="3"/>
+<text x="30" y="182" font-size="13" fill="#D98A00">pegRNA library</text>
+<text x="30" y="200" font-size="13" fill="#2B3138">17,280 pegRNAs</text>
+<rect x="290" y="62" width="330" height="136" rx="10" fill="#F4F6F8" stroke="#8A949E"/>
+<text x="305" y="84" font-size="13" font-weight="700" fill="#1E5FA8">2  Predict efficiency</text>
+<text x="305" y="106" font-size="13" fill="#2B3138">Model of tagging efficiency</text>
+<text x="305" y="126" font-size="13" fill="#2B3138">narrows pegRNA search space</text>
+<g fill="#D98A00" fill-opacity="1"><rect x="305" y="142" width="40" height="40" rx="3"/><rect x="351" y="142" width="40" height="40" rx="3"/><rect x="397" y="142" width="40" height="40" rx="3"/></g>
+<text x="460" y="168" font-size="13" fill="#2B3138">60 proteins tagged</text>
+<text x="20" y="236" font-size="13" font-weight="700" fill="#1E5FA8">3  Read out in pooled cells</text>
+<g>
+<ellipse cx="150" cy="310" rx="120" ry="62" fill="#fff" stroke="#2B3138" stroke-width="2"/>
+<circle cx="120" cy="300" r="26" fill="#EAF1FA" stroke="#1E5FA8" stroke-width="2"/><circle cx="120" cy="296" r="9" fill="#1E5FA8"/>
+<ellipse cx="205" cy="330" rx="22" ry="11" fill="#fff" stroke="#C8323F" stroke-width="2"/>
+<circle cx="120" cy="296" r="9" fill="#3C9A2E" opacity="0.8"/>
+<g fill="#3C9A2E"><circle cx="186" cy="288" r="3"/><circle cx="198" cy="296" r="3"/><circle cx="210" cy="286" r="3"/><circle cx="222" cy="298" r="3"/></g>
+</g>
+<text x="150" y="388" text-anchor="middle" font-size="13" fill="#2B3138">tagged proteins glow</text>
+<path d="M285 310 L335 310" stroke="#8A949E" stroke-width="2"/><path d="M329 304 L337 310 L329 316" fill="none" stroke="#8A949E" stroke-width="2"/>
+<rect x="345" y="262" width="275" height="46" rx="8" fill="#fff" stroke="#D98A00" stroke-width="2"/>
+<text x="482" y="291" text-anchor="middle" font-size="13" fill="#2B3138">In situ pegRNA sequencing</text>
+<rect x="345" y="322" width="275" height="46" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="482" y="351" text-anchor="middle" font-size="13" fill="#2B3138">Deep-learning image analysis</text>
+<path d="M482 310 L482 322" stroke="#8A949E" stroke-width="2"/>
+<text x="482" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#3C9A2E">Localisation map</text>
+</svg>
