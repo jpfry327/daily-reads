@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">TRACE: RNA-modifying enzymes as recorders</text>
+<!-- screen funnel -->
+<rect x="20" y="52" width="190" height="44" rx="8" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<text x="115" y="72" text-anchor="middle" font-size="13" fill="#2B3138">About 50 enzymes screened</text>
+<text x="115" y="88" text-anchor="middle" font-size="13" fill="#8A949E">8 modification classes</text>
+<path d="M115 98 L115 124" stroke="#2B3138" stroke-width="2.5" fill="none"/><path d="M108 117 L115 126 L122 117" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<rect x="20" y="128" width="190" height="44" rx="8" fill="#EAF5E8" stroke="#3C9A2E" stroke-width="2.5"/>
+<text x="115" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="#3C9A2E">Robust in mammalian cells</text>
+<text x="115" y="164" text-anchor="middle" font-size="13" fill="#2B3138">TRACE pipeline picks them</text>
+<!-- RNA with two protein-enzyme fusions -->
+<path d="M250 250 C300 220 340 280 390 250 C440 220 480 280 540 250 C570 235 590 245 616 250" stroke="#2B3138" stroke-width="3" fill="none"/>
+<text x="432" y="318" text-anchor="middle" font-size="13" fill="#8A949E">Target RNA</text>
+<!-- protein A + enzyme (blue) -->
+<ellipse cx="320" cy="176" rx="38" ry="22" fill="#EAF1FA" stroke="#1E5FA8" stroke-width="2.5"/>
+<text x="320" y="181" text-anchor="middle" font-size="13" fill="#2B3138">Protein A</text>
+<rect x="296" y="108" width="48" height="30" rx="6" fill="#1E5FA8"/>
+<text x="320" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">RME 1</text>
+<path d="M320 138 L320 154" stroke="#1E5FA8" stroke-width="2.5" fill="none"/>
+<path d="M326 198 L344 238" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+<!-- protein B + enzyme (orange) -->
+<ellipse cx="520" cy="176" rx="38" ry="22" fill="#FFF4DC" stroke="#D98A00" stroke-width="2.5"/>
+<text x="520" y="181" text-anchor="middle" font-size="13" fill="#2B3138">Protein B</text>
+<rect x="496" y="108" width="48" height="30" rx="6" fill="#D98A00"/>
+<text x="520" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">RME 2</text>
+<path d="M520 138 L520 154" stroke="#D98A00" stroke-width="2.5" fill="none"/>
+<path d="M514 198 L506 238" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+<!-- marks on RNA -->
+<circle cx="344" cy="258" r="8" fill="#1E5FA8"/><circle cx="364" cy="262" r="8" fill="#1E5FA8"/>
+<circle cx="494" cy="256" r="8" fill="#D98A00"/><circle cx="514" cy="258" r="8" fill="#D98A00"/>
+<text x="354" y="296" text-anchor="middle" font-size="13" fill="#1E5FA8">Mark type 1</text>
+<text x="504" y="296" text-anchor="middle" font-size="13" fill="#D98A00">Mark type 2</text>
+<!-- readout -->
+<rect x="20" y="340" width="600" height="46" rx="8" fill="#F4F6F8" stroke="#8A949E" stroke-width="1.5"/>
+<text x="320" y="360" text-anchor="middle" font-size="13" fill="#2B3138">Read-out: RNA localization and RNA-protein contacts,</text>
+<text x="320" y="377" text-anchor="middle" font-size="13" fill="#2B3138">multiplexed in one experiment, at single-molecule resolution</text>
+</svg>

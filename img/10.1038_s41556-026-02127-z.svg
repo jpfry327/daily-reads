@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">MultiChat: signals traced into target genes</text>
+<!-- three cells -->
+<ellipse cx="90" cy="120" rx="52" ry="40" fill="#EAF1FA" stroke="#1E5FA8" stroke-width="2.5"/>
+<text x="90" y="116" text-anchor="middle" font-size="13" font-weight="700" fill="#1E5FA8">Sender</text>
+<text x="90" y="134" text-anchor="middle" font-size="13" fill="#2B3138">cell</text>
+<ellipse cx="320" cy="120" rx="52" ry="40" fill="#FFF4DC" stroke="#D98A00" stroke-width="2.5"/>
+<text x="320" y="116" text-anchor="middle" font-size="13" font-weight="700" fill="#D98A00">Relay</text>
+<text x="320" y="134" text-anchor="middle" font-size="13" fill="#2B3138">cell</text>
+<ellipse cx="550" cy="120" rx="52" ry="40" fill="#EAF5E8" stroke="#3C9A2E" stroke-width="2.5"/>
+<text x="550" y="116" text-anchor="middle" font-size="13" font-weight="700" fill="#3C9A2E">Distant</text>
+<text x="550" y="134" text-anchor="middle" font-size="13" fill="#2B3138">receiver</text>
+<!-- hop arrows -->
+<path d="M146 120 L262 120" stroke="#1E5FA8" stroke-width="3" fill="none"/><path d="M254 112 L264 120 L254 128" stroke="#1E5FA8" stroke-width="3" fill="none"/>
+<path d="M376 120 L492 120" stroke="#D98A00" stroke-width="3" fill="none"/><path d="M484 112 L494 120 L484 128" stroke="#D98A00" stroke-width="3" fill="none"/>
+<text x="204" y="104" text-anchor="middle" font-size="13" fill="#2B3138">Hop 1</text>
+<text x="434" y="104" text-anchor="middle" font-size="13" fill="#2B3138">Hop 2</text>
+<text x="320" y="190" text-anchor="middle" font-size="13" fill="#8A949E">Two-hop cascades relay signals over distance</text>
+<!-- zoom into receiver -->
+<path d="M520 160 L420 214" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<path d="M580 160 L600 214" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<rect x="30" y="214" width="600" height="160" rx="10" fill="#F4F6F8" stroke="#8A949E" stroke-width="1.5"/>
+<text x="46" y="238" font-size="13" font-weight="700" fill="#2B3138">Inside the receiver: ligand to target gene</text>
+<!-- ligand receptor -->
+<circle cx="70" cy="290" r="9" fill="#1E5FA8"/>
+<text x="70" y="318" text-anchor="middle" font-size="13" fill="#2B3138">Ligand</text>
+<rect x="116" y="272" width="26" height="36" rx="5" fill="#fff" stroke="#3C9A2E" stroke-width="2.5"/>
+<text x="129" y="328" text-anchor="middle" font-size="13" fill="#2B3138">Receptor</text>
+<path d="M82 290 L112 290" stroke="#1E5FA8" stroke-width="2.5" fill="none"/>
+<path d="M148 290 L208 290" stroke="#2B3138" stroke-width="2.5" fill="none"/><path d="M200 283 L210 290 L200 297" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<rect x="214" y="268" width="116" height="44" rx="8" fill="#fff" stroke="#D98A00" stroke-width="2.5"/>
+<text x="272" y="287" text-anchor="middle" font-size="13" fill="#2B3138">Transcription</text><text x="272" y="303" text-anchor="middle" font-size="13" fill="#2B3138">factor</text>
+<path d="M334 290 L384 290" stroke="#2B3138" stroke-width="2.5" fill="none"/><path d="M377 283 L386 290 L377 297" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<rect x="390" y="270" width="92" height="40" rx="8" fill="#fff" stroke="#C8323F" stroke-width="2.5"/>
+<text x="436" y="295" text-anchor="middle" font-size="13" fill="#2B3138">Target gene</text>
+<!-- multiomic inputs -->
+<rect x="500" y="256" width="116" height="30" rx="6" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="558" y="276" text-anchor="middle" font-size="13" fill="#2B3138">RNA expression</text>
+<rect x="500" y="296" width="116" height="30" rx="6" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="558" y="316" text-anchor="middle" font-size="13" fill="#2B3138">Chromatin access.</text>
+<text x="558" y="346" text-anchor="middle" font-size="13" fill="#8A949E">Multiomic input</text>
+<text x="268" y="352" text-anchor="middle" font-size="13" fill="#8A949E">Regulatory potential links the steps</text>
+</svg>
