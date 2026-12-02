@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">EAC brain metastases: ERBB2 and immunity</text>
+<ellipse cx="96" cy="100" rx="64" ry="42" fill="#F4F6F8" stroke="#8A949E" stroke-width="2.5"/>
+<circle cx="96" cy="100" r="15" fill="#C8323F"/>
+<text x="96" y="164" text-anchor="middle" font-size="13" fill="#2B3138">Truncal ERBB2 amplification</text>
+<text x="96" y="182" text-anchor="middle" font-size="13" fill="#8A949E">monoclonal seeding</text>
+<rect x="190" y="56" width="214" height="128" rx="10" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="297" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#3C9A2E">Chromosomal ERBB2 amp</text>
+<rect x="210" y="98" width="174" height="14" rx="7" fill="#8A949E"/>
+<rect x="268" y="94" width="30" height="22" rx="3" fill="#3C9A2E"/><rect x="302" y="94" width="30" height="22" rx="3" fill="#3C9A2E"/>
+<text x="297" y="146" text-anchor="middle" font-size="13" fill="#2B3138">Favorable outcome</text>
+<text x="297" y="168" text-anchor="middle" font-size="13" fill="#8A949E">copies stay on chromosome</text>
+<rect x="416" y="56" width="204" height="128" rx="10" fill="#fff" stroke="#C8323F" stroke-width="2"/>
+<text x="518" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#C8323F">Extrachromosomal amp</text>
+<rect x="436" y="98" width="164" height="14" rx="7" fill="#8A949E"/>
+<circle cx="470" cy="132" r="9" fill="none" stroke="#C8323F" stroke-width="3"/><circle cx="518" cy="128" r="9" fill="none" stroke="#C8323F" stroke-width="3"/><circle cx="566" cy="134" r="9" fill="none" stroke="#C8323F" stroke-width="3"/>
+<text x="518" y="168" text-anchor="middle" font-size="13" fill="#2B3138">Less favorable outcome</text>
+<rect x="24" y="204" width="292" height="176" rx="10" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<text x="170" y="226" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">Short-term survivors</text>
+<circle cx="170" cy="296" r="36" fill="#C8323F"/>
+<g fill="#3C9A2E"><circle cx="60" cy="256" r="8"/><circle cx="270" cy="338" r="8"/><circle cx="88" cy="340" r="8"/></g>
+<text x="170" y="362" text-anchor="middle" font-size="13" fill="#2B3138">CD8 T cells scarce</text>
+<rect x="324" y="204" width="292" height="176" rx="10" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="470" y="226" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">Long-term survivors</text>
+<circle cx="470" cy="296" r="36" fill="#C8323F"/>
+<g fill="#3C9A2E"><circle cx="420" cy="258" r="8"/><circle cx="446" cy="248" r="8"/><circle cx="478" cy="246" r="8"/><circle cx="510" cy="252" r="8"/><circle cx="526" cy="276" r="8"/><circle cx="530" cy="310" r="8"/><circle cx="508" cy="336" r="8"/><circle cx="474" cy="344" r="8"/><circle cx="438" cy="336" r="8"/><circle cx="414" cy="306" r="8"/></g>
+<text x="470" y="368" text-anchor="middle" font-size="13" fill="#2B3138">T cell-infiltrated niches kept</text>
+</svg>

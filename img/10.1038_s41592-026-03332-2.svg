@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">LUNA: restoring tissue layout</text>
+<rect x="24" y="70" width="170" height="130" rx="10" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<circle cx="52" cy="104" r="7" fill="#1E5FA8"/><circle cx="118" cy="92" r="7" fill="#3C9A2E"/><circle cx="160" cy="120" r="7" fill="#D98A00"/>
+<circle cx="82" cy="140" r="7" fill="#C8323F"/><circle cx="140" cy="168" r="7" fill="#1E5FA8"/><circle cx="48" cy="174" r="7" fill="#3C9A2E"/>
+<circle cx="104" cy="118" r="7" fill="#D98A00"/><circle cx="170" cy="86" r="7" fill="#C8323F"/><circle cx="112" cy="180" r="7" fill="#C8323F"/>
+<circle cx="70" cy="84" r="7" fill="#D98A00"/><circle cx="152" cy="146" r="7" fill="#3C9A2E"/><circle cx="40" cy="138" r="7" fill="#C8323F"/>
+<text x="109" y="226" text-anchor="middle" font-size="14" fill="#2B3138">Dissociated cells</text>
+<text x="109" y="244" text-anchor="middle" font-size="13" fill="#8A949E">positions lost</text>
+<rect x="246" y="58" width="148" height="46" rx="8" fill="#F4F6F8" stroke="#8A949E" stroke-width="2"/>
+<text x="320" y="77" text-anchor="middle" font-size="13" fill="#2B3138">Spatial priors</text>
+<text x="320" y="94" text-anchor="middle" font-size="13" fill="#8A949E">from spatial data</text>
+<path d="M320 106 L320 128" stroke="#2B3138" stroke-width="2.5" fill="none"/><path d="M313 121 L320 130 L327 121" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<rect x="246" y="132" width="148" height="58" rx="10" fill="#1E5FA8"/>
+<text x="320" y="157" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">LUNA</text>
+<text x="320" y="177" text-anchor="middle" font-size="13" fill="#fff">generative AI model</text>
+<path d="M196 161 L242 161" stroke="#2B3138" stroke-width="2.5" fill="none"/><path d="M234 154 L243 161 L234 168" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<path d="M398 161 L442 161" stroke="#2B3138" stroke-width="2.5" fill="none"/><path d="M434 154 L443 161 L434 168" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<rect x="446" y="70" width="170" height="130" rx="10" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<g fill="#1E5FA8"><circle cx="472" cy="92" r="7"/><circle cx="496" cy="92" r="7"/><circle cx="520" cy="92" r="7"/><circle cx="544" cy="92" r="7"/><circle cx="568" cy="92" r="7"/><circle cx="592" cy="92" r="7"/></g>
+<g fill="#3C9A2E"><circle cx="472" cy="122" r="7"/><circle cx="496" cy="122" r="7"/><circle cx="520" cy="122" r="7"/><circle cx="544" cy="122" r="7"/><circle cx="568" cy="122" r="7"/><circle cx="592" cy="122" r="7"/></g>
+<g fill="#D98A00"><circle cx="472" cy="152" r="7"/><circle cx="496" cy="152" r="7"/><circle cx="520" cy="152" r="7"/><circle cx="544" cy="152" r="7"/><circle cx="568" cy="152" r="7"/><circle cx="592" cy="152" r="7"/></g>
+<g fill="#C8323F"><circle cx="472" cy="182" r="7"/><circle cx="496" cy="182" r="7"/><circle cx="520" cy="182" r="7"/><circle cx="544" cy="182" r="7"/><circle cx="568" cy="182" r="7"/><circle cx="592" cy="182" r="7"/></g>
+<text x="531" y="226" text-anchor="middle" font-size="14" fill="#2B3138">Reconstructed tissue</text>
+<text x="531" y="244" text-anchor="middle" font-size="13" fill="#8A949E">cells back in layers</text>
+<rect x="24" y="266" width="184" height="52" rx="8" fill="#EAF5E8" stroke="#3C9A2E" stroke-width="2"/>
+<text x="116" y="288" text-anchor="middle" font-size="13" fill="#2B3138">MERFISH brain atlas</text>
+<text x="116" y="306" text-anchor="middle" font-size="13" fill="#3C9A2E">rebuilt</text>
+<rect x="228" y="266" width="184" height="52" rx="8" fill="#EAF5E8" stroke="#3C9A2E" stroke-width="2"/>
+<text x="320" y="288" text-anchor="middle" font-size="13" fill="#2B3138">Cells from CNS atlas</text>
+<text x="320" y="306" text-anchor="middle" font-size="13" fill="#3C9A2E">placed in space</text>
+<rect x="432" y="266" width="184" height="52" rx="8" fill="#EAF5E8" stroke="#3C9A2E" stroke-width="2"/>
+<text x="524" y="288" text-anchor="middle" font-size="13" fill="#2B3138">Slide-tags nuclei</text>
+<text x="524" y="306" text-anchor="middle" font-size="13" fill="#3C9A2E">locations imputed</text>
+<rect x="24" y="336" width="592" height="48" rx="8" fill="#FFF4DC" stroke="#D98A00" stroke-width="2"/>
+<text x="320" y="356" text-anchor="middle" font-size="13" font-weight="700" fill="#2B3138">Parkinson's mouse model</text>
+<text x="320" y="374" text-anchor="middle" font-size="13" fill="#2B3138">disease-altered regions identified</text>
+</svg>

@@ -1,13 +1,739 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-01T11:30:00Z",
+  "updated": "2026-12-02T11:30:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41556-026-02127-z",
-    "10.1038/s41588-026-02861-y",
-    "10.1038/s41592-026-03306-4"
+    "10.1038/s41592-026-03332-2",
+    "10.1016/j.ccell.2026.10.016",
+    "10.1038/s41592-026-03328-y"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41592-026-03332-2",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Tissue reconstruction with generative AI.",
+      "authors": "Yu T, Ekbote C, Morozov N, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03332-2",
+      "url": "https://doi.org/10.1038/s41592-026-03332-2",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Single-cell"
+      ],
+      "summary": "LUNA is a generative AI model that reconstructs tissue architecture from dissociated single-cell RNA-seq by learning spatial priors from spatially resolved transcriptomics. It rebuilds the 1.2-million-cell MERFISH mouse brain atlas and places dissociated cells from a CNS atlas.",
+      "key_points": [
+        "Imputes locations of nuclei lost during Slide-tags profiling",
+        "Generalizes to unseen cell types in the MERFISH brain atlas",
+        "Flags disease-associated regions in a mouse Parkinson's disease model"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03332-2.svg",
+        "caption": "LUNA: restoring tissue layout. Dissociated cells plus spatial priors go into a generative model that returns cells arranged in tissue layers.",
+        "credit": "Illustration drawn by Claude from the abstract, not a figure from the paper"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03328-y",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Key determinants of T cell epitope recognition revealed by TCR specificity profiles.",
+      "authors": "Liu Y, Croce G, Tadros DM, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03328-y",
+      "url": "https://doi.org/10.1038/s41592-026-03328-y",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Immuno-oncology",
+        "Machine learning"
+      ],
+      "summary": "TCR specificity profiles (TSPs) are a fully interpretable probabilistic framework that captures what distinguishes epitope-specific TCR repertoires from baseline repertoires. Analysing thousands of TCRs that recognise several epitope variants, TSPs reveal determinants of TCR-epitope specificity.",
+      "key_points": [
+        "Predicts TCR cross-reactivity across epitope variants",
+        "Shows how specificity changes with epitope sequence, binding mode and MHC restriction",
+        "AlphaFold3 helps explain recognition determinants for some epitopes"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03328-y.svg",
+        "caption": "TSPs compare epitope-specific TCRs with a baseline repertoire to produce an interpretable profile that predicts cross-reactivity and recognition rules.",
+        "credit": "Illustration drawn by Claude from the abstract, not a figure from the paper"
+      }
+    },
+    {
+      "id": "10.1016/j.ccell.2026.10.016",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Pervasive ERBB2 amplification and immune exclusion characterize esophageal adenocarcinoma brain metastases with divergent clinical outcomes.",
+      "authors": "Lawson NM, Martín-Barrio I, Ye L, et al.",
+      "venue": "Cancer Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.ccell.2026.10.016",
+      "url": "https://doi.org/10.1016/j.ccell.2026.10.016",
+      "topics": [
+        "Cancer genomics",
+        "Spatial",
+        "Copy number",
+        "Immuno-oncology"
+      ],
+      "summary": "Genomic, spatial transcriptomic and ERBB2 FISH analysis of brain metastases from 65 patients with esophageal adenocarcinoma. ERBB2 amplification was a truncal event in 91% of metastases, consistent with monoclonal seeding.",
+      "key_points": [
+        "Chromosomal ERBB2 amplification linked to better outcomes than extrachromosomal amplification despite similar HER2 protein",
+        "CD8+ T cells and plasma cells depleted in brain metastases",
+        "Long-term survivors kept more T cell-infiltrated niches"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.ccell.2026.10.016.svg",
+        "caption": "Chromosomal versus extrachromosomal ERBB2 amplification, and T cell infiltration in short-term versus long-term survivors' brain metastases.",
+        "credit": "Illustration drawn by Claude from the abstract, not a figure from the paper"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03246-z",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Extracting biological structure and heterogeneity from the nano to the macro scale.",
+      "authors": "Rosten E, Stedman D, Chu LY, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03246-z",
+      "url": "https://doi.org/10.1038/s41592-026-03246-z",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "SQUASSH is a convolutional neural network approach that freely fits structural models to fluorescence microscopy data while quantifying variability across a population. It reveals correlations, dynamics and systematic distortions in systems from macromolecular complexes to organisms.",
+      "key_points": [
+        "Works across imaging modalities from nanometre to millimetre scales",
+        "Quantifies variability, not just average structure",
+        "Applies to shape changes and dynamical processes"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03318-0",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Cells as single-molecule protein proximity networks.",
+      "authors": "Karlsson F, Simonetti M, Galonska C, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03318-0",
+      "url": "https://doi.org/10.1038/s41592-026-03318-0",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Spatial"
+      ],
+      "summary": "The proximity network assay (PNA) builds 3D nanoscale maps of 155 plasma membrane proteins in single cells without optics, using barcoded antibodies and rolling circle amplification. Over 40,000 spatial nodes per cell are linked by gap-fill ligation and decoded by sequencing.",
+      "key_points": [
+        "Captures abundance, self-clustering and about 12,000 pairwise colocalizations per cell",
+        "Validates known protein interactions",
+        "Aimed at spatial biomarkers in immunology, oncology and cell therapy"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03311-7",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting.",
+      "authors": "Koukuntla S, DeWeese T, Cheng A, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03311-7",
+      "url": "https://doi.org/10.1038/s41592-026-03311-7",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "SLAy is an algorithm that uses spike waveform similarity and cross-correlogram metrics to automatically merge units that spike sorters oversplit. It recovers about 97% of the merges found by human curators.",
+      "key_points": [
+        "Human curators agree with about 90% of SLAy merges",
+        "Finds valid merges curators initially miss",
+        "Enables fully automated curation alongside unit quality labels"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.cell.2026.11.022",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.",
+      "authors": "Gunn S, Lazcano P, Jakubiak K, et al.",
+      "venue": "Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.cell.2026.11.022",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.022",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "Multi-ancestry meta-analysis of sequence data from 722,803 biobank individuals to find genes where ultra-rare coding variants affect educational attainment. It identifies 41 genes at Bonferroni significance and 144 at FDR below 5%.",
+      "key_points": [
+        "19 of the 41 genes overlap known psychiatric or neurodevelopmental risk genes",
+        "Variants in these genes reduce educational attainment even without a diagnosis",
+        "Genes are moderately constrained, more tolerant than severe NDD genes"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.molcel.2026.11.003",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Live imaging of cytosol-accessible dsRNA illuminates the dynamics of dsRNA formation and shielding during picornavirus infection.",
+      "authors": "Bruurs LJM, Schipper JG, Rabouw H, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.11.003",
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.003",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "A highly sensitive live-cell sensor visualises cytosol-accessible double-stranded RNA during picornavirus infection. dsRNA becomes accessible relatively late, and viral replication organelles are key to shielding it.",
+      "key_points": [
+        "Replication organelle formation is critical for shielding from the first round of replication",
+        "Shielding efficiency varies between cells",
+        "That variation correlates with antiviral response activation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1073/pnas.2613002123",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches.",
+      "authors": "Wu R, Pan Y, Zhai Y, et al.",
+      "venue": "PNAS",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1073/pnas.2613002123",
+      "url": "https://doi.org/10.1073/pnas.2613002123",
+      "topics": [
+        "Cancer genomics",
+        "Spatial",
+        "Pan-cancer",
+        "Multi-omics"
+      ],
+      "summary": "Pan-cancer single-cell and spatial transcriptomics build an atlas of extracellular matrix niches linked to immune cell distribution. A new spatial micro-punching multi-omics workflow (SMp-Mo) profiles ECM in clear cell renal cell carcinoma.",
+      "key_points": [
+        "DCN and TNXB mark immune-permissive niches aligned with CD8+ T cell infiltration",
+        "Activating Dcn or Tnxb slowed tumours only in immunocompetent mice",
+        "High DCN and TNXB tracked with longer progression-free survival on immunotherapy"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag819",
+      "date_added": "2026-12-02",
+      "published": "2026-11-30",
+      "title": "siRBench: a reproducible benchmark and reference models for siRNA efficacy prediction.",
+      "authors": "Tzimotoudis D, Tsiorvas A, Alexiou P, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag819",
+      "url": "https://doi.org/10.1093/bioinformatics/btag819",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Machine learning"
+      ],
+      "summary": "siRBench harmonizes 4,098 public in-vitro siRNA efficacy records and compares six predictors, TabPFN-3.5 and simple baselines using folds grouped by target and guide similarity.",
+      "key_points": [
+        "TabPFN reached grouped Pearson about 0.63 versus 0.59 for a feature-matched ridge baseline",
+        "Fine-tuning added no clear benefit",
+        "Argues for feature-matched baselines and cross-target evaluation"
+      ],
+      "data": "",
+      "code": "github.com/dimostzim/siRBench"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag903",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "SpLin: a function-oriented framework for module colocalization and hotspot tracking in spatial transcriptomics.",
+      "authors": "Luo W, Jiang X, Ouyang J, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag903",
+      "url": "https://doi.org/10.1093/bioinformatics/btag903",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial"
+      ],
+      "summary": "SpatioLinear (SpLin) is an R framework that finds gene co-expression modules, maps where their activity is high, detects hotspots, quantifies core-to-periphery gradients and linearizes curled tissues.",
+      "key_points": [
+        "Tested on 10x Visium and Stereo-seq data from nine mouse and human tissues",
+        "Finds candidate ageing-associated hotspots in hippocampus and spleen",
+        "Flags two possible invasive-front niches in hepatocellular carcinoma"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag852",
+      "date_added": "2026-12-02",
+      "published": "2026-11-30",
+      "title": "MR-CCC: Bayesian Mendelian Randomization for Causal Cell-Cell Communication.",
+      "authors": "Sarkar B, Ni Y, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag852",
+      "url": "https://doi.org/10.1093/bioinformatics/btag852",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell"
+      ],
+      "summary": "MR-CCC uses cis-eQTLs as instruments in a Bayesian Mendelian randomization model to separate causal ligand-receptor signalling from shared regulation and confounding.",
+      "key_points": [
+        "Rejects at most 4% of correctly specified nulls, versus 100% for naive regression",
+        "Applied to 20 cell-type pairs in OneK1K: 46 discoveries from 836 triplets",
+        "Reports opposite-sign IL-18 receptor chain effects in NK cells to monocytes"
+      ],
+      "data": "",
+      "code": "github.com/bitansa/MR-CCC"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag892",
+      "date_added": "2026-12-02",
+      "published": "2026-11-30",
+      "title": "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Using Epigenomic Signal Embeddings.",
+      "authors": "Nguyen M, Tang S, McClay JL, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag892",
+      "url": "https://doi.org/10.1093/bioinformatics/btag892",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Epigenomics",
+        "Machine learning"
+      ],
+      "summary": "EpiTADformer is a Transformer that predicts TAD boundaries from transcription and histone-modification signals around candidate regions, reaching resolution finer than Hi-C based callers.",
+      "key_points": [
+        "Outperforms FNN, CNN, BiLSTM and established TAD callers",
+        "Zinc finger, ETS and bZIP motifs define boundaries",
+        "Proposes roles for ZZZ3 and UBTF at TAD boundaries"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag890",
+      "date_added": "2026-12-02",
+      "published": "2026-11-30",
+      "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture.",
+      "authors": "Chowdhury HMAM, Oluwadare O, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag890",
+      "url": "https://doi.org/10.1093/bioinformatics/btag890",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Epigenomics",
+        "Machine learning"
+      ],
+      "summary": "HiCInterpolate predicts an intermediate Hi-C contact map between two observed time points using a deep-learning flow predictor, feature encoder and decoder, and supports downstream compartment, loop and TAD analysis.",
+      "key_points": [
+        "Computer-vision style interpolation of Hi-C matrices",
+        "Supports A/B compartments, loops, TADs and 3D structures",
+        "Used to study 3D genome dynamics in early mammalian development"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13059-026-04278-6",
+      "date_added": "2026-12-02",
+      "published": "2026-09-11",
+      "title": "RBProximity-CLIP enables subcellular mapping of RNA-binding protein interactions at nucleotide resolution.",
+      "authors": "Nowak I, Polash AH, Huynh HT, et al.",
+      "venue": "Genome Biology",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13059-026-04278-6",
+      "url": "https://doi.org/10.1186/s13059-026-04278-6",
+      "topics": [
+        "RNA biology",
+        "Methods"
+      ],
+      "summary": "RBProximity-CLIP combines APEX2 proximity labelling with 4-thiouridine-enhanced crosslinking and two affinity purifications to profile RBP-RNA interactions in specific cellular compartments.",
+      "key_points": [
+        "Profiles AGO2, YBX1 and ELAVL1",
+        "Reveals compartment-specific RNA binding patterns",
+        "Patterns follow canonical motif recognition"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13073-026-01752-5",
+      "date_added": "2026-12-02",
+      "published": "2026-09-04",
+      "title": "An in silico transcription factor perturbation simulator uncovers diverse genetic architectures of brain disorders.",
+      "authors": "Wang H, Li Q, Zhu Y, et al.",
+      "venue": "Genome Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13073-026-01752-5",
+      "url": "https://doi.org/10.1186/s13073-026-01752-5",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell"
+      ],
+      "summary": "TFdisc simulates transcription factor perturbations from wild-type single-cell RNA-seq, predicting regulatory network changes, differential expression and shifts in cell identity.",
+      "key_points": [
+        "Validated across several perturbation datasets",
+        "Applied to brain disorder risk factors",
+        "Suggests a 'jigsaw' mechanism in schizophrenia and a 'monolithic' one in autism"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13073-026-01686-y",
+      "date_added": "2026-12-02",
+      "published": "2026-09-08",
+      "title": "Machine learning-based definition of cellular senescence reveals pro-senescence potential implications in lung adenocarcinoma.",
+      "authors": "Ma L, Li H, Li Y, et al.",
+      "venue": "Genome Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13073-026-01686-y",
+      "url": "https://doi.org/10.1186/s13073-026-01686-y",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning",
+        "Pan-cancer"
+      ],
+      "summary": "From 888 transcriptomic profiles the authors derive a senescence gene signature and benchmark ten machine learning algorithms to build PreCSenM, which scores cellular senescence. In lung adenocarcinoma the score predicts outcome.",
+      "key_points": [
+        "Higher senescence score tracks with genomic stability and immune features",
+        "Screen identifies HDAC inhibitors as senescence inducers",
+        "FOSB is a core driver in HDACi-induced senescence"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1126/sciadv.aec1017",
+      "date_added": "2026-12-02",
+      "published": "2026-11-27",
+      "title": "The circSRSF5-FUS-EIF4A3 regulatory circuitry protects Ewing sarcoma cells from EWS::FLI1 small-molecule inhibition.",
+      "authors": "Riccioni V, Frezza V, Fiorilli C, et al.",
+      "venue": "Science Advances",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1126/sciadv.aec1017",
+      "url": "https://doi.org/10.1126/sciadv.aec1017",
+      "topics": [
+        "RNA biology",
+        "Sarcoma"
+      ],
+      "summary": "Transcriptome profiling of Ewing sarcoma cells treated with the EWS::FLI1 inhibitor YK-4-279 shows widespread circRNA changes, with circSRSF5 strongly up-regulated.",
+      "key_points": [
+        "circSRSF5 stabilizes the anti-apoptotic protein EIF4A3",
+        "Supports tumour cell survival and therapy resistance",
+        "Identifies a role for circRNAs in Ewing sarcoma treatment response"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.11.30.770329",
+      "date_added": "2026-12-02",
+      "published": "2026-12-02",
+      "title": "Capabilities and limitations of methods for clonal and phylogenetic inference from single-cell DNA sequencing data",
+      "authors": "Yuan W, Tang K, Zhang L, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.30.770329",
+      "url": "https://doi.org/10.64898/2026.11.30.770329",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Benchmarking",
+        "Tumour evolution"
+      ],
+      "summary": "Benchmarks nine single-cell DNA-seq methods for cell clustering, genotype recovery and phylogeny reconstruction on simulated SNV and copy-number clonal histories, then tests them on two metastatic colorectal cancer patients and six childhood ALL patients.",
+      "key_points": [
+        "BnpC and SBMClone cluster best in SNV-focused settings; COMPASS does better under extreme SNV missingness",
+        "High genotype accuracy does not guarantee accurate clustering",
+        "Compute cost varies widely; guidance for choosing a method"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.06.22.733692",
+      "date_added": "2026-12-02",
+      "published": "2026-06-26",
+      "title": "Cell-free DNA Fragmentation Profiling at Transcription Start Sites Improves upon Cancer-Type-Specific Region Selection for Cancer Detection",
+      "authors": "Pronk B, Makrodimitris S, Wilting S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.06.22.733692",
+      "url": "https://doi.org/10.64898/2026.06.22.733692",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Epigenomics",
+        "Machine learning"
+      ],
+      "summary": "A data-driven framework selects transcription start sites directly from cfDNA sequencing data, with all modelling choices inside nested cross-validation. It reaches AUROC 0.966 for breast and colorectal cancer, versus 0.891 for tumour-specific accessibility regions and 0.673 for ichorCNA.",
+      "key_points": [
+        "AUROC 0.969 across seven cancer types and 0.95 for cancer types held out of training",
+        "Signal is spread over thousands of TSSs",
+        "On a hepatocellular carcinoma set AUROC is 0.74 while hypothesis-driven baselines are at chance"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2025.12.30.694452",
+      "date_added": "2026-12-02",
+      "published": "2025-12-30",
+      "title": "SNAP(IE): Streamlined Nextflow Analysis Pipeline for Immunoprecipitation-Based Epigenomic Profiling of Circulating Chromatin",
+      "authors": "Zhang Z, Da Silva Cordeiro P, Chhetri SB, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2025.12.30.694452",
+      "url": "https://doi.org/10.64898/2025.12.30.694452",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Epigenomics",
+        "Resource"
+      ],
+      "summary": "SNAPIE is a modular Nextflow workflow for cfChIP-seq and cfMeDIP-seq. It benchmarks QC metrics, estimates ctDNA content from fragment lengths and adds a signal attenuation score for tumour-signal bias.",
+      "key_points": [
+        "Flags a bias in which tumour-derived chromatin signal is attenuated",
+        "Filters improved classification across cancer types",
+        "Plasma from osteosarcoma patients confirmed tumour epigenomic signatures tracking ctDNA"
+      ],
+      "data": "",
+      "code": "github.com/Baca-Lab/SNAPIE"
+    },
+    {
+      "id": "10.64898/2026.11.25.769128",
+      "date_added": "2026-12-02",
+      "published": "2026-11-30",
+      "title": "TCGA Expression Explorer: A three-generation comparison of TCGA RNA-seq reveals pipeline-dependent loss of genes without unique exonic sequence",
+      "authors": "Tange S, Idogawa M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.25.769128",
+      "url": "https://doi.org/10.64898/2026.11.25.769128",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Pan-cancer",
+        "Resource"
+      ],
+      "summary": "Compares three generations of TCGA RNA-seq (legacy RSEM/hg19, GDC v1, GDC v2) across five cohorts and 17,352 shared genes. Genes without their own exonic sequence become undetectable under the GDC pipelines.",
+      "key_points": [
+        "46-55 genes per cohort lost in GDC v2; 32 lost in all five cohorts, including TREX1",
+        "Discarding multi-gene-compatible reads is enough to cause the loss",
+        "Predictable from annotation alone; a static browser tool is provided"
+      ],
+      "data": "",
+      "code": "5spgm.github.io/tcga-expression-explorer"
+    },
+    {
+      "id": "10.64898/2026.11.23.768763",
+      "date_added": "2026-12-02",
+      "published": "2026-11-26",
+      "title": "RIPPLE: learning nucleotide relations in an RNA foundation model",
+      "authors": "Hao Y, Guo X, Ran Z, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.23.768763",
+      "url": "https://doi.org/10.64898/2026.11.23.768763",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "RIPPLE is an RNA language model pretrained on 32.4 million sequences that uses pairwise predictive utility to learn sparse long-range nucleotide relationships, with no structure input at inference.",
+      "key_points": [
+        "Improves RNA family classification, ribosome loading, secondary structure, 3D contacts and splice-site recognition",
+        "Sequence-only at inference",
+        "Utility-guided learning beats reconstruction-only objectives"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.11.28.769882",
+      "date_added": "2026-12-02",
+      "published": "2026-11-30",
+      "title": "UniPhase: phasing long-read assemblies with population haplotypes",
+      "authors": "Wang Y, Du Z, Zhi D, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.28.769882",
+      "url": "https://doi.org/10.64898/2026.11.28.769882",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read"
+      ],
+      "summary": "UniPhase phases diploid long-read assemblies without Hi-C or parental data by linking variants through unitigs, scoring local haplotypes against a reference panel and orienting phase blocks with SHAPEIT4.",
+      "key_points": [
+        "Raises phased-block N50 by 2.6-4.3x over unitig-only phasing on HG002 and HG005",
+        "Phasing from a prepared HiFi unitig matrix took 0.0093 CPU-hours versus 1.60 from aligned reads",
+        "Works on both HiFi and ONT data"
+      ],
+      "data": "",
+      "code": "github.com/wangyf1125/UniPhase"
+    },
+    {
+      "id": "10.64898/2026.11.28.769908",
+      "date_added": "2026-12-02",
+      "published": "2026-11-30",
+      "title": "FlashAlign: Faster Long-Read Alignment with Better Chaining",
+      "authors": "Chen G, Korf I, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.28.769908",
+      "url": "https://doi.org/10.64898/2026.11.28.769908",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read"
+      ],
+      "summary": "FlashAlign is an aligner for long genomic reads and long spliced RNA reads that adds diagonal-voting placement before chaining and uses closed syncmers instead of minimizers.",
+      "key_points": [
+        "About 2x minimap2 throughput on long genomic reads",
+        "Better accuracy on spliced reads at slightly higher speed",
+        "Handles direct RNA and cDNA reads"
+      ],
+      "data": "",
+      "code": "github.com/97YearsOldProgrammer/flashalign"
+    },
+    {
+      "id": "10.1101/2025.11.06.687082",
+      "date_added": "2026-12-02",
+      "published": "2025-11-08",
+      "title": "SPARK: in silico simulations for benchmarking nascent RNA sequencing experiments",
+      "authors": "Calvo-Roitberg E, Lehman JW, Tam E, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.1101/2025.11.06.687082",
+      "url": "https://doi.org/10.1101/2025.11.06.687082",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Benchmarking",
+        "Long-read"
+      ],
+      "summary": "SPARK simulates nascent short- and long-read RNA sequencing from single-molecule transcription through co-transcriptional processing and enrichment to reads, modelling kinetic parameters such as polymerase speed and processing rates.",
+      "key_points": [
+        "Covers short- and long-read nascent RNA protocols",
+        "Reproduces biological variability and technical noise",
+        "Benchmarks existing workflows and read-based metrics"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.11.26.769538",
+      "date_added": "2026-12-02",
+      "published": "2026-11-27",
+      "title": "A stratified benchmark reveals distinct short- and long-read performance gradients within difficult genomic regions",
+      "authors": "Zhang X, Liu YH, Wang Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.26.769538",
+      "url": "https://doi.org/10.64898/2026.11.26.769538",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Long-read"
+      ],
+      "summary": "A region-stratified benchmark of SNP and INDEL calling from Illumina and PacBio HiFi data on GIAB HG002 across several callers, depths and INDEL lengths. Both platforms are near-perfect in high-confidence regions.",
+      "key_points": [
+        "Short-read recall drops in low-mappability regions and segmental duplications, and more depth does not fix it",
+        "Recall falls toward the interior of long tracts and with rising paralog identity",
+        "Predictable from tract length and paralog similarity"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.11.30.770248",
+      "date_added": "2026-12-02",
+      "published": "2026-12-01",
+      "title": "Rare codons frame a translational rhythm at gene starts and between protein structural elements",
+      "authors": "Heuschkel J, Kinglsey L, Pefaur N, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.30.770248",
+      "url": "https://doi.org/10.64898/2026.11.30.770248",
+      "topics": [
+        "RNA biology",
+        "Computational"
+      ],
+      "summary": "Analysis of over 155 million coding sequences from over 38,000 species, controlling for gene position and base composition. Rare codons are enriched in the first 50 codons of genes across cellular life except fungi, supporting a translational ramp.",
+      "key_points": [
+        "Across eukaryotes rare codons are more common in coils than in helices and strands",
+        "In jawed vertebrates they mark the first residues of helices and strands",
+        "Consistent with a rhythm that aids co-translational folding"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1038/s41556-026-02127-z",
       "date_added": "2026-12-01",

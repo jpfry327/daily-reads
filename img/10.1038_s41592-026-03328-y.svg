@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">TCR specificity profiles (TSPs)</text>
+<g fill="#1E5FA8"><circle cx="46" cy="66" r="9"/><circle cx="70" cy="66" r="9"/><circle cx="94" cy="66" r="9"/><circle cx="118" cy="66" r="9"/><circle cx="166" cy="66" r="9"/><circle cx="190" cy="66" r="9"/></g>
+<circle cx="142" cy="66" r="9" fill="#C8323F"/>
+<text x="118" y="96" text-anchor="middle" font-size="13" fill="#2B3138">Epitope, one residue varied</text>
+<path d="M118 102 L118 124" stroke="#2B3138" stroke-width="2.5" fill="none"/><path d="M111 117 L118 126 L125 117" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<rect x="24" y="130" width="188" height="64" rx="8" fill="#EAF5E8" stroke="#3C9A2E" stroke-width="2.5"/>
+<text x="118" y="150" text-anchor="middle" font-size="13" font-weight="700" fill="#2B3138">Epitope-specific TCRs</text>
+<g fill="#3C9A2E"><rect x="44" y="160" width="14" height="22"/><rect x="66" y="164" width="14" height="18"/><rect x="88" y="158" width="14" height="24"/><rect x="110" y="166" width="14" height="16"/><rect x="132" y="161" width="14" height="21"/><rect x="154" y="165" width="14" height="17"/></g>
+<rect x="24" y="214" width="188" height="64" rx="8" fill="#F4F6F8" stroke="#8A949E" stroke-width="2.5"/>
+<text x="118" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#2B3138">Baseline TCR repertoire</text>
+<g fill="#8A949E"><rect x="44" y="246" width="14" height="20"/><rect x="66" y="246" width="14" height="20"/><rect x="88" y="246" width="14" height="20"/><rect x="110" y="246" width="14" height="20"/><rect x="132" y="246" width="14" height="20"/><rect x="154" y="246" width="14" height="20"/></g>
+<path d="M214 162 L262 194" stroke="#2B3138" stroke-width="2.5" fill="none"/><path d="M214 246 L262 214" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<rect x="264" y="170" width="140" height="68" rx="10" fill="#1E5FA8"/>
+<text x="334" y="196" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">TSP</text>
+<text x="334" y="216" text-anchor="middle" font-size="13" fill="#fff">interpretable</text>
+<text x="334" y="231" text-anchor="middle" font-size="13" fill="#fff">probabilistic profile</text>
+<path d="M406 190 L436 76" stroke="#2B3138" stroke-width="2" fill="none"/><path d="M406 196 L436 142" stroke="#2B3138" stroke-width="2" fill="none"/><path d="M406 212 L436 208" stroke="#2B3138" stroke-width="2" fill="none"/><path d="M406 222 L436 274" stroke="#2B3138" stroke-width="2" fill="none"/>
+<rect x="438" y="56" width="180" height="42" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="528" y="82" text-anchor="middle" font-size="13" fill="#2B3138">Predicts cross-reactivity</text>
+<rect x="438" y="122" width="180" height="42" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="528" y="148" text-anchor="middle" font-size="13" fill="#2B3138">Tracks epitope variants</text>
+<rect x="438" y="188" width="180" height="42" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="528" y="214" text-anchor="middle" font-size="13" fill="#2B3138">Binding mode, MHC</text>
+<rect x="438" y="254" width="180" height="42" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="528" y="280" text-anchor="middle" font-size="13" fill="#2B3138">Key recognition rules</text>
+<path d="M334 240 L334 314" stroke="#8A949E" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<rect x="24" y="316" width="592" height="62" rx="8" fill="#F4F6F8" stroke="#8A949E" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="320" y="342" text-anchor="middle" font-size="13" font-weight="700" fill="#2B3138">AlphaFold3 structures</text>
+<text x="320" y="362" text-anchor="middle" font-size="13" fill="#2B3138">explain determinants for some epitopes</text>
+</svg>
