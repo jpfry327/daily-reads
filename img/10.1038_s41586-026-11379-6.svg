@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#2B3138">PARP inhibitor damage at centromeres</text>
+<!-- lane 1 -->
+<text x="20" y="52" font-size="14" font-weight="700" fill="#3C9A2E">MHF1-MHF2 present</text>
+<rect x="20" y="78" width="600" height="14" rx="7" fill="#8A949E" opacity="0.35"/>
+<text x="320" y="128" text-anchor="middle" font-size="13" fill="#2B3138">centromeric repeats</text>
+<circle cx="75" cy="88" r="20" fill="#D98A00"/><text x="75" y="93" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">PARP1</text>
+<text x="75" y="128" text-anchor="middle" font-size="13" fill="#2B3138">PARPi traps</text>
+<path d="M105 85 H190" stroke="#2B3138" stroke-width="2"/><polygon points="190,80 200,85 190,90" fill="#2B3138"/>
+<rect x="210" y="68" width="100" height="34" rx="8" fill="#1E5FA8"/><text x="260" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">MHF1-MHF2</text>
+<path d="M310 85 H350" stroke="#2B3138" stroke-width="2"/><polygon points="350,80 360,85 350,90" fill="#2B3138"/>
+<rect x="370" y="68" width="80" height="34" rx="8" fill="#3C9A2E"/><text x="410" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">FANCM</text>
+<path d="M450 85 H490" stroke="#2B3138" stroke-width="2"/><polygon points="490,80 500,85 490,90" fill="#2B3138"/>
+<text x="560" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#3C9A2E">Fork</text><text x="560" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#3C9A2E">stabilised</text>
+<line x1="20" y1="150" x2="620" y2="150" stroke="#8A949E" stroke-dasharray="4 4"/>
+<!-- lane 2 -->
+<text x="20" y="168" font-size="14" font-weight="700" fill="#C8323F">MHF1-MHF2 lost</text>
+<rect x="20" y="194" width="270" height="14" rx="7" fill="#8A949E" opacity="0.35"/>
+<rect x="350" y="194" width="270" height="14" rx="7" fill="#8A949E" opacity="0.35"/>
+<path d="M290 190 L305 214 L325 188 L345 214" stroke="#C8323F" stroke-width="3" fill="none"/>
+<text x="320" y="238" text-anchor="middle" font-size="13" fill="#C8323F">DNA break</text>
+<circle cx="75" cy="204" r="20" fill="#D98A00"/><text x="75" y="209" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">PARP1</text>
+<rect x="130" y="250" width="110" height="34" rx="8" fill="#8A949E"/><text x="185" y="272" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">FANCJ</text>
+<text x="185" y="304" text-anchor="middle" font-size="13" fill="#2B3138">removes bound PARP1</text>
+<path d="M150 248 L92 224" stroke="#2B3138" stroke-width="2"/><polygon points="88,228 86,218 96,222" fill="#2B3138"/>
+<text x="440" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#C8323F">Fork collapse</text>
+<text x="440" y="282" text-anchor="middle" font-size="14" font-weight="700" fill="#C8323F">Mitotic catastrophe</text>
+<text x="440" y="302" text-anchor="middle" font-size="14" font-weight="700" fill="#C8323F">Cell death</text>
+<rect x="20" y="332" width="600" height="48" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="320" y="353" text-anchor="middle" font-size="14" fill="#2B3138">MHF1-MHF2 is often amplified in triple-negative breast cancer;</text>
+<text x="320" y="371" text-anchor="middle" font-size="14" fill="#2B3138">inhibiting it kills homologous-recombination-deficient cells</text>
+</svg>

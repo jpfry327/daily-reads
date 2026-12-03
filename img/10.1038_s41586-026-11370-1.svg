@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#2B3138">PEINT: protein evolution in time</text>
+<text x="30" y="68" font-size="14" font-weight="700" fill="#2B3138">Ancestor</text>
+<text x="320" y="68" font-size="14" font-weight="700" fill="#2B3138">Descendant</text>
+<g font-size="15" font-family="monospace" fill="#2B3138">
+<rect x="30" y="80" width="260" height="32" rx="6" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="42" y="102" letter-spacing="6">M K V L A G D E</text>
+</g>
+<g>
+<path d="M130 112 C130 150 345 150 345 112" fill="none" stroke="#D98A00" stroke-width="2"/>
+<path d="M175 112 C175 160 395 160 395 112" fill="none" stroke="#D98A00" stroke-width="2"/>
+</g>
+<text x="250" y="168" text-anchor="middle" font-size="13" fill="#D98A00">interacting sites co-evolve</text>
+<g font-size="15" font-family="monospace" fill="#2B3138">
+<rect x="320" y="80" width="290" height="32" rx="6" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="332" y="102" letter-spacing="3">M R V I A G E - - D E</text>
+</g>
+<text x="500" y="132" text-anchor="middle" font-size="13" fill="#3C9A2E">indels learned</text>
+<line x1="40" y1="190" x2="600" y2="190" stroke="#8A949E" stroke-dasharray="4 4"/>
+<!-- comparison -->
+<rect x="30" y="206" width="280" height="110" rx="10" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<text x="170" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#8A949E">Classical models</text>
+<text x="170" y="256" text-anchor="middle" font-size="13" fill="#2B3138">Sites evolve independently</text>
+<text x="170" y="276" text-anchor="middle" font-size="13" fill="#2B3138">Need a pre-made alignment</text>
+<text x="170" y="296" text-anchor="middle" font-size="13" fill="#C8323F">Unrealistic simulations</text>
+<rect x="330" y="206" width="280" height="110" rx="10" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="470" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#3C9A2E">PEINT (deep learning)</text>
+<text x="470" y="256" text-anchor="middle" font-size="13" fill="#2B3138">Whole sequence, site couplings</text>
+<text x="470" y="276" text-anchor="middle" font-size="13" fill="#2B3138">Learns from unaligned sequences</text>
+<text x="470" y="296" text-anchor="middle" font-size="13" fill="#3C9A2E">Realistic trajectories</text>
+<text x="320" y="352" text-anchor="middle" font-size="14" fill="#2B3138">Trained on millions of sequences across diverse fold families</text>
+<text x="320" y="374" text-anchor="middle" font-size="13" fill="#8A949E">Uses: phylogenetics, ancestral reconstruction, variant effects</text>
+</svg>

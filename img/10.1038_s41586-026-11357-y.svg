@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#2B3138">METTL3 inhibition and YTHDC1 condensates</text>
+<!-- three nuclei -->
+<g>
+<circle cx="110" cy="130" r="70" fill="none" stroke="#1E5FA8" stroke-width="3"/>
+<text x="110" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#C8323F">Sensitive cancer</text>
+<circle cx="85" cy="115" r="11" fill="#C8323F"/><circle cx="125" cy="105" r="11" fill="#C8323F"/><circle cx="105" cy="150" r="11" fill="#C8323F"/><circle cx="140" cy="145" r="11" fill="#C8323F"/>
+<text x="110" y="226" text-anchor="middle" font-size="13" fill="#2B3138">Condensates go static</text>
+<circle cx="320" cy="130" r="70" fill="none" stroke="#1E5FA8" stroke-width="3"/>
+<text x="320" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#3C9A2E">Resistant, YTHDC1 high</text>
+<circle cx="295" cy="115" r="11" fill="#3C9A2E"/><circle cx="335" cy="105" r="11" fill="#3C9A2E"/><circle cx="315" cy="150" r="11" fill="#3C9A2E"/><circle cx="350" cy="145" r="11" fill="#3C9A2E"/>
+<path d="M283 100 q-10 -8 -2 -16 M352 90 q10 -8 3 -16 M300 168 q-10 8 -2 14 M365 135 q10 0 12 8" stroke="#3C9A2E" stroke-width="2" fill="none"/>
+<text x="320" y="226" text-anchor="middle" font-size="13" fill="#2B3138">Condensates stay dynamic</text>
+<circle cx="530" cy="130" r="70" fill="none" stroke="#1E5FA8" stroke-width="3"/>
+<text x="530" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">YTHDC1 loss</text>
+<circle cx="505" cy="115" r="11" fill="none" stroke="#8A949E" stroke-width="2" stroke-dasharray="3 3"/><circle cx="545" cy="105" r="11" fill="none" stroke="#8A949E" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="530" y="226" text-anchor="middle" font-size="13" fill="#2B3138">Cells more sensitive</text>
+</g>
+<text x="320" y="262" text-anchor="middle" font-size="13" fill="#2B3138">METTL3 inhibitor, m6A reduced</text>
+<!-- pathway -->
+<rect x="20" y="282" width="270" height="34" rx="8" fill="#D98A00"/><text x="155" y="304" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">YTHDC1 binds residual m6A</text>
+<path d="M290 299 H320" stroke="#2B3138" stroke-width="2"/><polygon points="320,294 330,299 320,304" fill="#2B3138"/>
+<rect x="335" y="282" width="285" height="34" rx="8" fill="#1E5FA8"/><text x="477" y="304" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">METTL3, MYC, BCL2 restored</text>
+<rect x="20" y="334" width="600" height="46" rx="8" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="320" y="354" text-anchor="middle" font-size="14" fill="#2B3138">Co-targeting with a YTHDC1 inhibitor or venetoclax (BCL2)</text>
+<text x="320" y="372" text-anchor="middle" font-size="14" fill="#2B3138">overcomes METTL3 inhibitor resistance</text>
+</svg>
