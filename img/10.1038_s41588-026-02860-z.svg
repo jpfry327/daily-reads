@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">Complete T2T-CHM13 genome improves phasing</text>
+<!-- GRCh38 -->
+<text x="24" y="62" font-size="14" font-weight="700" fill="#C8323F">GRCh38 reference</text>
+<rect x="24" y="72" width="592" height="22" rx="4" fill="#8A949E"/>
+<g fill="#fff" stroke="#C8323F" stroke-width="2"><rect x="150" y="72" width="34" height="22"/><rect x="330" y="72" width="26" height="22"/><rect x="470" y="72" width="40" height="22"/></g>
+<text x="167" y="112" text-anchor="middle" font-size="13" fill="#C8323F">gap</text>
+<text x="343" y="112" text-anchor="middle" font-size="13" fill="#C8323F">gap</text>
+<text x="490" y="112" text-anchor="middle" font-size="13" fill="#C8323F">gap</text>
+<!-- T2T -->
+<text x="24" y="150" font-size="14" font-weight="700" fill="#3C9A2E">T2T-CHM13 reference</text>
+<rect x="24" y="160" width="592" height="22" rx="4" fill="#3C9A2E"/>
+<text x="320" y="202" text-anchor="middle" font-size="13" fill="#2B3138">previously unresolved sequence now filled in</text>
+<!-- samples -->
+<rect x="24" y="226" width="170" height="64" rx="8" fill="#EAF1FA" stroke="#1E5FA8"/>
+<text x="109" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#1E5FA8">1000 Genomes</text>
+<text x="109" y="272" text-anchor="middle" font-size="13" fill="#2B3138">diverse samples, phased</text>
+<path d="M200 258 L250 258" stroke="#2B3138" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<!-- outputs -->
+<rect x="256" y="216" width="170" height="38" rx="8" fill="#1E5FA8"/>
+<text x="341" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">recombination map</text>
+<rect x="256" y="262" width="170" height="38" rx="8" fill="#1E5FA8"/>
+<text x="341" y="286" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">haplotype panel</text>
+<path d="M432 258 L474 258" stroke="#2B3138" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<!-- results -->
+<rect x="480" y="216" width="136" height="38" rx="8" fill="#F4F8F2" stroke="#3C9A2E"/>
+<text x="548" y="240" text-anchor="middle" font-size="14" fill="#2B3138">fewer phasing errors</text>
+<rect x="480" y="262" width="136" height="38" rx="8" fill="#F4F8F2" stroke="#3C9A2E"/>
+<text x="548" y="286" text-anchor="middle" font-size="14" fill="#2B3138">better imputation</text>
+<text x="320" y="340" text-anchor="middle" font-size="13" fill="#2B3138">Largest gains: X chromosome and loci next to</text>
+<text x="320" y="360" text-anchor="middle" font-size="13" fill="#2B3138">disease-associated copy number variants</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B3138"/></marker></defs>
+</svg>

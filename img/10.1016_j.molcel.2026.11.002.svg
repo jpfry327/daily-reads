@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">CDK9 phosphorylates METTL3 to release paused Pol II</text>
+<!-- top panel -->
+<rect x="14" y="44" width="612" height="168" rx="8" fill="#F4F8F2" stroke="#3C9A2E"/>
+<text x="26" y="66" font-size="14" font-weight="700" fill="#3C9A2E">CDK9 active</text>
+<line x1="40" y1="180" x2="610" y2="180" stroke="#8A949E" stroke-width="4"/>
+<text x="46" y="202" font-size="13" fill="#8A949E">promoter</text>
+<text x="610" y="202" text-anchor="end" font-size="13" fill="#8A949E">immediate-early gene</text>
+<ellipse cx="150" cy="164" rx="34" ry="20" fill="#D98A00"/>
+<text x="150" y="169" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Pol II</text>
+<!-- CDK9 -->
+<circle cx="150" cy="98" r="26" fill="#1E5FA8"/>
+<text x="150" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">CDK9</text>
+<!-- METTL3 condensate -->
+<ellipse cx="310" cy="112" rx="92" ry="42" fill="#EAF1FA" stroke="#1E5FA8" stroke-dasharray="6 4"/>
+<rect x="250" y="98" width="66" height="28" rx="6" fill="#1E5FA8"/>
+<text x="283" y="117" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">METTL3</text>
+<rect x="322" y="98" width="72" height="28" rx="6" fill="#6C9BD1"/>
+<text x="358" y="117" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">METTL14</text>
+<circle cx="252" cy="92" r="9" fill="#C8323F"/>
+<text x="252" y="97" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">P</text>
+<text x="310" y="162" text-anchor="middle" font-size="13" fill="#1E5FA8">condensate</text>
+<path d="M178 98 L214 96" stroke="#2B3138" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<!-- Pol II released -->
+<path d="M190 164 Q250 140 400 172" stroke="#D98A00" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<ellipse cx="440" cy="164" rx="34" ry="20" fill="#D98A00"/>
+<text x="440" y="169" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Pol II</text>
+<path d="M410 160 Q470 120 560 140" stroke="#3C9A2E" stroke-width="3" fill="none"/>
+<circle cx="500" cy="128" r="9" fill="#3C9A2E"/><text x="500" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">m</text>
+<circle cx="540" cy="136" r="9" fill="#3C9A2E"/><text x="540" y="141" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">m</text>
+<text x="500" y="108" text-anchor="middle" font-size="13" fill="#2B3138">m6A on nascent RNA</text>
+<text x="440" y="62" text-anchor="middle" font-size="13" fill="#2B3138">pause release</text>
+<!-- bottom panel -->
+<rect x="14" y="224" width="612" height="168" rx="8" fill="#FBF3F3" stroke="#C8323F"/>
+<text x="26" y="246" font-size="14" font-weight="700" fill="#C8323F">Phosphorylation blocked</text>
+<line x1="40" y1="350" x2="610" y2="350" stroke="#8A949E" stroke-width="4"/>
+<ellipse cx="150" cy="334" rx="34" ry="20" fill="#D98A00"/>
+<text x="150" y="339" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Pol II</text>
+<rect x="116" y="290" width="68" height="22" rx="4" fill="#C8323F"/>
+<text x="150" y="306" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">paused</text>
+<circle cx="290" cy="290" r="26" fill="#1E5FA8"/>
+<text x="290" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">CDK9</text>
+<path d="M268 272 L312 308 M312 272 L268 308" stroke="#C8323F" stroke-width="4" opacity="0.7"/>
+<text x="290" y="338" text-anchor="middle" font-size="13" fill="#2B3138">inhibitor or mutant</text>
+<rect x="400" y="276" width="76" height="28" rx="6" fill="#1E5FA8" opacity="0.45"/>
+<text x="438" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#2B3138">METTL3</text>
+<text x="438" y="320" text-anchor="middle" font-size="13" fill="#2B3138">stays out</text>
+<text x="540" y="290" text-anchor="middle" font-size="13" fill="#2B3138">less m6A, later</text>
+<text x="540" y="308" text-anchor="middle" font-size="13" fill="#2B3138">activation, less</text>
+<text x="540" y="326" text-anchor="middle" font-size="13" fill="#C8323F" font-weight="700">leukaemia growth</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B3138"/></marker></defs>
+</svg>
