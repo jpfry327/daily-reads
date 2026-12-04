@@ -1,13 +1,738 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-03T11:30:00Z",
+  "updated": "2026-12-04T11:30:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41586-026-11379-6",
-    "10.1038/s41586-026-11357-y",
-    "10.1038/s41586-026-11370-1"
+    "10.1016/j.molcel.2026.11.002",
+    "10.1038/s41588-026-02846-x",
+    "10.1038/s41588-026-02860-z"
   ],
   "posts": [
+    {
+      "id": "10.1016/j.molcel.2026.11.002",
+      "date_added": "2026-12-04",
+      "published": "2026-12-04",
+      "title": "CDK9-catalyzed phosphorylation of METTL3 promotes RNA polymerase II pause release and drives tumorigenesis.",
+      "authors": "Li W, Zhang C, Zhou K, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.11.002",
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.002",
+      "topics": [
+        "RNA biology",
+        "RNA modifications",
+        "Multi-omics"
+      ],
+      "summary": "CDK9 phosphorylates the disordered N-terminal region of the m6A writer METTL3, which pulls METTL3 into transcriptional condensates and drives co-transcriptional m6A deposition. This speeds RNA polymerase II pause release at immediate-early genes and supports leukemogenesis.",
+      "key_points": [
+        "CDK9 phosphorylation promotes METTL3 incorporation into condensates and its interaction with METTL14, Pol II and CDK9",
+        "Blocking the phosphorylation lowers m6A on mRNAs and chromatin-associated RNAs and delays transcriptional activation",
+        "Genetic or pharmacologic disruption suppresses leukemogenesis in vitro and in vivo"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.11.002.svg",
+        "caption": "CDK9 phosphorylates METTL3 so it joins the transcription condensate, deposits m6A and releases paused Pol II; blocking this keeps Pol II paused.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02846-x",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP.",
+      "authors": "Hu Z, Zhu Z, Cai L, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02846-x",
+      "url": "https://doi.org/10.1038/s41588-026-02846-x",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Multi-omics",
+        "Computational"
+      ],
+      "summary": "STEP is a computational framework that combines probabilistic inference with deep learning to integrate histology, spatial transcriptomics and single-cell or multi-omics data. It maps expression and protein profiles across a whole slice at single-cell resolution, including areas that were not measured.",
+      "key_points": [
+        "Tri-modal integration of Xenium, CITE-seq and imaging mass cytometry maps transcriptome-wide expression and protein from a small gene panel",
+        "Quadra-modal integration reconstructs a 3D multi-omics brain atlas from six low-resolution spatial sections",
+        "Offers a cost-effective way to extend spatial multi-omics"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02846-x.svg",
+        "caption": "Histology, spatial transcriptomics and single-cell data feed STEP, which outputs a whole-slice single-cell map with RNA and protein layers.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02860-z",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation.",
+      "authors": "Lalli JL, Bortvin AN, McCoy RC, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02860-z",
+      "url": "https://doi.org/10.1038/s41588-026-02860-z",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "The authors build a recombination map and phased haplotype reference panel on the complete T2T-CHM13 genome from 3,202 samples of the 1000 Genomes Project. Compared with the GRCh38 panel, it reduces genotyping and phasing switch errors and improves SNP imputation in diverse populations.",
+      "key_points": [
+        "Alignment to T2T-CHM13 cut genotyping errors by 38% and phasing switch errors by 16%",
+        "Largest gains on the X chromosome and near disease-associated copy number variants",
+        "SNP imputation accuracy rose 6.3% on downsampled SGDP genomes"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02860-z.svg",
+        "caption": "GRCh38 gaps versus the gap-free T2T-CHM13 reference, feeding a recombination map and haplotype panel that improve phasing and imputation.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s43018-026-01284-2",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "CDK12 regulates protein translation independent of kinase activity and its degradation sensitizes colorectal cancer to mTOR inhibition.",
+      "authors": "Li K, Hu J, Zhao W, et al.",
+      "venue": "Nature Cancer",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s43018-026-01284-2",
+      "url": "https://doi.org/10.1038/s43018-026-01284-2",
+      "topics": [
+        "RNA biology",
+        "RNA modifications",
+        "Multi-omics"
+      ],
+      "summary": "Bioinformatics analysis flags CDK12 and mTOR as synthetically lethal in colorectal cancer, and the CDK12 degrader BSJ-4-116 plus everolimus suppresses tumour growth in vitro, in vivo and in patient-derived xenografts. The synergy is kinase-independent: CDK12 supports rRNA 2'-O-methylation, ribosome biogenesis and translation.",
+      "key_points": [
+        "CDK12 acts through FBL and NPM1 to support rRNA 2'-O-methylation and ribosome biogenesis",
+        "Combined CDK12 loss and mTOR inhibition remodels the translatome, lowering KRAS and MDM2",
+        "Supports CDK12 degradation plus mTOR inhibition as a therapy"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41588-026-02836-z",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis.",
+      "authors": "Vilarrasa-Blasi R, Kim S, Korzhenevich J, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02836-z",
+      "url": "https://doi.org/10.1038/s41588-026-02836-z",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Multi-omics",
+        "Resource"
+      ],
+      "summary": "A single-cell atlas of gene expression and chromatin accessibility from over 1.5 million human bone marrow cells spans fetal to adult life. It identifies prenatal cells with leukemia-associated features and informs a feeder-free protocol to make B cell precursors from iPS cells.",
+      "key_points": [
+        "Finds a postnatal preProB-like population",
+        "Prenatal cells show higher RAG1/RAG2 activity, IL7 signalling and reduced marrow retention, like leukemia",
+        "Integrated with public datasets as a resource for B lymphopoiesis and haematological malignancy"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41588-026-02858-7",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "Mitochondrial mutation, drift and selection during human development and aging.",
+      "authors": "Spencer Chapman M, Przybilla MJ, Lawson ARJ, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02858-7",
+      "url": "https://doi.org/10.1038/s41588-026-02858-7",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell"
+      ],
+      "summary": "Whole-genome sequencing of 4,049 single-cell-derived blood stem cell colonies and 3,831 genomes from other tissues shows how mitochondrial mutations accrue, drift and are selected through life. Point mutations build up linearly with age at similar rates across most tissues.",
+      "key_points": [
+        "Mitochondrial genomes replicate every 4-18 weeks in adult blood stem cells, faster in development and clonal expansion",
+        "Coding variants are positively selected below ~20% heteroplasmy and negatively above it",
+        "Drift and recurrence limit their use as lineage markers"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag833",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "Kinetic model comparison identifies RNA trajectories consistent with post-export processing.",
+      "authors": "Faretra L, Napolitano F, Pancione M, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag833",
+      "url": "https://doi.org/10.1093/bioinformatics/btag833",
+      "topics": [
+        "RNA biology",
+        "Computational"
+      ],
+      "summary": "A compartment-resolved kinetic model tests whether RNA processing can continue after nuclear export, jointly modelling processing, export, conversion and decay from time-resolved fractionated RNA-seq. In four public datasets, 16 retained-intron events were flagged as consistent with post-export processing.",
+      "key_points": [
+        "Bootstrap inference handles noise, boundary constraints and weak identifiability",
+        "Simulations assess calibration, power and robustness",
+        "Candidates are statistical, not proof of a mechanism"
+      ],
+      "data": "Four public compartment-resolved RNA-seq time courses; code on Zenodo",
+      "code": ""
+    },
+    {
+      "id": "10.1158/0008-5472.CAN-26-2170",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "Multiscale Spatial Integration of Histology and Transcriptomics Uncovers Hidden Architecture of the Tumor Microenvironment.",
+      "authors": "Song J, Zhang B, Aburajab R, et al.",
+      "venue": "Cancer Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1158/0008-5472.CAN-26-2170",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-26-2170",
+      "topics": [
+        "Cancer genomics",
+        "Spatial",
+        "Machine learning"
+      ],
+      "summary": "DiSCoTME fuses histology and spatial transcriptomics with multiscale dilated neighbour attention and contrastive learning. Across 50 sections from five cancer types it finds tumour microenvironment motifs that clustering on expression or morphology alone misses.",
+      "key_points": [
+        "In colorectal liver metastasis it separates an HLA-DR+ antigen-presenting interface from a CD11b+ immunosuppressive myeloid niche",
+        "Recovers the dual myoepithelial program in breast ductal carcinoma",
+        "Identifies necrosis subtypes and immune niches in other cohorts"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-79125-0",
+      "date_added": "2026-12-04",
+      "published": "2026-11-02",
+      "title": "Single-cell pharmacogenomic landscapes of epigenetic therapy revealed by gastric cancer Perturb-seq.",
+      "authors": "Xu C, Ma H, Sheng T, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-79125-0",
+      "url": "https://doi.org/10.1038/s41467-026-79125-0",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Resource"
+      ],
+      "summary": "A direct-capture Perturb-seq of over 200 gastric cancer-related genes against four epigenetic therapies captures 17.7 million pharmacogenomic expression interactions in 625,866 cells. The compendium shows pathways linked to resistance and maps in vitro states onto primary gastric cancers.",
+      "key_points": [
+        "Surviving cells show EMT, cell cycle and metabolic reprogramming",
+        "Mapping to primary tumours reveals prognostic and spatial variability",
+        "Conserved and context-specific effects across therapies and lines"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13073-026-01759-y",
+      "date_added": "2026-12-04",
+      "published": "2026-09-12",
+      "title": "Systematic prioritisation of context-specific paralog pair vulnerabilities in cancer.",
+      "authors": "Daldal N, Ajmal HB, Adams DJ, et al.",
+      "venue": "Genome Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13073-026-01759-y",
+      "url": "https://doi.org/10.1186/s13073-026-01759-y",
+      "topics": [
+        "Cancer genomics",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "A machine learning classifier predicts cell-line-specific synthetic lethality between paralog pairs from transcriptomic, genomic, essentiality and network features. Applied to 33,419 pairs in 1,005 cancer cell lines, it was validated on independent combinatorial CRISPR screens.",
+      "key_points": [
+        "Evaluated on unseen pairs, unseen cell lines and both",
+        "Expression and essentiality of paralogs and partners are informative",
+        "Prioritises actionable paralog vulnerabilities in specific cancer contexts"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1073/pnas.2617075123",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "hnRNPK cooperates with hnRNPA2B1 to regulate alternative splicing during pachytene progression in male meiosis.",
+      "authors": "Yang S, Li Y, Liu K, et al.",
+      "venue": "PNAS",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1073/pnas.2617075123",
+      "url": "https://doi.org/10.1073/pnas.2617075123",
+      "topics": [
+        "RNA biology",
+        "Splicing"
+      ],
+      "summary": "Inducible germ-cell knockout of Hnrnpk causes pachytene-stage apoptosis and defects in recombination and synapsis in male meiosis. Multi-omics shows aberrant splicing of DNA repair, synaptonemal complex and chromatin genes, with hnRNPK acting with hnRNPA2B1.",
+      "key_points": [
+        "hnRNPK and hnRNPA2B1 interact to regulate Tex14 and Ccdc66 splicing",
+        "SRRM1 is a potential downstream factor",
+        "Defines a meiotic splicing circuit"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1288",
+      "date_added": "2026-12-04",
+      "published": "2026-12-04",
+      "title": "An archaeal RNA methyltransferase generates N2,7-dimethylguanosine at the conserved ribosomal A site.",
+      "authors": "Tsai YL, Banco MT, Wolf EJ, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1288",
+      "url": "https://doi.org/10.1093/nar/gkag1288",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "The TK0807 enzyme from Thermococcus kodakarensis methylates guanosine at the N2 and N7 positions in helix 18 of 16S rRNA, producing m2,7G via an m7G intermediate. A 2.1 Å co-crystal structure shows how the substrate is recognised.",
+      "key_points": [
+        "Active on a structurally defined, base-paired substrate",
+        "Homologs exist in Pyrococcus abyssi and Archaeoglobus veneficus",
+        "A dual methylation strategy not described in any other domain of life"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1212",
+      "date_added": "2026-12-04",
+      "published": "2026-12-01",
+      "title": "OpenProt 3.0: a comprehensive multi-omics resource for non-canonical ORF discovery.",
+      "authors": "Trifiro FA, Vasylieva V, Leblanc S, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1212",
+      "url": "https://doi.org/10.1093/nar/gkag1212",
+      "topics": [
+        "RNA biology",
+        "Resource",
+        "Computational"
+      ],
+      "summary": "OpenProt 3.0 updates a proteogenomic resource for canonical and non-canonical open reading frames with more confident expression evidence. It adds entrapment-based FDR calibration for mass spectrometry, post-translational modification annotation and RiboCrypt translation profiles.",
+      "key_points": [
+        "Non-canonical proteins are called only from unique peptides",
+        "Integrates experimental and predicted translation efficiencies",
+        "Pairs with ORBL for ORF-level conservation and constraint"
+      ],
+      "data": "https://www.openprot.org/",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag907",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "TRACE: Topology-Aware Reconstruction through Hierarchical Composition and Expression-Scale Decoupling for Spatial Gene Expression Prediction.",
+      "authors": "Yang Z, Wang H, Hu J, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag907",
+      "url": "https://doi.org/10.1093/bioinformatics/btag907",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Machine learning"
+      ],
+      "summary": "TRACE predicts spatial gene expression from histology using topology-aware, frequency-decoupled representations, module-to-gene decoding and separate panel scale prediction. It achieved the best mean PCC50, MSE and MAE on four public datasets.",
+      "key_points": [
+        "One deterministic forward pass with no reference retrieval at test time",
+        "Recovers marker genes and tumour-boundary HER2/17q12 amplicon-associated expression",
+        "Ablations support each component"
+      ],
+      "data": "",
+      "code": "github.com/ShineHealing/TRACE"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag909",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "Comprehensive assessment of seven Hi-C-based scaffolding tools on complex eukaryotic genomes.",
+      "authors": "Li Y, Li D, Pan W, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag909",
+      "url": "https://doi.org/10.1093/bioinformatics/btag909",
+      "topics": [
+        "Methods",
+        "Benchmarking",
+        "Computational"
+      ],
+      "summary": "Seven Hi-C-based scaffolding tools were compared across 32 data combinations covering species, sequencing technologies, ploidy and Hi-C depth. YaHS and HapHiC gave the most robust, stable and highest-quality assemblies.",
+      "key_points": [
+        "Used BUSCO, QUAST, k-mer, QV, LAI, CRAQ and edison metrics",
+        "Also assessed complex genomic regions",
+        "Introduces the KETA k-mer evaluation tool"
+      ],
+      "data": "",
+      "code": "github.com/YanChunL/KETA"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag894",
+      "date_added": "2026-12-04",
+      "published": "2026-11-30",
+      "title": "Reframing Batch Effect Correction as a Continuous Transformation Learning Problem.",
+      "authors": "Harrar A, Shaham U",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag894",
+      "url": "https://doi.org/10.1093/bioinformatics/btag894",
+      "topics": [
+        "Methods",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "Batch effect correction is reframed as learning a continuous transformation between batches with flow-matching generative models. Corrected data stay in the original feature space, unlike methods that work in a shared latent space.",
+      "key_points": [
+        "Handles complex non-linear batch effects",
+        "Outperformed existing correction methods across multiple datasets",
+        "Interpretable and Python-based"
+      ],
+      "data": "",
+      "code": "github.com/shaham-lab/flow-matching-for-batch-effect-removal"
+    },
+    {
+      "id": "10.3389/fsurg.2026.1909804",
+      "date_added": "2026-12-04",
+      "published": "2026-11-18",
+      "title": "Total en bloc spondylectomy for a giant multisegmental lumbar chordoma with reconstruction using a 3D-printed prosthesis: a case report and systematic review.",
+      "authors": "Wang XC, Lan WQ, Luo YR, et al.",
+      "venue": "Frontiers in Surgery",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.3389/fsurg.2026.1909804",
+      "url": "https://doi.org/10.3389/fsurg.2026.1909804",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "A case report of a giant L2-L4 lumbar chordoma treated by staged total en bloc spondylectomy with a 3D-printed prosthesis, with a great vessel rupture repaired intraoperatively. A systematic review of 14 publications supports en bloc resection as the standard for better disease-free survival.",
+      "key_points": [
+        "Vascular injury needs immediate multidisciplinary management",
+        "3D-printed patient-specific implants give better stability than traditional reconstruction",
+        "Meticulous preoperative planning is key"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.3389/fmed.2026.2000428",
+      "date_added": "2026-12-04",
+      "published": "2026-11-18",
+      "title": "Rare giant dural chondroma of the convexity in an adolescent: a case report and literature review.",
+      "authors": "Chen X, Xu W, Wang Y, et al.",
+      "venue": "Frontiers in Medicine",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.3389/fmed.2026.2000428",
+      "url": "https://doi.org/10.3389/fmed.2026.2000428",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "A case report of a giant dural chondroma of the cerebral convexity in a 15-year-old, initially mistaken for a solitary fibrous tumour on imaging. Histology and an IDH1 R132C mutation supported the diagnosis, and chordoma is among the lesions to rule out.",
+      "key_points": [
+        "Brachyury-negative, S-100 and vimentin positive",
+        "No recurrence at three years after gross-total resection",
+        "Differential includes chondrosarcoma, meningioma with chondroplasia and chordoma"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.02.770983",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "KOBE: an integrated toolkit for evolutionary genomics analysis on multi-species A-to-I RNA editomes",
+      "authors": "Xie Q, Ma L, Cai W, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.02.770983",
+      "url": "https://doi.org/10.64898/2026.12.02.770983",
+      "topics": [
+        "RNA biology",
+        "RNA modifications",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "KOBE is an eight-module toolkit that adds orthology-based mapping, conservation assessment and site recovery to A-to-I RNA editing identification and differential analysis. It finds 104 conserved human-mouse editing sites and 37 conserved across four insect species.",
+      "key_points": [
+        "Conserved recoding events include GRIA2, ZNF397 and CDK13",
+        "Orthology-guided screening recovers sites missed by stringent de novo calling",
+        "Fully computational"
+      ],
+      "data": "",
+      "code": "github.com/mao1qaz/KOBE"
+    },
+    {
+      "id": "10.64898/2026.12.02.770884",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "Sparse anchoring and local junction resolution enable rapid and accurate spliced mapping of long-read RNA-seq in spearfish",
+      "authors": "Patro R.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.02.770884",
+      "url": "https://doi.org/10.64898/2026.12.02.770884",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Isoforms",
+        "Computational"
+      ],
+      "summary": "spearfish maps long-read RNA-seq with sparse seeds and local junction resolution, avoiding full base-level dynamic programming across introns. On simulated reads it recovers exact intron chains more often than minimap2 while using far less CPU time.",
+      "key_points": [
+        "Better oarfish quantification and fewer false novel transcripts in IsoQuant",
+        "Tested on 11 human and mouse ONT and PacBio datasets",
+        "Annotation can be supplied at mapping time without reindexing"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/2025.02.01.636056",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "Longitudinal structural variant phylogenies define tumor evolution under therapeutic selection pressure in metastatic prostate cancer",
+      "authors": "Liu Y, Lai J, Wood LD, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.1101/2025.02.01.636056",
+      "url": "https://doi.org/10.1101/2025.02.01.636056",
+      "topics": [
+        "Cancer genomics",
+        "Structural variants",
+        "Tumour evolution",
+        "Computational"
+      ],
+      "summary": "SVCFit estimates structural variant cellular fractions, SV-defined clones and evolution trees from bulk whole-genome sequencing. In longitudinal samples from metastatic castration-resistant prostate cancer patients on bipolar androgen therapy, highly rearranged subclones contract while others expand.",
+      "key_points": [
+        "Beat SVclone in 48 of 61 simulated conditions",
+        "Recovered the correct tree in 82 of 100 simulated longitudinal cases",
+        "Suggests SVs drive clonal selection under therapy"
+      ],
+      "data": "COMBAT trial NCT03554317",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.07.24.740598",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "Reading driver-mutation expression programs learned from bulk tumors in single cells",
+      "authors": "Ashford AJ, Lapadat A, Demir E.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.07.24.740598",
+      "url": "https://doi.org/10.64898/2026.07.24.740598",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Pan-cancer",
+        "Machine learning"
+      ],
+      "summary": "scOPE learns one linear expression program per driver mutation from bulk tumours and scores single cells with the weights frozen. Of 142 driver models across seven cancers, 75 reached out-of-fold AUROC of at least 0.70, and AML programs replicated across six cohorts.",
+      "key_points": [
+        "TP53 program separated mutant cells by DNA genotype",
+        "Karyotype programs tracked translocations and chr7 loss",
+        "Per-cell tests are limited by genotype-calling quality"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/2024.04.22.590610",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "FREDY: A comprehensive pipeline for detecting and characterizing exonization of TE-derived sequences",
+      "authors": "Mercuri RLV, Miller TLA, dos Santos FF, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.1101/2024.04.22.590610",
+      "url": "https://doi.org/10.1101/2024.04.22.590610",
+      "topics": [
+        "Cancer genomics",
+        "Isoforms",
+        "Long-read",
+        "Computational"
+      ],
+      "summary": "FREDY finds transposable element exonization in short- and long-read RNA-seq by combining transcript assembly, quantification, coding potential and protein-domain analysis. In cancer cell lines and glioma cohorts it found over 4,000 TE-derived exonization events.",
+      "key_points": [
+        "322 chimeric transcripts in K562 and U251 cells",
+        "4-5 chimeric isoform signatures stratified survival in LGG and GBM",
+        "Exonization alters coding potential and domains, e.g. KDM4A truncation"
+      ],
+      "data": "",
+      "code": "github.com/galantelab/fredy"
+    },
+    {
+      "id": "10.64898/2026.12.02.770950",
+      "date_added": "2026-12-04",
+      "published": "2026-12-03",
+      "title": "Characterization of DNA methylation profiles obtained from long-read sequencing of 12,983 All of Us participants",
+      "authors": "Thakur S, Li JL, Chang S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.02.770950",
+      "url": "https://doi.org/10.64898/2026.12.02.770950",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Epigenomics",
+        "Resource",
+        "Computational"
+      ],
+      "summary": "Methylation calls were extracted from PacBio and ONT long-read genomes in All of Us to build QC'd methylation matrices of over 22 million CpGs per platform. The study characterises technical and biological variation, platform concordance and epigenetic clock performance.",
+      "key_points": [
+        "The methylation calling model is the largest source of variation",
+        "Epigenetic clocks perform better on ONT than PacBio",
+        "Matrices and pipelines released as a resource"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.11.28.768767",
+      "date_added": "2026-12-04",
+      "published": "2026-11-30",
+      "title": "TRACE integrates spatial and single-cell transcriptomics to resolve cellular composition and tissue organization",
+      "authors": "Alif MN, Malik AA, Zhang J, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.28.768767",
+      "url": "https://doi.org/10.64898/2026.11.28.768767",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Deconvolution",
+        "Machine learning"
+      ],
+      "summary": "TRACE is a semi-supervised graph-based variational framework that jointly represents spatial spots and reference-derived pseudo-spots to estimate cell-type proportions. It beat competing methods on mouse embryo benchmarks and resolved malignant and nonmalignant populations in human colorectal cancer.",
+      "key_points": [
+        "Simplex-constrained decoder for proportions",
+        "Demonstrated on mouse embryo, colorectal cancer and olfactory bulb",
+        "Better compositional accuracy than competitors"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.11.30.770350",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "CARVE: State-Aware Single-Cell eQTL Mapping Guides Cell-Type Resolution in the Human Prefrontal Cortex",
+      "authors": "Chu Z, Song Y, Gerstein M.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.30.770350",
+      "url": "https://doi.org/10.64898/2026.11.30.770350",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Resource",
+        "Computational"
+      ],
+      "summary": "CARVE is a scalable Poisson mixed-effects framework for single-cell-resolution eQTL mapping with batched score testing. In 21 prefrontal cortex cell types it finds 27.3% more eGenes than pseudobulk and adds 14 GWAS loci.",
+      "key_points": [
+        "Genotype-by-state interactions resolve continuous neuronal gradients",
+        "Helps choose cell-type pooling resolution",
+        "Applied to Alzheimer's, schizophrenia and bipolar loci"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.11.30.770377",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "Longitudinal scRNAseq-derived tumor and immune cell state alterations define Ewing sarcoma heterogeneity",
+      "authors": "Pannucci A, Hawkins AG, Mukherjee E, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.30.770377",
+      "url": "https://doi.org/10.64898/2026.11.30.770377",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Sarcoma",
+        "Tumour evolution"
+      ],
+      "summary": "Single-cell RNA-seq of 105 high-risk Ewing sarcoma specimens, including paired primary and metastatic samples, with new workflows to define recurrent tumour metaprograms. An inflamed metaprogram with immune infiltration marks metastatic disease.",
+      "key_points": [
+        "Chromosome 16 loss goes with reduced antigen presentation and fewer infiltrating immune cells",
+        "Models how the microenvironment changes with progression",
+        "Mixed: new data plus computational workflows"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/2025.08.23.671943",
+      "date_added": "2026-12-04",
+      "published": "2026-12-02",
+      "title": "End-to-end proteogenomics for discovery of cryptic and non-canonical cancer proteoforms using long-read transcriptomics and multi-dimensional proteomics",
+      "authors": "Kulej K, Preska Steinberg A, Zhang J, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.1101/2025.08.23.671943",
+      "url": "https://doi.org/10.1101/2025.08.23.671943",
+      "topics": [
+        "Cancer genomics",
+        "Long-read",
+        "Isoforms",
+        "Sarcoma"
+      ],
+      "summary": "ProteomeGenerator3 pairs sample-specific long-read transcriptome assembly with deep multi-protease mass spectrometry to find the cryptic cancer dark proteome. In Ewing sarcoma it detected over 40,000 full-length transcripts and 12,189 proteoforms, 3,216 of them non-canonical.",
+      "key_points": [
+        "Novel isoforms, fusion transcripts and neogenes",
+        "72 tumour-specific proteoforms, reproduced in extra Ewing and DSRCT specimens",
+        "Open-source pipeline"
+      ],
+      "data": "",
+      "code": "github.com/kentsislab/proteomegenerator3"
+    },
     {
       "id": "10.1038/s41586-026-11379-6",
       "date_added": "2026-12-03",
