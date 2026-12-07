@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">Two modes of osimertinib resistance in EGFR-mutant lung</text>
+<!-- naive -->
+<rect x="20" y="150" width="130" height="92" rx="10" fill="#EAF1FA" stroke="#1E5FA8" stroke-width="2"/>
+<text x="85" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#1E5FA8">Treatment-naive</text>
+<text x="85" y="198" text-anchor="middle" font-size="13" fill="#2B3138">EGFR-mutant</text>
+<text x="85" y="216" text-anchor="middle" font-size="13" fill="#2B3138">adenocarcinoma</text>
+<path d="M150 196 L186 196" stroke="#2B3138" stroke-width="2.5"/><path d="M184 190 L196 196 L184 202Z" fill="#2B3138"/>
+<text x="168" y="184" text-anchor="middle" font-size="13" font-weight="700" fill="#C8323F">TKI</text>
+<!-- MRD bottleneck -->
+<path d="M200 140 L270 172 L270 220 L200 252 Z" fill="#FBF3E4" stroke="#D98A00" stroke-width="2"/>
+<text x="232" y="198" text-anchor="middle" font-size="14" font-weight="700" fill="#D98A00">MRD</text>
+<text x="232" y="216" text-anchor="middle" font-size="13" fill="#D98A00">bottleneck</text>
+<!-- branches -->
+<path d="M270 184 C 310 150, 330 110, 366 100" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<path d="M360 94 L372 100 L360 108Z" fill="#2B3138"/>
+<path d="M270 208 C 310 250, 330 292, 366 300" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<path d="M360 294 L372 300 L360 308Z" fill="#2B3138"/>
+<!-- mode A -->
+<rect x="376" y="56" width="248" height="106" rx="10" fill="#F4F8F2" stroke="#3C9A2E" stroke-width="2"/>
+<text x="500" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#3C9A2E">Mode 1</text>
+<rect x="386" y="94" width="126" height="26" rx="6" fill="#3C9A2E"/>
+<text x="449" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MAPK reactivated</text>
+<rect x="520" y="94" width="96" height="26" rx="6" fill="#6C9BD1"/>
+<text x="568" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">identity kept</text>
+<text x="500" y="144" text-anchor="middle" font-size="13" fill="#2B3138">still adenocarcinoma</text>
+<!-- mode B -->
+<rect x="376" y="238" width="248" height="106" rx="10" fill="#FBF0F1" stroke="#C8323F" stroke-width="2"/>
+<text x="500" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#C8323F">Mode 2</text>
+<rect x="386" y="276" width="104" height="26" rx="6" fill="#8A949E"/>
+<text x="438" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MAPK-low</text>
+<rect x="500" y="276" width="116" height="26" rx="6" fill="#C8323F"/>
+<text x="558" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">lineage plastic</text>
+<text x="500" y="326" text-anchor="middle" font-size="13" fill="#2B3138">poorly differentiated</text>
+<!-- footer -->
+<text x="20" y="298" font-size="13" fill="#8A949E">single-nucleus RNA-seq</text>
+<text x="20" y="316" font-size="13" fill="#8A949E">+ MAPK alterations,</text>
+<text x="20" y="334" font-size="13" fill="#8A949E">83 patient samples</text>
+<text x="320" y="378" text-anchor="middle" font-size="13" fill="#8A949E">MAPK output and lineage identity move together</text>
+</svg>

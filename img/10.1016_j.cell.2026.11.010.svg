@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">Centromere position stays put, methylation moves</text>
+<!-- pedigree -->
+<text x="20" y="62" font-size="14" font-weight="700" fill="#2B3138">Three-generation pedigree</text>
+<circle cx="70" cy="92" r="14" fill="#fff" stroke="#8A949E" stroke-width="2.5"/>
+<rect x="116" y="78" width="28" height="28" fill="#fff" stroke="#8A949E" stroke-width="2.5"/>
+<path d="M84 92 L116 92" stroke="#8A949E" stroke-width="2"/>
+<path d="M100 92 L100 120" stroke="#8A949E" stroke-width="2"/>
+<circle cx="100" cy="132" r="12" fill="#fff" stroke="#1E5FA8" stroke-width="2.5"/>
+<text x="124" y="137" font-size="13" fill="#8A949E">T2T genomes</text>
+<!-- chromosome -->
+<g transform="translate(250 0)">
+<rect x="0" y="70" width="110" height="16" rx="8" fill="#6C9BD1"/>
+<rect x="0" y="98" width="110" height="16" rx="8" fill="#6C9BD1"/>
+<rect x="38" y="82" width="34" height="20" fill="#D98A00" opacity="0.9"/>
+<text x="55" y="132" text-anchor="middle" font-size="13" fill="#D98A00">centromere</text>
+</g>
+<path d="M360 94 L408 140" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M290 94 L240 140" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="4 3"/>
+<!-- zoom array -->
+<rect x="30" y="160" width="580" height="24" rx="6" fill="#FBF3E4" stroke="#D98A00" stroke-width="2"/>
+<text x="610" y="154" text-anchor="end" font-size="13" fill="#D98A00">alpha-satellite array</text>
+<rect x="240" y="160" width="160" height="24" fill="#D98A00"/>
+<text x="320" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">dip region (CDR)</text>
+<!-- three cell states -->
+<g font-size="13">
+<text x="20" y="226" font-size="14" font-weight="700" fill="#1E5FA8">Blood cells</text>
+<text x="20" y="316" font-size="14" font-weight="700" fill="#C8323F">iPSCs</text>
+<text x="20" y="366" font-size="14" font-weight="700" fill="#3C9A2E">Differentiated</text>
+</g>
+<!-- methylation dots: PBMC -->
+<g>
+<circle cx="70" cy="244" r="6" fill="#2B3138"/><circle cx="110" cy="244" r="6" fill="#2B3138"/><circle cx="150" cy="244" r="6" fill="#2B3138"/><circle cx="190" cy="244" r="6" fill="#2B3138"/><circle cx="230" cy="244" r="6" fill="#2B3138"/>
+<circle cx="270" cy="244" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/><circle cx="310" cy="244" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/><circle cx="350" cy="244" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/><circle cx="390" cy="244" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/>
+<circle cx="430" cy="244" r="6" fill="#2B3138"/><circle cx="470" cy="244" r="6" fill="#2B3138"/><circle cx="510" cy="244" r="6" fill="#2B3138"/><circle cx="550" cy="244" r="6" fill="#2B3138"/><circle cx="590" cy="244" r="6" fill="#2B3138"/>
+</g>
+<text x="330" y="270" text-anchor="middle" font-size="13" fill="#2B3138">CDR hypomethylated</text>
+<!-- iPSC -->
+<g>
+<circle cx="70" cy="296" r="6" fill="#2B3138"/><circle cx="110" cy="296" r="6" fill="#2B3138"/><circle cx="150" cy="296" r="6" fill="#2B3138"/><circle cx="190" cy="296" r="6" fill="#2B3138"/><circle cx="230" cy="296" r="6" fill="#2B3138"/>
+<circle cx="270" cy="296" r="6" fill="#2B3138"/><circle cx="310" cy="296" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/><circle cx="350" cy="296" r="6" fill="#2B3138"/><circle cx="390" cy="296" r="6" fill="#2B3138"/>
+<circle cx="430" cy="296" r="6" fill="#2B3138"/><circle cx="470" cy="296" r="6" fill="#2B3138"/><circle cx="510" cy="296" r="6" fill="#2B3138"/><circle cx="550" cy="296" r="6" fill="#2B3138"/><circle cx="590" cy="296" r="6" fill="#2B3138"/>
+</g>
+<text x="330" y="322" text-anchor="middle" font-size="13" fill="#C8323F">dip attenuated</text>
+<!-- differentiated -->
+<g>
+<circle cx="70" cy="346" r="6" fill="#2B3138"/><circle cx="110" cy="346" r="6" fill="#2B3138"/><circle cx="150" cy="346" r="6" fill="#2B3138"/><circle cx="190" cy="346" r="6" fill="#2B3138"/><circle cx="230" cy="346" r="6" fill="#2B3138"/>
+<circle cx="270" cy="346" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/><circle cx="310" cy="346" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/><circle cx="350" cy="346" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/><circle cx="390" cy="346" r="6" fill="#fff" stroke="#2B3138" stroke-width="2"/>
+<circle cx="430" cy="346" r="6" fill="#2B3138"/><circle cx="470" cy="346" r="6" fill="#2B3138"/><circle cx="510" cy="346" r="6" fill="#2B3138"/><circle cx="550" cy="346" r="6" fill="#2B3138"/><circle cx="590" cy="346" r="6" fill="#2B3138"/>
+</g>
+<text x="330" y="378" text-anchor="middle" font-size="13" fill="#3C9A2E">dip restored</text>
+<text x="620" y="226" text-anchor="end" font-size="13" fill="#8A949E">filled = methylated</text>
+<path d="M610 258 L610 282" stroke="#C8323F" stroke-width="2.5"/><path d="M604 280 L610 291 L616 280Z" fill="#C8323F"/>
+<path d="M610 308 L610 332" stroke="#3C9A2E" stroke-width="2.5"/><path d="M604 330 L610 341 L616 330Z" fill="#3C9A2E"/>
+</svg>
