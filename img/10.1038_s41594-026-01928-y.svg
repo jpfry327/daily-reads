@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">Genuine-Seq: off-target breaks that join</text>
+<!-- chromosome A -->
+<text x="24" y="118" font-size="14" font-weight="700" fill="#2B3138">Chromosome A</text>
+<rect x="24" y="82" width="260" height="20" rx="10" fill="#8A949E"/>
+<path d="M70 60 L80 80 L90 60Z" fill="#C8323F"/>
+<text x="80" y="52" text-anchor="middle" font-size="13" fill="#C8323F">off-target 1</text>
+<path d="M200 60 L210 80 L220 60Z" fill="#3C9A2E"/>
+<text x="210" y="52" text-anchor="middle" font-size="13" fill="#3C9A2E">on-target</text>
+<!-- chromosome B -->
+<text x="356" y="118" font-size="14" font-weight="700" fill="#2B3138">Chromosome B</text>
+<rect x="356" y="82" width="260" height="20" rx="10" fill="#8A949E"/>
+<path d="M470 60 L480 80 L490 60Z" fill="#C8323F"/>
+<text x="480" y="52" text-anchor="middle" font-size="13" fill="#C8323F">off-target 2</text>
+<!-- Cas9 -->
+<ellipse cx="320" cy="156" rx="46" ry="18" fill="#1E5FA8"/>
+<text x="320" y="161" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Cas nuclease</text>
+<!-- breaks in 3D proximity -->
+<rect x="20" y="186" width="600" height="92" rx="10" fill="#F4F6F8" stroke="#8A949E"/>
+<text x="34" y="208" font-size="14" font-weight="700" fill="#2B3138">Two breaks in spatial proximity are misjoined</text>
+<rect x="60" y="226" width="110" height="18" rx="9" fill="#8A949E"/><rect x="170" y="226" width="50" height="18" rx="9" fill="#C8323F"/>
+<rect x="420" y="226" width="110" height="18" rx="9" fill="#8A949E"/><rect x="370" y="226" width="50" height="18" rx="9" fill="#C8323F"/>
+<path d="M240 235 L350 235" stroke="#2B3138" stroke-width="2.5"/><path d="M340 229 L350 235 L340 241Z" fill="#2B3138"/>
+<text x="295" y="258" text-anchor="middle" font-size="13" fill="#2B3138">translocation</text>
+<!-- readout -->
+<rect x="20" y="292" width="290" height="96" rx="10" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="34" y="316" font-size="14" font-weight="700" fill="#1E5FA8">Sequencing readout</text>
+<text x="34" y="340" font-size="13" fill="#2B3138">short indels at each break</text>
+<text x="34" y="362" font-size="13" fill="#2B3138">plus junctions between breaks</text>
+<rect x="330" y="292" width="290" height="96" rx="10" fill="#fff" stroke="#C8323F" stroke-width="2"/>
+<text x="344" y="316" font-size="14" font-weight="700" fill="#C8323F">New finding</text>
+<text x="344" y="340" font-size="13" fill="#2B3138">off-target to off-target</text>
+<text x="344" y="362" font-size="13" fill="#2B3138">translocations, missed by assays</text>
+</svg>

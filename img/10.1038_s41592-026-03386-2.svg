@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#2B3138">TAI-seq: three readouts from one T cell</text>
+<!-- one cell at left -->
+<circle cx="88" cy="200" r="58" fill="#EAF1FA" stroke="#1E5FA8" stroke-width="3"/>
+<circle cx="88" cy="200" r="22" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<text x="88" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#2B3138">T cell</text>
+<!-- three layers -->
+<g>
+<rect x="190" y="62" width="200" height="74" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="206" y="86" font-size="14" font-weight="700" fill="#1E5FA8">T  Transcriptome</text>
+<text x="206" y="108" font-size="13" fill="#2B3138">gene expression</text>
+<rect x="190" y="162" width="200" height="74" rx="8" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="206" y="186" font-size="14" font-weight="700" fill="#3C9A2E">A  Accessible chromatin</text>
+<text x="206" y="208" font-size="13" fill="#2B3138">open regulatory DNA</text>
+<rect x="190" y="262" width="200" height="74" rx="8" fill="#fff" stroke="#D98A00" stroke-width="2"/>
+<text x="206" y="286" font-size="14" font-weight="700" fill="#D98A00">I  Immune repertoire</text>
+<text x="206" y="308" font-size="13" fill="#2B3138">full-length TCR</text>
+</g>
+<path d="M146 180 L186 100" stroke="#8A949E" stroke-width="2"/>
+<path d="M146 200 L186 200" stroke="#8A949E" stroke-width="2"/>
+<path d="M146 220 L186 300" stroke="#8A949E" stroke-width="2"/>
+<!-- right: state path with checkpoints -->
+<rect x="418" y="62" width="206" height="274" rx="10" fill="#F4F6F8" stroke="#8A949E"/>
+<text x="521" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">T cell states</text>
+<circle cx="450" cy="120" r="16" fill="#1E5FA8"/><text x="476" y="125" font-size="13" fill="#2B3138">naive</text>
+<path d="M450 138 L450 168" stroke="#8A949E" stroke-width="3"/>
+<rect x="436" y="170" width="28" height="12" rx="3" fill="#C8323F"/>
+<text x="476" y="180" font-size="13" font-weight="700" fill="#C8323F">chromatin checkpoint</text>
+<path d="M450 184 L450 216" stroke="#8A949E" stroke-width="3"/>
+<circle cx="450" cy="232" r="16" fill="#D98A00"/><text x="476" y="237" font-size="13" fill="#2B3138">effector</text>
+<path d="M450 250 L450 270" stroke="#8A949E" stroke-width="3"/>
+<rect x="436" y="272" width="28" height="12" rx="3" fill="#C8323F"/>
+<text x="476" y="282" font-size="13" font-weight="700" fill="#C8323F">checkpoint</text>
+<path d="M450 286 L450 300" stroke="#8A949E" stroke-width="3"/>
+<circle cx="450" cy="316" r="14" fill="#3C9A2E"/><text x="476" y="321" font-size="13" fill="#2B3138">memory</text>
+<path d="M390 200 L416 200" stroke="#2B3138" stroke-width="2.5"/><path d="M414 194 L424 200 L414 206Z" fill="#2B3138"/>
+<text x="320" y="372" text-anchor="middle" font-size="13" fill="#2B3138">TCR catch-bond mechanics shape clonal selection</text>
+</svg>
