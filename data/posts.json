@@ -1,13 +1,516 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-08T11:30:00Z",
+  "updated": "2026-12-09T11:30:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41594-026-01944-y",
-    "10.1038/s41592-026-03386-2",
-    "10.1038/s41594-026-01928-y"
+    "10.1038/s41588-026-02869-4",
+    "10.1016/j.molcel.2026.10.010",
+    "10.1016/j.molcel.2026.11.013"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41588-026-02869-4",
+      "date_added": "2026-12-09",
+      "published": "2026-12-08",
+      "title": "Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma.",
+      "authors": "Maura F, Freeman CL, Maclachlan KH, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02869-4",
+      "url": "https://doi.org/10.1038/s41588-026-02869-4",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Immuno-oncology",
+        "Tumour evolution"
+      ],
+      "summary": "Whole-genome sequencing of myeloma cells from 102 patients treated with anti-BCMA CAR-T or T cell engagers linked suboptimal response to high genomic complexity (e.g. TP53 alterations) and mutations in plasma cell identity genes. Single-cell RNA sequencing of 16 patients showed that CAR-T nonresponders had proliferative myeloma cells with reduced BCMA expression and depleted plasma cell programs, termed 'plasma cell identity escape'. Mouse models functionally validated this evolution toward a lineage-divergent, therapy-resistant state.",
+      "key_points": [
+        "WGS of 102 patients on anti-BCMA CAR-T or TCE therapy",
+        "Primary resistance tied to genomic complexity and loss of plasma cell identity programs",
+        "Nonresponder tumours showed CD8 T cell activation and exhaustion; validated in mouse models"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02869-4.svg",
+        "caption": "Responder myeloma cells with high BCMA are killed by CAR-T, whereas nonresponders with low BCMA and lost plasma cell identity escape and exhaust the CAR-T cell.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.molcel.2026.10.010",
+      "date_added": "2026-12-09",
+      "published": "2026-12-07",
+      "title": "RBM33 induces leukemogenic chromatin remodeling in AML through eRNA m6A demethylation.",
+      "authors": "Yu F, Jin W, Wang Y, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.10.010",
+      "url": "https://doi.org/10.1016/j.molcel.2026.10.010",
+      "topics": [
+        "RNA biology",
+        "RNA modifications",
+        "Epigenomics"
+      ],
+      "summary": "In acute myeloid leukemia, RBM33 promotes leukemogenesis by facilitating m6A demethylation of SEMA3B/3F enhancer RNA. Demethylation destabilizes the eRNA, weakens enhancer-promoter looping and suppresses the tumour suppressors SEMA3B and SEMA3F, while SND1 and PRMT5 recognize m6A-modified eRNA and promote H3R2me2/H3R8me2 deposition.",
+      "key_points": [
+        "RBM33 drives m6A demethylation of SEMA3B/3F eRNA in AML",
+        "eRNA m6A shapes chromatin state and enhancer-promoter looping",
+        "SND1 and PRMT5 read m6A eRNA to deposit H3R2me2 and H3R8me2"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.10.010.svg",
+        "caption": "In AML, RBM33 removes m6A from SEMA3B/3F enhancer RNA, destabilising it and weakening the enhancer-promoter loop that normally keeps the genes on.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.molcel.2026.11.013",
+      "date_added": "2026-12-09",
+      "published": "2026-12-07",
+      "title": "Unfolded proteins drive m6A-dependent paraspeckle collapse to facilitate RNA export.",
+      "authors": "Sun X, Shao J, Wu Z, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.11.013",
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.013",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "Paraspeckles collapse at the onset of protein conformational stress by sensing unfolded paraspeckle proteins, which facilitates nuclear export of stress-associated RNAs sequestered in them. Maintaining their liquid-like properties requires a single m6A site on NEAT1 that recruits YTHDC1 and CPSF5 to promote NEAT1 polyadenylation; erasing this site promotes heat shock-induced apoptosis.",
+      "key_points": [
+        "Paraspeckles act as immediate sensors of unfolded protein stress",
+        "Collapse releases sequestered stress-associated RNAs for nuclear export",
+        "A single m6A site on NEAT1 (YTHDC1, CPSF5) is needed for correct assembly"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.11.013.svg",
+        "caption": "Unfolded proteins collapse paraspeckles, releasing held RNAs for nuclear export, while an m6A site on NEAT1 (YTHDC1, CPSF5) keeps them assembled.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1093/nar/gkag1203",
+      "date_added": "2026-12-09",
+      "published": "2026-11-13",
+      "title": "VastDB 2.0: a multispecies atlas of alternative splicing profiles, evolution, and function",
+      "authors": "Bódalo-Zapata I, Bonnal S, Hermoso Pulido T, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1203",
+      "url": "https://doi.org/10.1093/nar/gkag1203",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Resource",
+        "Computational"
+      ],
+      "summary": "VastDB 2.0 expands this alternative splicing database to 26 animal species and 7769 RNA-seq samples, with broader exon-level evolutionary relationships. It adds a manually curated functional classification of 12,476 splicing event annotations and a redesigned web interface.",
+      "key_points": [
+        "26 animal species, 7769 RNA-seq samples",
+        "Expanded exon conservation, gain and loss across the phylogeny",
+        "12,476 curated functional annotations of splicing events"
+      ],
+      "data": "Freely available at https://vastdb.crg.eu",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13059-026-04342-1",
+      "date_added": "2026-12-09",
+      "published": "2026-12-08",
+      "title": "STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits",
+      "authors": "Kvastad L, Kollotzek A, Saghaleyni R, et al.",
+      "venue": "Genome Biology",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13059-026-04342-1",
+      "url": "https://doi.org/10.1186/s13059-026-04342-1",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Computational"
+      ],
+      "summary": "Develops STEAM, a permutation-based framework integrating genetically implicated disease genes with spatial transcriptomic data. Across 31 human and mouse datasets, eight organs and 32 diseases it identifies trait-enriched structures, reveals disease-associated niches and supports spatial prioritisation of drug targets.",
+      "key_points": [
+        "Permutation testing of genetically implicated genes in space",
+        "31 datasets, eight organs, 32 diseases",
+        "R package provided"
+      ],
+      "data": "31 human and mouse spatial transcriptomics datasets",
+      "code": "STEAM R package"
+    },
+    {
+      "id": "10.1016/j.tig.2026.11.004",
+      "date_added": "2026-12-09",
+      "published": "2026-12-07",
+      "title": "Genetic buffering by the RNA splicing machinery",
+      "authors": "Shang X, Cao Y, Ma L",
+      "venue": "Trends in Genetics",
+      "type": "Article",
+      "tier": "review",
+      "doi": "10.1016/j.tig.2026.11.004",
+      "url": "https://doi.org/10.1016/j.tig.2026.11.004",
+      "topics": [
+        "RNA biology",
+        "Splicing"
+      ],
+      "summary": "Reviews RNA-based buffering of genetic variation, examining how spliceosome-mediated splicing contributes to mutational robustness. It discusses how splicing buffering may shape adaptation and reproductive barriers and compares it with HSP90 protein-folding buffering.",
+      "key_points": [
+        "Splicing as a layer of mutational robustness",
+        "Compares splicing and HSP90 buffering",
+        "Implications for splicing-targeted therapies"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-78923-w",
+      "date_added": "2026-12-09",
+      "published": "2026-11-03",
+      "title": "Visual LLM-guided consensus spatial domain detection with L-STAR",
+      "authors": "Zhao C, Ji Z",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-78923-w",
+      "url": "https://doi.org/10.1038/s41467-026-78923-w",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "Develops L-STAR, which uses a large language model to visually compare and rank spatial domain maps from candidate methods and then builds a consensus map from the top-ranked ones. Across tissues, species and technologies it matched expert annotations more closely than individual methods or fixed-set consensus.",
+      "key_points": [
+        "LLM compares and ranks spatial domain maps",
+        "Consensus map from highest-ranked methods",
+        "Rankings reproducible; domains given meaningful names"
+      ],
+      "data": "Public spatial transcriptomics datasets across tissues, species and technologies",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag911",
+      "date_added": "2026-12-09",
+      "published": "2026-12-08",
+      "title": "Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL",
+      "authors": "Guo Z, Du X, Cao Y, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag911",
+      "url": "https://doi.org/10.1093/bioinformatics/btag911",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Epigenomics",
+        "Computational"
+      ],
+      "summary": "Presents scHetGTL, a heterogeneous graph learning framework that transfers cell-type labels from scRNA-seq to scATAC-seq, modelling intra- and inter-modality relations. It performs strongly on benchmarks in closed- and open-set settings and, in human glioblastoma, resolves OPC-like and AC-like malignant states from scATAC-seq.",
+      "key_points": [
+        "Heterogeneous graph with two cell node types",
+        "Improves open-set detection of reference-absent cell types",
+        "Applied to glioblastoma scATAC-seq"
+      ],
+      "data": "Multiple benchmark datasets and a human glioblastoma dataset",
+      "code": "https://github.com/zhyu-lab/schetgtl"
+    },
+    {
+      "id": "10.1158/0008-5472.CAN-25-1550",
+      "date_added": "2026-12-09",
+      "published": "2026-12-08",
+      "title": "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems",
+      "authors": "Luthria K, Schultheiss PJ, Shah P, et al.",
+      "venue": "Cancer Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1158/0008-5472.CAN-25-1550",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-25-1550",
+      "topics": [
+        "Cancer genomics",
+        "Spatial",
+        "Single-cell"
+      ],
+      "summary": "Presents SAM-T, which couples local tumour stiffness from atomic force microscopy with histology, spatial transcriptomics and single-nucleus RNA-seq from the same tumour. In NSCLC, NSCLC brain metastasis and PDAC it found mechanosensitive programs enriched in malignant cells in stiffer regions and a mechanical-immune-stromal axis in PDAC.",
+      "key_points": [
+        "Links local stiffness to cell states at single-cell resolution",
+        "Conserved mechanosensitive programs in malignant cells",
+        "Mechanical-immune-stromal axis in PDAC"
+      ],
+      "data": "New AFM, spatial transcriptomics and snRNA-seq from patient tumours",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.06.771656",
+      "date_added": "2026-12-09",
+      "published": "2026-12-09",
+      "title": "Adding new transcripts and fusion junctions to reference annotations from nanopore direct RNA reads with Autoref",
+      "authors": "Shirokikh N, Sathishkumar P, Dao B, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.06.771656",
+      "url": "https://doi.org/10.64898/2026.12.06.771656",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Isoforms",
+        "Computational"
+      ],
+      "summary": "Autoref assembles unannotated transcripts from spliced alignments of nanopore direct RNA reads, filters them by explicit rules and appends them to the reference annotation. It also reports fusion and back-splice junctions within single reads. In a blind synthetic benchmark its F1 was 0.513 against at most 0.345 for four major assemblers, though it trailed on public spike-ins.",
+      "key_points": [
+        "Extends a reference annotation with new transcripts from direct RNA reads",
+        "Reports fusion and back-splice junctions from single reads",
+        "Led a synthetic benchmark (F1 0.513 vs at most 0.345) but trailed on public spike-ins"
+      ],
+      "data": "Synthetic benchmark, public spike-ins, HEK293T samples, mouse and Arabidopsis collections",
+      "code": "Executables and benchmark scripts at https://github.com/Arnaroo/Autoref (source not released)"
+    },
+    {
+      "id": "10.64898/2026.12.08.772123",
+      "date_added": "2026-12-09",
+      "published": "2026-12-08",
+      "title": "Systematic Benchmarking of Sequencing-based Spatial Transcriptomics Workflows",
+      "authors": "Xu Y, You Y, You Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.08.772123",
+      "url": "https://doi.org/10.64898/2026.12.08.772123",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Benchmarking",
+        "Computational"
+      ],
+      "summary": "SpaBench evaluates 400 analytical workflows for spatial domain identification across Visium, Visium HD, Slide-seq and Stereo-seq, using 12 datasets from 8 tissue types. Sample characteristics had the largest effect on accuracy, followed by clustering algorithm, while normalization and feature selection mattered little. Hyperparameter optimization improved 88.6% of workflows.",
+      "key_points": [
+        "400 workflows, 4,663 results, 50,000 parameter trials",
+        "Sample characteristics and clustering choice matter most; stlearn and SpaGCN were accurate by default",
+        "Interactive web app SpaBench Explorer provided"
+      ],
+      "data": "12 public datasets with ground-truth labels",
+      "code": "Not stated in abstract"
+    },
+    {
+      "id": "10.64898/2026.12.03.771101",
+      "date_added": "2026-12-09",
+      "published": "2026-12-04",
+      "title": "MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics",
+      "authors": "Yang Z, Shang L",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.03.771101",
+      "url": "https://doi.org/10.64898/2026.12.03.771101",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Computational"
+      ],
+      "summary": "MANGO detects higher-order spatial co-localization of multiple cell types across spatial scales, rather than only pairwise relationships. In simulations it had low false positives and higher power than pairwise approaches. In triple-negative breast cancer MIBI-TOF data it found B, CD4+ T and CD8+ T cell aggregates that pairwise testing missed.",
+      "key_points": [
+        "Tests co-localization of more than two cell types at multiple scales",
+        "Higher power than pairwise tests in simulations",
+        "Applied to TNBC MIBI-TOF, mouse brain Deep-STARmap and Alzheimer model STARmap PLUS data"
+      ],
+      "data": "Public spatial omics datasets (TNBC MIBI-TOF, Deep-STARmap, STARmap PLUS)",
+      "code": "https://github.com/ZihanYang030/mango"
+    },
+    {
+      "id": "10.64898/2026.12.04.771369",
+      "date_added": "2026-12-09",
+      "published": "2026-12-05",
+      "title": "Flow matching-based transcript assignment with EBB&Flow",
+      "authors": "Tosh C, Quinn J, Tansey W, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.771369",
+      "url": "https://doi.org/10.64898/2026.12.04.771369",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Single-cell",
+        "Computational"
+      ],
+      "summary": "EBB&Flow is a self-supervised flow matching model that assigns transcripts from imaging-based spatial transcriptomics to their cells of origin, including cells missed by segmentation. Across 13 datasets, five platforms and seven tissues it lowered transcript spillover and increased concordance with matched scRNA-seq. Current 2D nuclei segmentation lost a median of 53% of cells, which it recovered.",
+      "key_points": [
+        "Treats transcript-to-cell assignment as a transport problem",
+        "Splits undersegmented cells and discovers cells missed in segmentation",
+        "Benchmarked on 13 datasets, 5 commercial platforms, 7 tissue types"
+      ],
+      "data": "13 public imaging-based spatial datasets",
+      "code": "Open source at https://tansey-lab.github.io/ebbflow"
+    },
+    {
+      "id": "10.64898/2026.12.02.770482",
+      "date_added": "2026-12-09",
+      "published": "2026-12-03",
+      "title": "NEST: Spatial transcriptome reconstruction with native gene anchoring and selective graph learning",
+      "authors": "Liu T, He Y, Li H, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.02.770482",
+      "url": "https://doi.org/10.64898/2026.12.02.770482",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "NEST completes unmeasured genes and reconstructs zero-valued expression in spatial transcriptomics, anchoring predictions to measured expression and limiting graph propagation across distinct expression states. It achieved leading reconstruction performance across 51 datasets. In lung adenocarcinoma Xenium-Visium HD data, panel-missing genes reached a median AUC of 0.801.",
+      "key_points": [
+        "Gene completion and zero-entry reconstruction in one framework",
+        "Evaluated on 51 datasets across spatial technologies",
+        "Improved cell-type clustering in STARmap mouse brain (NMI 0.608 to 0.672)"
+      ],
+      "data": "51 public spatial transcriptomics datasets",
+      "code": "Not stated in abstract"
+    },
+    {
+      "id": "10.64898/2026.12.02.770588",
+      "date_added": "2026-12-09",
+      "published": "2026-12-03",
+      "title": "NICHESv2: edge-level ligand-receptor communication analysis with deterministic scoring and flexible neighborhood aggregation",
+      "authors": "Wang N, Aracena D, Edelstein S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.02.770588",
+      "url": "https://doi.org/10.64898/2026.12.02.770588",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Spatial",
+        "Computational"
+      ],
+      "summary": "NICHESv2 scores ligand-receptor communication deterministically at cell-cell pair resolution with a sparse model that scales to tissue atlas size. Its aggregation framework splits each cell's neighborhood into five directional categories while keeping sender and receiver identities. Applied to a post-pneumonectomy lung regeneration atlas of about 330,000 cells, it resolved a regeneration-emergent transitional-epithelial niche.",
+      "key_points": [
+        "Cell-pair resolution communication scoring that scales to atlases",
+        "Five directional neighborhood categories preserving sender and receiver",
+        "Exports to TissuePlex for interactive visualization"
+      ],
+      "data": "Post-pneumonectomy lung regeneration atlas (about 330,000 cells)",
+      "code": "Not stated in abstract"
+    },
+    {
+      "id": "10.64898/2026.12.07.772129",
+      "date_added": "2026-12-09",
+      "published": "2026-12-08",
+      "title": "The juxtaposition index J maps where spatial expression domains meet, with a spectral test for every gene pair",
+      "authors": "Song J, Kim J, Yoo J, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.07.772129",
+      "url": "https://doi.org/10.64898/2026.12.07.772129",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Computational"
+      ],
+      "summary": "The juxtaposition index J measures whether one gene rises where another falls across tissue edges, with a spectral test for every gene pair. Conventional tests rejected 45-88% of rotated cross-donor pairs against 5.3% for J's spectral test. One CPU thread scored all 7,998,000 pairs of 4,000 genes in 1.5 s.",
+      "key_points": [
+        "Boundary J and regional J locate where expression domains meet",
+        "Spectral test is better calibrated than conventional tests",
+        "Scores about 8 million gene pairs in seconds on one CPU thread"
+      ],
+      "data": "Public spatial data including colorectal tumour and cortex datasets, plus simulations",
+      "code": "Not stated in abstract"
+    },
+    {
+      "id": "10.64898/2026.12.01.770421",
+      "date_added": "2026-12-09",
+      "published": "2026-12-07",
+      "title": "Recurrent Malignant States and Altered Intercellular Communication in Primary and Lung Metastatic Osteosarcoma",
+      "authors": "Kim E, Kao A, Dereschuk K, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.01.770421",
+      "url": "https://doi.org/10.64898/2026.12.01.770421",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Spatial",
+        "Sarcoma"
+      ],
+      "summary": "Integrating single-cell RNA-seq from 13 primary and 9 lung metastatic osteosarcoma samples (162,802 cells) identified six malignant subclusters, including proliferative, chondroblastic and interferon-signaling states. These states were present in both primary and metastatic tumours, while metastases showed more inferred cell-cell interactions. Visium spatial data and an independent scRNA-seq cohort supported the findings.",
+      "key_points": [
+        "Six recurrent malignant states shared by primary and lung metastatic tumours",
+        "Metastases show altered intercellular communication, including reduced MHC-II signaling with myeloid cells",
+        "Validated in Visium and an independent scRNA-seq cohort"
+      ],
+      "data": "Integrated public scRNA-seq cohort, Visium cohort and validation scRNA-seq cohort",
+      "code": "Not stated in abstract"
+    },
+    {
+      "id": "10.64898/2026.12.04.771416",
+      "date_added": "2026-12-09",
+      "published": "2026-12-08",
+      "title": "The genotype-shaped DNA methylation landscape of pheochromocytoma and paraganglioma: endpoint-dependent detectability of metastasis imprints in primary tumors and their amplification in metastatic tissue",
+      "authors": "Cui D, Ma X, Kong Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.771416",
+      "url": "https://doi.org/10.64898/2026.12.04.771416",
+      "topics": [
+        "Cancer genomics",
+        "Epigenomics",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "Analysis of TCGA-PCPG 450K methylation and GSE62231 showed that the methylome is dominated by germline genotype, with SDHx tumours carrying a hypermethylator phenotype. Metastasis-associated hypermethylation was detectable against a clinically ascertained endpoint but null against the legacy WHO-2004 pathology label. The authors conclude that classifier failure is an endpoint-quality problem rather than a molecular-modality one.",
+      "key_points": [
+        "SDHx-mutant tumours show CIMP; methylome clusters recover known taxonomy",
+        "Metastasis imprint is modest, detectable only with clean clinical endpoints",
+        "Dose-response also reproduced in TCGA-ACC and TCGA-UCEC"
+      ],
+      "data": "TCGA-PCPG, GSE62231, GSE43293, TCGA-ACC, TCGA-UCEC (public)",
+      "code": "Not stated in abstract"
+    },
+    {
+      "id": "10.64898/2026.12.01.770523",
+      "date_added": "2026-12-09",
+      "published": "2026-12-08",
+      "title": "Mechanosensing machinery in human bladder tumors is a myeloid program",
+      "authors": "Chen W, Zhong C, Yin L, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.01.770523",
+      "url": "https://doi.org/10.64898/2026.12.01.770523",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Immuno-oncology",
+        "Computational"
+      ],
+      "summary": "A scan of GEO identified 21 bulk expression matrices (2,474 samples) and 13 single-cell or spatial datasets (1,227,041 cells and spots), which were used to test a 24-gene mechanosensing panel in bladder cancer. Only the YAP-target module rose with stage beyond random gene sets, and mechanosensing machinery was biased towards myeloid cells. No panel feature separated BCG-naive from BCG-recurrent or unresponsive disease.",
+      "key_points": [
+        "YAP-target module is stage-graded (pooled Hedges g +1.08) and reproduced in TCGA-BLCA",
+        "Myeloid cells carry more machinery than T and NK cells",
+        "No association with BCG response or prognosis at the power available"
+      ],
+      "data": "Public GEO bulk, single-cell and spatial datasets, TCGA-BLCA",
+      "code": "Not stated in abstract"
+    },
     {
       "id": "10.1038/s41594-026-01944-y",
       "date_added": "2026-12-08",

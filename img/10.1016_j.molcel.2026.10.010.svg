@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">RBM33 erases eRNA m6A in AML</text>
+<text x="320" y="62" text-anchor="middle" font-size="14" fill="#8A949E">SEMA3B/3F enhancer-promoter locus</text>
+<!-- top: normal -->
+<text x="40" y="100" font-size="14" font-weight="bold" fill="#3C9A2E">m6A-marked eRNA</text>
+<path d="M140 172 C160 110 280 110 300 170" fill="none" stroke="#3C9A2E" stroke-width="3"/>
+<rect x="100" y="170" width="40" height="14" fill="#D98A00"/><text x="120" y="204" text-anchor="middle" font-size="13" fill="#2B3138">Enhancer</text>
+<rect x="280" y="170" width="40" height="14" fill="#1E5FA8"/><text x="300" y="204" text-anchor="middle" font-size="13" fill="#2B3138">SEMA3B/3F</text>
+<circle cx="120" cy="140" r="17" fill="#3C9A2E"/><text x="120" y="145" text-anchor="middle" font-size="13" fill="#fff">m6A</text><line x1="120" y1="157" x2="120" y2="170" stroke="#2B3138" stroke-width="2"/>
+<text x="440" y="140" font-size="13" fill="#2B3138">SND1 + PRMT5 read m6A</text>
+<text x="440" y="160" font-size="13" fill="#2B3138">H3R2me2 / H3R8me2</text>
+<text x="440" y="180" font-size="13" fill="#3C9A2E">Looping on, genes expressed</text>
+<line x1="40" y1="228" x2="600" y2="228" stroke="#8A949E" stroke-dasharray="5 5"/>
+<!-- bottom: AML -->
+<text x="40" y="262" font-size="14" font-weight="bold" fill="#C8323F">AML with RBM33</text>
+<rect x="100" y="332" width="40" height="14" fill="#D98A00"/><text x="120" y="366" text-anchor="middle" font-size="13" fill="#2B3138">Enhancer</text>
+<rect x="400" y="332" width="40" height="14" fill="#1E5FA8"/><text x="420" y="366" text-anchor="middle" font-size="13" fill="#2B3138">SEMA3B/3F</text>
+<path d="M120 332 q-10 -30 10 -36" fill="none" stroke="#C8323F" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="150" y="300" font-size="13" fill="#C8323F">eRNA unstable</text>
+<rect x="190" y="310" width="62" height="24" rx="12" fill="#C8323F"/><text x="221" y="327" text-anchor="middle" font-size="13" fill="#fff">RBM33</text>
+<text x="300" y="300" font-size="22" fill="#C8323F">✕</text><text x="330" y="300" font-size="13" fill="#C8323F">Loop weakened</text>
+<text x="470" y="340" font-size="13" fill="#C8323F">Tumour suppressors off</text>
+<text x="470" y="358" font-size="13" fill="#2B3138">Leukemogenesis</text>
+</svg>
