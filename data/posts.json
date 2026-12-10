@@ -1,13 +1,526 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-09T11:30:00Z",
+  "updated": "2026-12-10T11:30:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41588-026-02869-4",
-    "10.1016/j.molcel.2026.10.010",
-    "10.1016/j.molcel.2026.11.013"
+    "10.1038/s41586-026-11407-5",
+    "10.1038/s41592-026-03376-4",
+    "10.1038/s41588-026-02869-4"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41586-026-11407-5",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5.",
+      "authors": "Spisak N, de Manuel M, Przeworski M",
+      "venue": "Nature",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41586-026-11407-5",
+      "url": "https://doi.org/10.1038/s41586-026-11407-5",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Pan-cancer"
+      ],
+      "summary": "SBS5 is a mutational signature found across cell types, but its cause is unknown. By modelling how mutations arise, the authors infer that SBS5 reflects errors in DNA synthesis triggered by many types of DNA damage.",
+      "key_points": [
+        "SBS5 rates rise with signatures of endogenous and exogenous DNA damage in cancerous and non-cancerous cells",
+        "SBS5 rates covary with repair rates along the genome, as the model predicts",
+        "SBS5 mutations arise from both translesion synthesis and DNA repair"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41586-026-11407-5.svg",
+        "caption": "Fig. | Varied DNA damage funnels into errors in DNA synthesis (translesion and repair synthesis) that produce SBS5 mutations.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03376-4",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "Neural spectral prediction for structure annotation with tandem mass spectrometry.",
+      "authors": "Wang R, Manjrekar M, Mahjour B, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03376-4",
+      "url": "https://doi.org/10.1038/s41592-026-03376-4",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "ICEBERG is a geometric deep learning model that simulates collision-induced dissociation to predict fragments and intensities, and uses the predicted spectra to rank candidate structures from tandem mass spectrometry. It reaches state-of-the-art annotation accuracy on NIST'20 and MassSpecGym and beats SIRIUS on MSnLib.",
+      "key_points": [
+        "40% top-1 and 92% top-10 accuracy on NIST'20 [M+H]+ subset",
+        "42% top-1 and 81% top-10 on MassSpecGym",
+        "Applied to clinical biomarker candidates, pesticide degradation and reaction screening"
+      ],
+      "data": "NIST'20, MassSpecGym, MSnLib benchmarks (per abstract)",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03376-4.svg",
+        "caption": "Fig. | A measured MS/MS spectrum is compared with spectra predicted by simulated fragmentation of each candidate structure; the best match ranks first.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1101/gad.353759.126",
+      "date_added": "2026-12-10",
+      "published": "2026-12-07",
+      "title": "NUAK1 phosphorylates the ZTTK syndrome-associated splicing factor SON to control neuronal morphogenesis.",
+      "authors": "Kerkhofs M, Meyer-Dilhet G, Polvèche H, et al.",
+      "venue": "Genes & Development",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gad.353759.126",
+      "url": "https://doi.org/10.1101/gad.353759.126",
+      "topics": [
+        "RNA biology",
+        "Splicing"
+      ],
+      "summary": "The authors show that NUAK1, an AMPK-related kinase linked to neurodevelopmental disorders, regulates alternative splicing in developing cortical neurons. NUAK1 phosphorylates the splicing cofactor SON, controlling a set of highly conserved splicing events in neurodevelopmental genes, and SON is needed for cortical neuron development, consistent with ZTTK syndrome phenotypes.",
+      "key_points": [
+        "NUAK1 is a regulator of alternative splicing in developing cortical neurons",
+        "NUAK1 acts by phosphorylating the splicing cofactor SON",
+        "SON loss impairs neuron development, matching ZTTK syndrome (SON haploinsufficiency)"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1261/rna.081133.126",
+      "date_added": "2026-12-10",
+      "published": "2026-12-08",
+      "title": "3'-end processing produces functional nonstop mRNAs in the mitochondria of opportunistic pathogen Candida albicans and other Serinales yeasts.",
+      "authors": "Anikin M, Barakzai F, Bui THD, et al.",
+      "venue": "RNA",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1261/rna.081133.126",
+      "url": "https://doi.org/10.1261/rna.081133.126",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "The authors show that 3'-RPE-dependent mitochondrial mRNA 3'-end processing occurs in Candida albicans and is conserved across Serinales yeasts. In many species this produces nonstop mRNAs as the mature transcripts, and mass spectrometry confirmed that C. albicans Cox2 and Nad4 are translated from nonstop transcripts.",
+      "key_points": [
+        "3'-RPE-dependent mRNA processing is conserved in Serinales mitochondria",
+        "3'-RPEs drive formation of mature nonstop mRNAs encoding complex I subunits",
+        "Mass spectrometry shows Cox2 and Nad4 are translated from nonstop transcripts"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13059-026-04248-y",
+      "date_added": "2026-12-10",
+      "published": "2026-09-21",
+      "title": "Structural variants contribute substantially to complex trait heritability.",
+      "authors": "Nguyen DT, Shadrin AA, Parker N, et al.",
+      "venue": "Genome Biology",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13059-026-04248-y",
+      "url": "https://doi.org/10.1186/s13059-026-04248-y",
+      "topics": [
+        "Methods",
+        "Structural variants",
+        "Long-read",
+        "Computational"
+      ],
+      "summary": "MiXeR-SV integrates long-read-derived structural variant catalogs with GWAS summary statistics to quantify SV heritability. Across 105 complex traits, 31 showed significant enrichment, with SVs explaining up to 32% of variant heritability despite being under 0.6% of variants; enrichment was widest in haematological, metabolic and cancer traits.",
+      "key_points": [
+        "MiXeR-SV tool for SV heritability",
+        "31 of 105 traits significantly enriched",
+        "Consistent across two SV panels and replicated in Biobank Japan"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1337",
+      "date_added": "2026-12-10",
+      "published": "2026-11-23",
+      "title": "tinyRNA-seq: an optimized approach to sequencing tiny RNAs and primitive RNA genomes.",
+      "authors": "Colville BWF, Zhao J, Hade L, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1337",
+      "url": "https://doi.org/10.1093/nar/gkag1337",
+      "topics": [
+        "Methods",
+        "Benchmarking"
+      ],
+      "summary": "tinyRNA-seq is a library preparation method that minimises length- and sequence-dependent capture bias and can sequence RNAs as short as 2 nucleotides, using degenerate adaptors and UMIs. Against commercial kits it reproduced a defined 2-12 nt oligonucleotide pool without size or sequence bias, and recovered a wider range of miRNAs, piRNAs and cityRNAs.",
+      "key_points": [
+        "Sequences RNA fragments down to 2 nt",
+        "Benchmarked against commercial kits on defined oligo pool",
+        "Lower capture bias on biological small RNAs"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1260",
+      "date_added": "2026-12-10",
+      "published": "2026-11-23",
+      "title": "Structures of human ADAR2 reveal the effects of dsRNA helical defects on binding and editing specificity.",
+      "authors": "Matthews MM, Mozumder S, Mello Y, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1260",
+      "url": "https://doi.org/10.1093/nar/gkag1260",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "Cryo-EM structures of ADAR2 bound to two structurally distinct dsRNAs show a conserved RNA-binding conformation, and the RNA-induced ADAR2 dimer forms with or without large helical defects. Biochemical analysis and the serotonin 2c receptor pre-mRNA show how internal loops determine editing specificity, informing site-directed RNA editing.",
+      "key_points": [
+        "Cryo-EM of ADAR2 with two dsRNAs",
+        "dsRNA-binding domain requirements are substrate-dependent",
+        "Internal loop in 5-HT2C pre-mRNA shapes editing specificity"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1326",
+      "date_added": "2026-12-10",
+      "published": "2026-11-23",
+      "title": "SUMOylation of SLBP promotes histone mRNA degradation to maintain genomic stability.",
+      "authors": "Huang J, Tan X, Li L, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1326",
+      "url": "https://doi.org/10.1093/nar/gkag1326",
+      "topics": [
+        "RNA biology",
+        "Cancer genomics"
+      ],
+      "summary": "SLBP is SUMOylated at a conserved lysine in response to replication stress, via CDK1-phosphorylated UBC9, which reduces its binding to histone mRNA and promotes UPF1-mediated decay. Mice with a non-SUMOylatable SLBP K246R mutation show genomic instability and susceptibility to urethane-induced lung tumours, and HDAC inhibitors synergise with anticancer drugs.",
+      "key_points": [
+        "SLBP SUMOylation drives histone mRNA decay under replication stress",
+        "K246R mice have more genomic instability and lung tumours",
+        "HDAC inhibitors synergise with hydroxyurea and doxorubicin"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1158/1078-0432.CCR-26-0148",
+      "date_added": "2026-12-10",
+      "published": "2026-12-07",
+      "title": "Differentiating Clonal Hematopoiesis Hotspot Variants in Patients with Advanced Solid Tumors: Analysis of a Japanese Real-World Clinicogenomic Database",
+      "authors": "Matsukawa M, Ikegami M, Fujisawa T, et al.",
+      "venue": "Clinical Cancer Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1158/1078-0432.CCR-26-0148",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-26-0148",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Clinical",
+        "Pan-cancer"
+      ],
+      "summary": "The authors compared detection frequencies of variants between tissue-based (n = 62,104) and liquid-based (n = 13,474) comprehensive genomic profiling in 75,578 patients with advanced solid tumours to identify clonal hematopoiesis (CH) hotspot variants. They found 12,837 liquid-enriched or liquid-dominant CH variants in 54.6% of liquid cases, mainly in epigenetic regulation, DNA damage response and RNA splicing genes, and built a nomogram to predict CH variants. Tumour-infiltrating CH variants were linked to longer time on immune checkpoint inhibitor treatment.",
+      "key_points": [
+        "12,837 liquid-enriched/dominant CH variants identified in 54.6% of liquid biopsy cases",
+        "Nomogram predicted CH variants (AUC 0.982 primary, 0.836 independent cohort)",
+        "Tumour-infiltrating CH variants (esp. DDR genes) associated with longer ICI time on treatment (HR 0.79)"
+      ],
+      "data": "Japanese real-world clinicogenomic database (FoundationOne CDx and Liquid CDx)",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-79221-1",
+      "date_added": "2026-12-10",
+      "published": "2026-11-04",
+      "title": "MMC-seq enables efficient long-read eccDNA profiling from low-input samples.",
+      "authors": "Zhang Y, You M, Zhou C, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-79221-1",
+      "url": "https://doi.org/10.1038/s41467-026-79221-1",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Structural variants",
+        "Copy number"
+      ],
+      "summary": "The authors present Multi-Modal Circle-seq (MMC-seq), which combines optimised extrachromosomal circular DNA (eccDNA) enrichment with PacBio HiFi sequencing, and CircleSeeker, a tool that reconstructs and classifies unique-locus, multi-locus and chimeric circles. The workflow raises detection 38.7-fold in matched 300,000-cell preparations and works on single-cell preparations, frozen tumour tissue and 100 uL of plasma. In one gliosarcoma it found over a million eccDNAs, including nested circles within an EGFR amplification region.",
+      "key_points": [
+        "CircleSeeker reaches F1 above 96% on platform-matched human unique-locus simulations",
+        "Profiles eccDNA from low-input samples: single-cell preparations, frozen tumour and 100 uL plasma",
+        "One gliosarcoma yielded over a million eccDNAs, with nested circles in an EGFR amplification region"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.04.771268",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "nf-core/oncoanalyser: a Nextflow pipeline for comprehensive cancer DNA and RNA analysis",
+      "authors": "Watts SC, Nguyen L, Shale C, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.771268",
+      "url": "https://doi.org/10.64898/2026.12.04.771268",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "oncoanalyser is an nf-core pipeline that coordinates the Hartwig Medical Foundation WiGiTS toolkit, running more than 20 tools as one analysis of cancer DNA and RNA sequencing data. It infers tumour-normal versus tumour-only and RNA inclusion from the samplesheet and pins every tool, container and reference per release. It was demonstrated on the SEQC-II HCC1395 cell line pair.",
+      "key_points": [
+        "Runs 20+ WiGiTS tools as one cancer DNA and RNA workflow",
+        "Auto-configures from the samplesheet; releases pin all tools and references",
+        "Demonstrated end to end on SEQC-II HCC1395 tumour-normal cell lines"
+      ],
+      "data": "SEQC-II HCC1395 tumour-normal cell line pair",
+      "code": "https://github.com/nf-core/oncoanalyser (MIT licence)"
+    },
+    {
+      "id": "10.64898/2026.12.08.772101",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "Closing the exon-edge gap: disease-specific variant interpretation for NF1 that flags missed splicing defects for RNA testing",
+      "authors": "Patil P",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.08.772101",
+      "url": "https://doi.org/10.64898/2026.12.08.772101",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Benchmarking",
+        "Computational"
+      ],
+      "summary": "Splicing predictors, missense predictors and protein stability tools were tested against NF1 RNA, laboratory, population and clinical data. Pangolin at exon edges with SpliceAI elsewhere caught 95 of 96 pathogenic splicing variants versus 83 for SpliceAI. The ClinGen NF1 codes under-call exon-edge splicing defects, so a second splicing predictor is best used as a trigger for RNA testing.",
+      "key_points": [
+        "Pangolin at exon edges plus SpliceAI elsewhere caught 95/96 pathogenic splicing variants (SpliceAI alone 83)",
+        "ClinGen NF1 rules under-call exon-edge splicing defects",
+        "REVEL beat AlphaMissense on laboratory truth (AUC 0.885 vs 0.811)"
+      ],
+      "data": "Published RNA/minigene results, laboratory assays, gnomAD and ClinVar",
+      "code": "Open NF1 interpretation pipeline"
+    },
+    {
+      "id": "10.64898/2026.12.09.772473",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors",
+      "authors": "Hu Y, Liao C",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.09.772473",
+      "url": "https://doi.org/10.64898/2026.12.09.772473",
+      "topics": [
+        "RNA biology",
+        "Benchmarking",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "The authors define site-level perturbation response (direction, effect-size ordering, response to the changed duplex region, and effect detection) as an evaluation task for miRNA target-site predictors. Seven predictors were benchmarked on three experimental resources with metrics built so a predictor-free reference scores 0.5. No predictor was strong on all four capabilities, and a seed-match lookup scored 0.950 on conventional concordance.",
+      "key_points": [
+        "Defines four capabilities for site-level perturbation response",
+        "Seven predictors benchmarked on three experimental resources",
+        "Conventional metrics mostly measured shortcuts; no predictor was strong on all four"
+      ],
+      "data": "1,895 curated wild-type-mutant pairs, 2,277 miR-17 site double mutants, 5,040 reporter site pairs",
+      "code": "Benchmark released"
+    },
+    {
+      "id": "10.64898/2026.12.01.766586",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "SpaceMarkers 2: Tissue based cell-cell communication inference from spatial transcriptomic data",
+      "authors": "Stapleton O, Lvovs D, Wetzel M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.01.766586",
+      "url": "https://doi.org/10.64898/2026.12.01.766586",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Computational"
+      ],
+      "summary": "SpaceMarkers 2.0 is an R/Bioconductor package that finds genes enriched at cellular interaction boundaries in spatial transcriptomics. It adds an undirected mode for spot-based platforms, a directed mode with ligand-receptor databases for near-single-cell platforms such as VisiumHD, and a multi-sample module. It was demonstrated on pancreatic ductal adenocarcinoma and colorectal cancer.",
+      "key_points": [
+        "Undirected (Visium) and directed ligand-receptor (VisiumHD) modes",
+        "Multi-sample module compares interaction programs, e.g. tumour vs normal",
+        "Runs in about 7-12 minutes on a laptop"
+      ],
+      "data": "Pancreatic ductal adenocarcinoma and colorectal cancer spatial data",
+      "code": "R/Bioconductor package SpaceMarkers"
+    },
+    {
+      "id": "10.1101/2025.06.04.657908",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "SSCD: Improving Differential Expression and Survival Analyses with Sample Specific Compartment Deconvolution",
+      "authors": "Yurovsky A, Moffitt RA",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.1101/2025.06.04.657908",
+      "url": "https://doi.org/10.1101/2025.06.04.657908",
+      "topics": [
+        "Methods",
+        "Deconvolution",
+        "Computational"
+      ],
+      "summary": "SSCD (sample specific compartment deconvolution) extends non-negative matrix factorization with per-sample, per-gene constraint optimization to derive sample-specific compartment expression from bulk tumour RNA-seq. It had the lowest aggregate reconstruction error in most simulated comparisons and changed subtype groupings, survival associations and differential-expression results in three cancer datasets.",
+      "key_points": [
+        "Extracts compartment-specific expression on a per-sample basis, unlike earlier deconvolution tools",
+        "Lowest aggregate reconstruction error in most simulation comparisons",
+        "Authors note the cancer-cohort results need further validation"
+      ],
+      "data": "Simulations and three cancer datasets (not named in abstract)",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2025.12.05.692676",
+      "date_added": "2026-12-10",
+      "published": "2025-12-06",
+      "title": "XC-ID: De novo identification of the active X chromosome in single-cell RNA-seq",
+      "authors": "Jiang JLH, Gillis J",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2025.12.05.692676",
+      "url": "https://doi.org/10.64898/2025.12.05.692676",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Computational"
+      ],
+      "summary": "XC-ID phases X-linked variants de novo by simulated annealing and calls each cell's active X with bootstrap confidence scores. Across human and mouse data from five platforms it gave the best combined agreement and identification rate among five methods and ran up to 100 times faster. In Rett syndrome cortex it separated mutant-X from wild-type-X active neurons.",
+      "key_points": [
+        "De novo variant phasing and per-cell active-X calls from scRNA-seq",
+        "Best combined agreement of five XCI methods, up to 100x faster",
+        "Applied to 1,099 samples from 23 tissues to time X inactivation to 6-7 founder cells"
+      ],
+      "data": "Human and mouse scRNA-seq from five platforms; Rett syndrome cortex; 1,099 samples across 23 tissues",
+      "code": "Python package https://github.com/jlhjiang/XC-ID"
+    },
+    {
+      "id": "10.64898/2026.12.04.771454",
+      "date_added": "2026-12-10",
+      "published": "2026-12-08",
+      "title": "Cell type Interaction Decomposition resolves bulk gene co-expression into cell type abundance and co-regulation",
+      "authors": "Song W-M",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.771454",
+      "url": "https://doi.org/10.64898/2026.12.04.771454",
+      "topics": [
+        "Methods",
+        "Deconvolution",
+        "Immuno-oncology",
+        "Computational"
+      ],
+      "summary": "CID takes the output of single-cell-guided deconvolution and splits the bulk covariance of each gene pair into a cell type by cell type matrix of abundance, co-regulation and recruitment-like components. In four melanoma immunotherapy cohorts, co-abundance explained most ligand-receptor co-expression and was the only component that replicated across cohorts. Tumour subnetworks tracked CRISPR gene dependency about twice as strongly as bulk networks.",
+      "key_points": [
+        "Exact decomposition of bulk gene-pair covariance by cell type",
+        "Co-abundance drove most ligand-receptor co-expression in four melanoma cohorts",
+        "Available as an open-source R package"
+      ],
+      "data": "Four melanoma immunotherapy cohorts, three primary melanoma cohorts, simulated tissues, spatial data",
+      "code": "Open-source R package"
+    },
+    {
+      "id": "10.64898/2026.12.07.772095",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "Calibre: calibrated inference of context-dependent cis-regulatory element-gene links from single-cell multiome data",
+      "authors": "Jiang C, Wang C, Sakaue S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.07.772095",
+      "url": "https://doi.org/10.64898/2026.12.07.772095",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Epigenomics",
+        "Computational"
+      ],
+      "summary": "Calibre is a statistical framework for FDR-calibrated inference of CRE-gene links from single-cell multiome data, covering cell-type-specific, differential and dynamic links. It uses generalized linear models with a semi-parametric synthetic-null calibration. Across eleven multiome datasets its links were more enriched for promoter capture Hi-C, fine-mapped eQTLs and GWAS variants than competing methods.",
+      "key_points": [
+        "Three tasks: cell-type-specific, differential and dynamic CRE-gene links",
+        "Synthetic-null calibration gives reliable FDR control",
+        "Revealed Alzheimer's-associated regulatory changes and hematopoietic dynamics"
+      ],
+      "data": "Eleven public single-cell multiome datasets (334,756 cells, 37 cell-type populations)",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.08.772314",
+      "date_added": "2026-12-10",
+      "published": "2026-12-09",
+      "title": "Cellular stress reshapes mitochondrial ribosome footprint abundance and distribution on human mitochondrial transcripts",
+      "authors": "Kim KH",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.08.772314",
+      "url": "https://doi.org/10.64898/2026.12.08.772314",
+      "topics": [
+        "RNA biology",
+        "Computational"
+      ],
+      "summary": "Paired RNA-seq and ribosome profiling datasets from human cells were reanalyzed for ER stress, inflammatory stress and amino acid deprivation. The largest stress-associated change in Ribo-seq coverage was in MT-RNR2 (16S rRNA). Under nutrient stress, estimated translation efficiency rose for all 13 mtDNA-encoded OXPHOS genes and fell for most nDNA-encoded counterparts.",
+      "key_points": [
+        "Reanalysis of public paired RNA-seq and Ribo-seq under three stresses",
+        "Largest Ribo-seq coverage change at MT-RNR2",
+        "Translation efficiency up for all 13 mtDNA OXPHOS genes under nutrient stress"
+      ],
+      "data": "Public paired RNA-seq and Ribo-seq datasets from human cells",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.04.771383",
+      "date_added": "2026-12-10",
+      "published": "2026-12-07",
+      "title": "cellink bridges donor genotypes and single-cell profiles for end-to-end single-cell genetics",
+      "authors": "Arnoldt L, Engelmann JP, Holtkamp E, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.771383",
+      "url": "https://doi.org/10.64898/2026.12.04.771383",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "cellink is a Python framework whose HiData object stores donors, samples and cells in one multi-scale format. It runs single-cell genetics workflows from association testing and fine-mapping to sequence-model scoring, colocalization and GWAS enrichment. At XCL2 it prioritized one candidate causal variant in CD8 effector-memory T cells that replicated in Genes & Health and OneK1K.",
+      "key_points": [
+        "HiData unifies donor, sample and cell data in one synchronized format",
+        "Covers association, fine-mapping, sequence-model scoring, colocalization and GWAS enrichment",
+        "Prioritized an XCL2 variant that replicated in two further cohorts"
+      ],
+      "data": "CARDINAL UK Biobank cohort, Genes & Health, OneK1K",
+      "code": "Python framework cellink"
+    },
     {
       "id": "10.1038/s41588-026-02869-4",
       "date_added": "2026-12-09",
