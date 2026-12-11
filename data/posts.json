@@ -1,13 +1,641 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-10T11:30:00Z",
+  "updated": "2026-12-11T11:30:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41586-026-11407-5",
-    "10.1038/s41592-026-03376-4",
-    "10.1038/s41588-026-02869-4"
+    "10.1016/j.cell.2026.11.017",
+    "10.1038/s41588-026-02873-8",
+    "10.1038/s41588-026-02879-2"
   ],
   "posts": [
+    {
+      "id": "10.1016/j.cell.2026.11.017",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Learning patient similarity from tumor genomics for precision oncology.",
+      "authors": "Shady M, Reardon B, Jiang S, et al.",
+      "venue": "Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.cell.2026.11.017",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.017",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning",
+        "Pan-cancer"
+      ],
+      "summary": "Using real-world clinicogenomic data from breast cancer and pan-cancer cohorts, the authors built a deep learning framework that embeds tumour genomic profiles to measure patient similarity and links patient subgroups to shared therapeutic outcomes. It recovered expected and previously unknown therapeutic associations and patient-specific neighbourhoods, including for patients without actionable biomarkers and cancers of unknown primary.",
+      "key_points": [
+        "Deep learning embeds tumour genomic profiles to measure patient similarity",
+        "Clusters reflect expected and novel therapeutic associations",
+        "Applies to patients without actionable biomarkers and to cancers of unknown primary"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.cell.2026.11.017.svg",
+        "caption": "Fig. | Tumour genomic profiles are embedded into a similarity space, where a patient's nearest neighbours share therapy outcomes.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02873-8",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Ancestry bias in variant effect predictors.",
+      "authors": "Pathak AK, Bora N, Badonyi M, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02873-8",
+      "url": "https://doi.org/10.1038/s41588-026-02873-8",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Machine learning"
+      ],
+      "summary": "The authors evaluated the scoring patterns of 55 missense variant effect predictors across variants from 14 ancestry groups. Several predictors called a markedly higher proportion of variants damaging in underrepresented populations than in European-ancestry individuals. Predictors developed without exposure to clinical or population variants gave more consistent burdens, and the discrepancies tracked ancestry representation in variant resources, which implicates biased training data.",
+      "key_points": [
+        "55 missense predictors compared across 14 ancestry groups",
+        "Several flag more variants as damaging in underrepresented ancestries",
+        "Predictors not trained on clinical or population variants were more consistent"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02873-8.svg",
+        "caption": "Fig. | Variant effect predictors call more variants damaging in underrepresented ancestry groups, traced to uneven training data.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02879-2",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Dynamic optimization of extrachromosomal DNA copy number promotes tumor growth.",
+      "authors": "Gnanasekar A, Zhang S, Curtis EJ, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02879-2",
+      "url": "https://doi.org/10.1038/s41588-026-02879-2",
+      "topics": [
+        "Cancer genomics",
+        "Copy number",
+        "Single-cell",
+        "Tumour evolution"
+      ],
+      "summary": "Using single-cell multiomics sequencing and microscopy, the authors show that ecDNA copy number heterogeneity propagates to gene expression programs including oncogenic signaling and stress responses. Live-cell lineage tracking shows the heterogeneity arises within a few cell divisions, and an intermediate ecDNA copy number maximizes proliferative fitness. CHK1 inhibition selects for low-copy cells, and in vivo shifts toward newly optimal copy numbers enhanced tumorigenicity.",
+      "key_points": [
+        "ecDNA copy number heterogeneity propagates to gene expression programs",
+        "An intermediate copy number maximizes fitness; CHK1 inhibition selects for low copy",
+        "In vivo shifts toward the optimal copy number enhance tumorigenicity"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02879-2.svg",
+        "caption": "Fig. | Cell division scatters ecDNA copies; cells with intermediate copy number grow fittest, and CHK1 inhibition selects low-copy cells.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02881-8",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea.",
+      "authors": "García-Marín LM, Ceja Z, Díaz-Torres S, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02881-8",
+      "url": "https://doi.org/10.1038/s41588-026-02881-8",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Multi-omics"
+      ],
+      "summary": "The authors ran a GWAS meta-analysis of obstructive sleep apnea (232,292 cases and 1,259,390 controls of European ancestry) and found 147 independent loci with SNP-based heritability of about 16%; an African-ancestry meta-analysis found six loci. Enrichment implicated synaptic and neural-circuit pathways, polygenic risk scores predicted OSA across ancestries, and causal analyses suggested links with ADHD, depression, chronic pain, BMI and schizophrenia.",
+      "key_points": [
+        "147 loci in European-ancestry meta-analysis, 6 in African-ancestry",
+        "Enrichment of synaptic transmission and neural-circuit genes",
+        "Polygenic risk scores predict OSA and sleep features across ancestries"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41586-026-11419-1",
+      "date_added": "2026-12-11",
+      "published": "2026-12-09",
+      "title": "Rapid global growth and intensification of dengue since 1990.",
+      "authors": "Lim A, Joshi K, Lakshminarayanan P, et al.",
+      "venue": "Nature",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41586-026-11419-1",
+      "url": "https://doi.org/10.1038/s41586-026-11419-1",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "The authors reconstructed monthly reported dengue case counts for 143 countries from 1990 to 2024 by expanding the OpenDengue database and applying Bayesian imputation and temporal disaggregation. They estimate 74.0 million reported cases, a 33.9-fold increase (9.0% annual growth), about 60% above the previous global estimate, with epidemic cycles becoming more globally synchronized.",
+      "key_points": [
+        "Monthly dengue counts reconstructed for 143 countries, 1990-2024",
+        "33.9-fold increase, 9.0% annual growth",
+        "Epidemic cycles increasingly synchronized globally"
+      ],
+      "data": "OpenDengue database (expanded)",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41594-026-01950-0",
+      "date_added": "2026-12-11",
+      "published": "2026-12-09",
+      "title": "Error analysis in cryo-EM protein structure models at Protein Data Bank scale.",
+      "authors": "Nakamura T, Terashi G, Wang X, et al.",
+      "venue": "Nature Structural & Molecular Biology",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41594-026-01950-0",
+      "url": "https://doi.org/10.1038/s41594-026-01950-0",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Resource"
+      ],
+      "summary": "The authors developed DAQ, a deep-learning amino-acid-wise quality score that evaluates local density features to flag potential modeling errors in cryo-EM protein structure models. They computed DAQ scores for PDB models from 14,015 EM maps (2.5-5 Å) deposited since 2022 and released them in the DAQ-Score Database. Across 184,772 chains from 11,745 models, potential errors were found in 14.5% of structures (48.1% of maps).",
+      "key_points": [
+        "Deep-learning DAQ score assesses per-residue cryo-EM model quality",
+        "14.5% of 11,745 models (48.1% of maps) show potential modeling errors",
+        "Scores released via the DAQ-Score Database"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gr.282378.126",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Ranking candidate tumor phylogenies using single-cell DNA sequencing with Arborist.",
+      "authors": "Weber L, Ching CY, Ly C, et al.",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.282378.126",
+      "url": "https://doi.org/10.1101/gr.282378.126",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Tumour evolution",
+        "Copy number"
+      ],
+      "summary": "Arborist prioritizes tumour phylogenies inferred from bulk DNA-seq using low-pass single-cell DNA-seq data, with variational inference approximating the marginal likelihood of each candidate tree. It outperformed bulk and single-cell reconstruction methods on simulations and resolved SNV-cluster relationships in a malignant peripheral nerve sheath tumour.",
+      "key_points": [
+        "Joint bulk and low-pass scDNA-seq tumour phylogeny ranking",
+        "Variational inference approximates marginal likelihood per candidate tree",
+        "Resolved SNV cluster ordering in an MPNST"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag927",
+      "date_added": "2026-12-11",
+      "published": "2026-12-11",
+      "title": "Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies.",
+      "authors": "Lee H, Lee H, Han B, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag927",
+      "url": "https://doi.org/10.1093/bioinformatics/btag927",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Benchmarking"
+      ],
+      "summary": "The unit of condition-label assignment (subject-level versus cell-level) determines which differential expression test is appropriate for multi-subject scRNA-seq. In simulations, pseudobulk was calibrated only for subject-level assignment and cell-wise tests only for cell-level assignment, while a negative-binomial GLMM was calibrated in both but slower.",
+      "key_points": [
+        "Pseudobulk is conservative and cell-wise tests anti-conservative when assignment is mismatched",
+        "NB-GLMM is calibrated in both scenarios at higher compute cost",
+        "Calibrated cell-wise and mixed-model methods found more genes in two perturbation datasets"
+      ],
+      "data": "",
+      "code": "github.com/leehans13/Treatment-Label-Assignment"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag922",
+      "date_added": "2026-12-11",
+      "published": "2026-12-08",
+      "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations.",
+      "authors": "Cao C, Du J, Li Z, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag922",
+      "url": "https://doi.org/10.1093/bioinformatics/btag922",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "RBP-FAM predicts RNA-binding residues and protein-RNA binding affinities from protein or paired protein-RNA sequences without experimental structures, combining AlphaFold3-derived representations with graph neural networks. It reports state-of-the-art benchmark performance and residue-level attributions, with a MERS coronavirus exoribonuclease case study.",
+      "key_points": [
+        "Predicts RNA-binding residues and binding affinity from sequence",
+        "AlphaFold3 representations plus graph neural networks",
+        "Interpretable residue-level attributions"
+      ],
+      "data": "doi.org/10.5281/zenodo.24863357",
+      "code": "github.com/ChaoyuCao/RBP-FAM"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag935",
+      "date_added": "2026-12-11",
+      "published": "2026-12-11",
+      "title": "RPcontact: improving RNA-protein contact prediction using language models.",
+      "authors": "Jiang J, Zhang X, Zhan J, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag935",
+      "url": "https://doi.org/10.1093/bioinformatics/btag935",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning",
+        "Benchmarking"
+      ],
+      "summary": "RPcontact predicts nucleotide-amino acid contacts between RNA and protein from sequence alone, combining ERNIE-RNA and ESM-2 embeddings with attention-based contact inference. On a redundancy-filtered benchmark it outperformed AlphaFold 3 and RoseTTAFoldNA for global contact ranking, though overall precision remained low for all methods.",
+      "key_points": [
+        "Sequence-only RNA-protein contact prediction without MSAs or structures",
+        "Global auROC 0.78 on the TS_hard benchmark",
+        "Beats AlphaFold 3 and RoseTTAFoldNA at global ranking; precision still low"
+      ],
+      "data": "doi.org/10.5281/zenodo.24282893",
+      "code": "github.com/JulseJiang/RPcontact"
+    },
+    {
+      "id": "10.1016/j.xgen.2026.101456",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "MirMachine 2: A scalable, evolutionarily informed pipeline for microRNA annotation and comparative genomics across thousands of animal genomes.",
+      "authors": "Paynter VM, Umu SU, Tierney JAS, et al.",
+      "venue": "Cell Genomics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1016/j.xgen.2026.101456",
+      "url": "https://doi.org/10.1016/j.xgen.2026.101456",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "MirMachine 2 combines curated reference models, lineage-aware scoring and adaptive filtering for genome-wide microRNA annotation at scale. Applied to thousands of animal genomes, it suggests many apparent absences of conserved microRNAs reflect methodological bias rather than biological loss, especially in under-represented lineages.",
+      "key_points": [
+        "Scalable evolutionarily informed miRNA annotation",
+        "Applied across thousands of animal genomes",
+        "Many apparent miRNA losses reflect annotation bias"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-79258-2",
+      "date_added": "2026-12-11",
+      "published": "2026-11-04",
+      "title": "Wt1 splice isoforms bias lineage programmes during formative pluripotency.",
+      "authors": "Cerron-Alvan LM, Firfa T, Pitasi M, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-79258-2",
+      "url": "https://doi.org/10.1038/s41467-026-79258-2",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Isoforms"
+      ],
+      "summary": "A targeted CRISPRa screen identifies Wt1 as a regulator of lineage-associated transcriptional programmes in formative pluripotency. KTS splice status determines divergent anterior/neuroectodermal versus posterior/mesodermal programmes, aligned with lineage-biased states in the E5.5 epiblast and conserved in human pluripotent cells.",
+      "key_points": [
+        "CRISPRa screen identifies Wt1",
+        "KTS splice status determines divergent lineage programmes",
+        "Alternative splicing tunes lineage bias before gastrulation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1321",
+      "date_added": "2026-12-11",
+      "published": "2026-11-23",
+      "title": "Functional nexus of MTREC, inositol pyrophosphate dynamics, CPF, and the nuclear exosome promotes RNA 3'-processing/termination in fission yeast.",
+      "authors": "Sanchez AM, Sem A, Innokentev A, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1321",
+      "url": "https://doi.org/10.1093/nar/gkag1321",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "In fission yeast, toxicity from elevated inositol pyrophosphates (via precocious PHO lncRNA termination) is suppressed by mutations in MTREC components (Mtl1, Red5, Red1), Pab2 and the exosome subunit Rrp6. Epistasis analysis reveals a network of synergies between the MTREC-Pab2-Rrp6 axis and CPF, clarifying RNA 3'-processing and termination.",
+      "key_points": [
+        "Mtl1, Red5, Red1, Pab2 and Rrp6 mutations suppress inositol pyrophosphate toxicity",
+        "Epistasis network links the MTREC axis to CPF",
+        "Connects inositol pyrophosphate dynamics to RNA 3'-processing/termination"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1340",
+      "date_added": "2026-12-11",
+      "published": "2026-11-23",
+      "title": "Live-cell imaging of cytosolic localization and fate of diverse RNA species.",
+      "authors": "Johansson JM, Du Rietz H, Cerezo-Magana M, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1340",
+      "url": "https://doi.org/10.1093/nar/gkag1340",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "ETNA imaging visualizes fluorophore-labeled siRNAs, tRNA fragments and mRNAs delivered as a bolus into the cytosol. It shows siRNAs accumulate in multivesicular bodies as single strands, tracks RISC engagement dynamics, and finds tRNA fragment localization is influenced by a single pseudouridine substitution.",
+      "key_points": [
+        "ETNA live-cell imaging works across RNA sizes",
+        "siRNAs accumulate in multivesicular bodies and are no longer double-stranded",
+        "A single pseudouridine alters tRNA-fragment localization"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.07.771916",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Deep Connectivity of Unproductive Splicing Networks Shapes Gene Expression in Cancer",
+      "authors": "Chernyavskaya E, Kuznetsova A, Zavileyskiy L, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.07.771916",
+      "url": "https://doi.org/10.64898/2026.12.07.771916",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Pan-cancer"
+      ],
+      "summary": "Using TCGA data and large RBP perturbation panels, the authors build an RBP coexpression network linking unproductive splicing (NMD-sensitive isoforms) to cancer. RBPs form a densely coexpressed core without distinct hubs, and RBP knockdowns under NMD-active and NMD-inhibited conditions revealed recurrently dysregulated genes, consistent with small disruptions of autoregulatory loops spreading through the network.",
+      "key_points": [
+        "RBP coexpression network built from TCGA and perturbation data",
+        "Knockdown of 6 RBPs with and without NMD inhibition hit a shared gene set",
+        "Autoregulatory loop disruptions propagate through the network"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.08.772278",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Inherited regulatory variation links enhancer dysfunction to cellular states in ER+ breast cancer",
+      "authors": "Li S, Singh A, Jia G, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.08.772278",
+      "url": "https://doi.org/10.64898/2026.12.08.772278",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning",
+        "Epigenomics"
+      ],
+      "summary": "SPARK-BC is an attention-augmented deep learning framework that identifies functional enhancer SNPs contributing to breast cancer susceptibility in African-ancestry women. It predicted 10,250 enhancer SNPs, 827 of which showed significant allele frequency differences in ER+ tumours, mapping to distinct tumour-microenvironment cell types with AP-1 factors as candidate disrupted regulators.",
+      "key_points": [
+        "10,250 predicted enhancer SNPs",
+        "827 ER+-specific enhancer SNPs linked to oncogenic and differentiation programs",
+        "Malignant-cell SNPs associate with the mature luminal state, fibroblast SNPs with myCAF"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.03.770744",
+      "date_added": "2026-12-11",
+      "published": "2026-12-04",
+      "title": "PANCprofiler: a transcriptional framework for resolving tumour-cell heterogeneity and therapeutic vulnerabilities in pancreatic cancer",
+      "authors": "Fraunhoffer N, Chocoloff V, Chanez B, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.03.770744",
+      "url": "https://doi.org/10.64898/2026.12.03.770744",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Clinical"
+      ],
+      "summary": "Single-cell RNA-seq of 41 patient-derived PDAC cultures defined PANCprofiler, with 28 recurrent tumour-cell programs and four macrostates (Classical, Squamoid, Squamous, EMT-like). The macrostates coexist within tumours, are recovered in independent cohorts and associate with outcome; ATF3 emerged as a candidate modulator of drug response.",
+      "key_points": [
+        "28 recurrent programs and 4 macrostates recovered across cohorts",
+        "Classical and Squamous states define a prognostic axis",
+        "ATF3 induction reduced response to chemotherapy and enhanced response to daraxonrasib"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.06.771715",
+      "date_added": "2026-12-11",
+      "published": "2026-12-09",
+      "title": "Chromosome mis-segregation biases revealed by Micronucleus and same-cell Main nucleus genome analysis (MnM-Seq)",
+      "authors": "Xu R, Kukalev A, Bruckner L, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.06.771715",
+      "url": "https://doi.org/10.64898/2026.12.06.771715",
+      "topics": [
+        "Cancer genomics",
+        "Copy number",
+        "Tumour evolution",
+        "Sarcoma"
+      ],
+      "summary": "MnM-seq is a laser-microdissection method for parallel genomic profiling of a micronucleus and the main nucleus of the same cell. It resolved CRISPR-Cas9 breakpoints and haplotypes, captured chromosome-specific micronucleation biases after drug perturbation, and detected micronucleated ecDNA and MDM2 amplification in primary liposarcomas.",
+      "key_points": [
+        "Same-cell paired micronucleus and main nucleus sequencing",
+        "Benchmarked on Cas9-induced acentric fragments",
+        "Detected ecDNA in micronuclei and MDM2 amplification in primary liposarcoma"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.09.772700",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Genetic drivers of chromatin variation across the human pangenome",
+      "authors": "Minkina A, Mah-Som AY, Mallory BJ, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.09.772700",
+      "url": "https://doi.org/10.64898/2026.12.09.772700",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Epigenomics",
+        "Structural variants"
+      ],
+      "summary": "Fiber-seq measured chromatin accessibility and protein occupancy across 78 human haplotypes, each in the donor's own diploid assembly, and compared them through a pangenome graph. Nine percent of accessible elements lie in sequence absent from GRCh38, structural variation is the leading genetic contributor to haplotype-selective accessibility, and driver variants were resolved at 3,233 elements.",
+      "key_points": [
+        "9% of accessible elements fall in sequence absent from GRCh38",
+        "Structural variation is the leading contributor to haplotype-selective accessibility",
+        "5,204 alleles tested experimentally"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.08.772380",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "SegTraQ: A toolbox to assess segmentation and transcript assignment quality in spatial transcriptomics data",
+      "authors": "Lazic D, Meyer-Bender MF, Emons M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.08.772380",
+      "url": "https://doi.org/10.64898/2026.12.08.772380",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Benchmarking",
+        "Computational"
+      ],
+      "summary": "SegTraQ is a Python package built on SpatialData that computes quality metrics for cell segmentation and transcript assignment in spatial transcriptomics, covering morphology, transcript coverage, expression purity and vertical cell overlap. Validated on simulated errors and real data, it flagged low-quality CosMx samples and compared segmentation methods on Xenium and Visium HD.",
+      "key_points": [
+        "Metrics for morphology, coverage, expression purity and vertical overlap",
+        "Validated on simulated segmentation errors",
+        "Applied to CosMx, Xenium and Visium HD"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.09.772704",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "PerturbNMF: Scalable inference, analysis, and annotation of gene programs from Perturb-seq experiments",
+      "authors": "Mo YA, Pushkarev O, Fan X, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.09.772704",
+      "url": "https://doi.org/10.64898/2026.12.09.772704",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "PerturbNMF infers gene programs from Perturb-seq data with GPU-accelerated consensus NMF, tests which perturbed genes regulate them, and annotates them with enrichment tests and agentic AI tools. On a coronary artery disease dataset it reproduced the original findings in days and prioritised NFIB as a candidate regulator of extracellular matrix genes in endothelial cells.",
+      "key_points": [
+        "GPU-accelerated cNMF with coherence checks for hyperparameters",
+        "Regulator tests plus enrichment and agentic AI annotation",
+        "Already used in the IGVF and MorPhiC consortia"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.03.768716",
+      "date_added": "2026-12-11",
+      "published": "2026-12-07",
+      "title": "Single-Nucleus Transcriptomics of Archival Osteosarcoma Reveals Conserved Cell States and Genomic Alterations",
+      "authors": "Truong DD, Agyemang C, Murgas K, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.03.768716",
+      "url": "https://doi.org/10.64898/2026.12.03.768716",
+      "topics": [
+        "Cancer genomics",
+        "Sarcoma",
+        "Single-cell",
+        "Copy number"
+      ],
+      "summary": "The authors tested whether archival FFPE osteosarcoma tissue can be profiled by snRNA-seq (10x Flex) compared with matched fixed-frozen samples across four subtypes. FFPE gave fewer nuclei and lower transcript complexity but preserved the main programs and cell states, and inferred copy-number profiles agreed between methods and showed recurrent osteosarcoma alterations.",
+      "key_points": [
+        "FFPE vs fixed-frozen: lower yield but concordant cell states",
+        "Subtype signatures preserved",
+        "Inferred CNVs concordant and recurrent"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.08.772298",
+      "date_added": "2026-12-11",
+      "published": "2026-12-10",
+      "title": "Ensemble graph attention networks for interpretable biomarker discovery in cancer transcriptomics",
+      "authors": "Zarate N, Anderson PE, Davidson JM",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.08.772298",
+      "url": "https://doi.org/10.64898/2026.12.08.772298",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning",
+        "Multi-omics"
+      ],
+      "summary": "An ensemble graph attention framework models patient transcriptomic states as graphs built from protein interaction, pathway and co-expression networks, aggregating attention by majority consensus. Applied to breast cancer subtyping, all 106 high-confidence biomarkers sat at terminal network positions rather than hubs, and the knowledge was distilled into a 105-gene linear classifier.",
+      "key_points": [
+        "Ensemble consensus separates reproducible biomarkers from model variance",
+        "106 high-confidence biomarkers occupy terminal network positions",
+        "Distilled into a 105-gene linear classifier"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
+    {
+      "id": "10.64898/2026.12.04.771361",
+      "date_added": "2026-12-11",
+      "published": "2026-12-05",
+      "title": "Incorporating RNA 3D Motifs into RNA secondary structure prediction",
+      "authors": "Sebeke M, Voss B",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "doi": "10.64898/2026.12.04.771361",
+      "url": "https://doi.org/10.64898/2026.12.04.771361",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking"
+      ],
+      "summary": "RNAMotiFold predicts RNA secondary structure and detects RNA 3D loop motifs simultaneously, using annotations from the RNA 3D Motif Atlas. It is competitive with state-of-the-art approaches in speed and accuracy, and a position-aware variant with partition-function analysis gives individual motif occurrence probabilities.",
+      "key_points": [
+        "Joint secondary structure prediction and 3D loop motif detection",
+        "Competitive speed and accuracy",
+        "Partition-function motif occurrence probabilities"
+      ],
+      "data": "",
+      "code": "",
+      "tier": null
+    },
     {
       "id": "10.1038/s41586-026-11407-5",
       "date_added": "2026-12-10",

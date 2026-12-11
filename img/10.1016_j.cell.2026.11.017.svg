@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">Similar tumour genomes, shared treatment response</text>
+<!-- left: genomic profiles -->
+<text x="85" y="62" text-anchor="middle" font-size="13" fill="#2B3138">Tumour genomic profiles</text>
+<g stroke="#8A949E" stroke-width="1.5" fill="#fff">
+<rect x="25" y="75" width="120" height="44" rx="6"/><rect x="25" y="135" width="120" height="44" rx="6"/><rect x="25" y="195" width="120" height="44" rx="6"/><rect x="25" y="255" width="120" height="44" rx="6"/>
+</g>
+<g fill="#1E5FA8"><rect x="35" y="85" width="10" height="24"/><rect x="60" y="92" width="10" height="17"/><rect x="95" y="87" width="10" height="22"/><rect x="120" y="98" width="10" height="11"/></g>
+<g fill="#1E5FA8"><rect x="35" y="145" width="10" height="22"/><rect x="60" y="150" width="10" height="17"/><rect x="95" y="146" width="10" height="21"/><rect x="120" y="158" width="10" height="9"/></g>
+<g fill="#D98A00"><rect x="35" y="215" width="10" height="14"/><rect x="60" y="205" width="10" height="24"/><rect x="95" y="220" width="10" height="9"/><rect x="120" y="207" width="10" height="22"/></g>
+<g fill="#3C9A2E"><rect x="35" y="275" width="10" height="9"/><rect x="60" y="268" width="10" height="16"/><rect x="95" y="265" width="10" height="19"/><rect x="120" y="278" width="10" height="6"/></g>
+<text x="85" y="325" text-anchor="middle" font-size="13" fill="#8A949E">Breast + pan-cancer</text>
+<!-- arrow to embedding -->
+<line x1="152" y1="190" x2="205" y2="190" stroke="#2B3138" stroke-width="2.5"/>
+<polygon points="205,182 220,190 205,198" fill="#2B3138"/>
+<text x="185" y="172" text-anchor="middle" font-size="13" fill="#2B3138">Embed</text>
+<!-- middle: embedding space -->
+<rect x="228" y="62" width="230" height="260" rx="10" fill="#fff" stroke="#2B3138" stroke-width="1.5"/>
+<text x="343" y="82" text-anchor="middle" font-size="13" fill="#2B3138">Patient similarity space</text>
+<g fill="#1E5FA8"><circle cx="270" cy="120" r="7"/><circle cx="292" cy="140" r="7"/><circle cx="265" cy="158" r="7"/><circle cx="300" cy="115" r="7"/></g>
+<g fill="#D98A00"><circle cx="400" cy="125" r="7"/><circle cx="425" cy="145" r="7"/><circle cx="395" cy="160" r="7"/></g>
+<g fill="#3C9A2E"><circle cx="410" cy="260" r="7"/><circle cx="385" cy="285" r="7"/><circle cx="435" cy="285" r="7"/></g>
+<circle cx="300" cy="245" r="9" fill="#C8323F"/>
+<circle cx="300" cy="245" r="42" fill="none" stroke="#C8323F" stroke-width="2" stroke-dasharray="6 4"/>
+<g fill="#8A949E"><circle cx="275" cy="228" r="6"/><circle cx="325" cy="268" r="6"/><circle cx="270" cy="270" r="6"/></g>
+<text x="300" y="306" text-anchor="middle" font-size="13" fill="#C8323F">Nearest neighbours</text>
+<!-- arrow to outcome -->
+<line x1="466" y1="245" x2="500" y2="245" stroke="#2B3138" stroke-width="2.5"/>
+<polygon points="500,237 515,245 500,253" fill="#2B3138"/>
+<!-- right: outcomes -->
+<rect x="522" y="200" width="100" height="90" rx="8" fill="#C8323F" opacity="0.12" stroke="#C8323F" stroke-width="2"/>
+<text x="572" y="232" text-anchor="middle" font-size="13" fill="#2B3138">Shared</text>
+<text x="572" y="250" text-anchor="middle" font-size="13" fill="#2B3138">therapy</text>
+<text x="572" y="268" text-anchor="middle" font-size="13" fill="#2B3138">outcomes</text>
+<text x="572" y="105" text-anchor="middle" font-size="13" fill="#2B3138">Also works for</text>
+<text x="572" y="128" text-anchor="middle" font-size="13" fill="#8A949E">No actionable</text>
+<text x="572" y="145" text-anchor="middle" font-size="13" fill="#8A949E">biomarker</text>
+<text x="572" y="172" text-anchor="middle" font-size="13" fill="#8A949E">Unknown primary</text>
+<text x="320" y="370" text-anchor="middle" font-size="13" fill="#2B3138">Colours = clusters of similar tumours (schematic)</text>
+</svg>
