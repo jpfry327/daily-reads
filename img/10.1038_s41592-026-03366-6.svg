@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">SCRIN: RNAs that sit together form a network</text>
+<!-- cell -->
+<ellipse cx="140" cy="165" rx="105" ry="85" fill="#fff" stroke="#2B3138" stroke-width="2"/>
+<ellipse cx="125" cy="160" rx="30" ry="25" fill="none" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="4 3"/>
+<g fill="#1E5FA8"><circle cx="75" cy="130" r="4"/><circle cx="88" cy="140" r="4"/><circle cx="80" cy="150" r="4"/><circle cx="93" cy="128" r="4"/></g>
+<g fill="#D98A00"><circle cx="185" cy="120" r="4"/><circle cx="198" cy="130" r="4"/><circle cx="190" cy="142" r="4"/><circle cx="176" cy="132" r="4"/></g>
+<g fill="#3C9A2E"><circle cx="170" cy="205" r="4"/><circle cx="183" cy="215" r="4"/><circle cx="160" cy="218" r="4"/><circle cx="175" cy="226" r="4"/></g>
+<circle cx="110" cy="205" r="4" fill="#C8323F"/><circle cx="215" cy="175" r="4" fill="#8A949E"/><circle cx="105" cy="108" r="4" fill="#8A949E"/>
+<text x="140" y="275" text-anchor="middle" font-size="13" fill="#2B3138">Single transcripts in one cell</text>
+<!-- arrow -->
+<line x1="260" y1="165" x2="335" y2="165" stroke="#2B3138" stroke-width="2.5"/>
+<polygon points="335,157 350,165 335,173" fill="#2B3138"/>
+<text x="305" y="140" text-anchor="middle" font-size="13" fill="#2B3138">Hypergeometric</text>
+<text x="305" y="156" text-anchor="middle" font-size="13" fill="#2B3138">test</text>
+<text x="305" y="192" text-anchor="middle" font-size="13" fill="#8A949E">local enrichment</text>
+<!-- network -->
+<g stroke="#8A949E" stroke-width="2.5"><line x1="430" y1="110" x2="520" y2="130"/><line x1="430" y1="110" x2="470" y2="205"/><line x1="520" y1="130" x2="470" y2="205"/></g>
+<circle cx="430" cy="110" r="22" fill="#1E5FA8"/><circle cx="520" cy="130" r="22" fill="#D98A00"/><circle cx="470" cy="205" r="22" fill="#3C9A2E"/>
+<text x="470" y="275" text-anchor="middle" font-size="13" fill="#2B3138">Colocalization network</text>
+<!-- bottom: rewiring -->
+<rect x="40" y="300" width="560" height="80" rx="8" fill="#fff" stroke="#8A949E" stroke-width="1.5"/>
+<text x="60" y="325" font-size="13" font-weight="bold" fill="#2B3138">Networks rewire:</text>
+<g stroke="#8A949E" stroke-width="2"><line x1="230" y1="345" x2="270" y2="365"/><line x1="230" y1="345" x2="190" y2="365"/></g>
+<circle cx="230" cy="345" r="9" fill="#1E5FA8"/><circle cx="270" cy="365" r="9" fill="#D98A00"/><circle cx="190" cy="365" r="9" fill="#3C9A2E"/>
+<text x="230" y="318" text-anchor="middle" font-size="13" fill="#2B3138">Development</text>
+<polygon points="305,355 335,355 335,349 350,358 335,367 335,361 305,361" fill="#8A949E"/>
+<g stroke="#8A949E" stroke-width="2"><line x1="430" y1="345" x2="470" y2="365"/><line x1="470" y1="365" x2="390" y2="365"/></g>
+<circle cx="430" cy="345" r="9" fill="#1E5FA8"/><circle cx="470" cy="365" r="9" fill="#D98A00"/><circle cx="390" cy="365" r="9" fill="#3C9A2E"/>
+<text x="430" y="318" text-anchor="middle" font-size="13" fill="#2B3138">Perturbation</text>
+</svg>

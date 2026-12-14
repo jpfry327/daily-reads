@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">Spliceosomes reassemble on excised introns</text>
+<!-- pre-mRNA -->
+<text x="30" y="75" font-size="13" font-weight="bold" fill="#2B3138">1. Pre-mRNA splicing (yeast)</text>
+<rect x="40" y="90" width="90" height="26" fill="#1E5FA8"/><text x="85" y="108" text-anchor="middle" font-size="13" fill="#fff">Exon</text>
+<rect x="130" y="97" width="140" height="12" fill="#D98A00"/><text x="200" y="135" text-anchor="middle" font-size="13" fill="#D98A00">Intron</text>
+<rect x="270" y="90" width="90" height="26" fill="#1E5FA8"/><text x="315" y="108" text-anchor="middle" font-size="13" fill="#fff">Exon</text>
+<polygon points="385,103 420,103 420,95 440,107 420,119 420,111 385,111" fill="#2B3138"/>
+<text x="540" y="95" text-anchor="middle" font-size="13" fill="#2B3138">Spliced mRNA</text>
+<rect x="470" y="100" width="140" height="14" fill="#1E5FA8"/>
+<text x="540" y="140" text-anchor="middle" font-size="13" fill="#D98A00">Excised linear intron</text>
+<rect x="470" y="148" width="140" height="10" fill="#D98A00"/>
+<!-- down arrow -->
+<line x1="540" y1="165" x2="540" y2="188" stroke="#2B3138" stroke-width="2.5"/><polygon points="532,186 548,186 540,200" fill="#2B3138"/>
+<!-- step 2 -->
+<text x="30" y="205" font-size="13" font-weight="bold" fill="#2B3138">2. Spliceosome re-binds the intron</text>
+<rect x="400" y="238" width="210" height="14" rx="7" fill="#D98A00"/>
+<ellipse cx="505" cy="245" rx="68" ry="28" fill="#3C9A2E" fill-opacity="0.25" stroke="#3C9A2E" stroke-width="3"/>
+<text x="505" y="250" text-anchor="middle" font-size="13" font-weight="bold" fill="#2B3138">Bact-like</text>
+<text x="505" y="294" text-anchor="middle" font-size="13" fill="#3C9A2E">Remodeling-resistant</text>
+<!-- outcomes left -->
+<rect x="40" y="228" width="290" height="62" rx="8" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="185" y="252" text-anchor="middle" font-size="13" fill="#2B3138">Intron shielded from</text>
+<text x="185" y="272" text-anchor="middle" font-size="13" fill="#2B3138">degradation</text>
+<line x1="330" y1="259" x2="395" y2="245" stroke="#3C9A2E" stroke-width="2"/>
+<!-- consequence -->
+<rect x="40" y="315" width="570" height="62" rx="8" fill="#fff" stroke="#C8323F" stroke-width="2"/>
+<text x="325" y="340" text-anchor="middle" font-size="13" fill="#2B3138">Stable introns sequester splicing machinery</text>
+<text x="325" y="362" text-anchor="middle" font-size="13" fill="#C8323F">and compete with pre-mRNAs for it</text>
+</svg>

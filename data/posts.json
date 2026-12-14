@@ -1,13 +1,734 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-11T11:30:00Z",
+  "updated": "2026-12-14T11:20:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1016/j.cell.2026.11.017",
-    "10.1038/s41588-026-02873-8",
-    "10.1038/s41588-026-02879-2"
+    "10.1038/s41592-026-03366-6",
+    "10.1016/j.molcel.2026.11.019",
+    "10.1016/j.molcel.2026.11.016"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41592-026-03366-6",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data.",
+      "authors": "Chen X, Li R, Zeng Y, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03366-6",
+      "url": "https://doi.org/10.1038/s41592-026-03366-6",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Spatial"
+      ],
+      "summary": "SCRIN is a computational framework that uses hypergeometric testing on high-resolution subcellular spatial transcriptomics to quantify local enrichment of RNA species and build cell- and tissue-specific RNA colocalization networks. The networks track gene function, reorganize during embryonic development and rewire under physiological perturbation, pointing to RNA colocalization as a regulated layer of post-transcriptional control.",
+      "key_points": [
+        "Hypergeometric test of local RNA enrichment reconstructs colocalization networks with high precision",
+        "Networks reflect gene functions usually studied at the protein level",
+        "Colocalization patterns reorganize during development and rewire after perturbation"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03366-6.svg",
+        "caption": "Fig. | Transcripts found together in a cell are tested for local enrichment to build an RNA colocalization network, which rewires between development and perturbation.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.molcel.2026.11.019",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "RNA-binding protein-associated enhancer-promoter RNA interactions link noncoding variants to transcriptional dysregulation.",
+      "authors": "Gou Z, Liu W, Ye R, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.11.019",
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.019",
+      "topics": [
+        "RNA biology",
+        "Resource"
+      ],
+      "summary": "Using CRIC-seq, the authors mapped protein-associated enhancer-promoter RNA interactions for 52 eRNA- and uaRNA-binding RNA-binding proteins in HeLa cells, identifying 678,868 high-confidence interactions. Integrating these with RBP-binding data flagged 56,566 SNVs predicted to alter RBP binding; two SNVs in the SE311 eRNA reduced PTBP1 binding, disrupted its interaction with a BRCA1 promoter-derived uaRNA, lowered BRCA1 transcription and increased sensitivity to olaparib.",
+      "key_points": [
+        "CRIC-seq maps RBP-associated eRNA-uaRNA interactions for 52 RBPs",
+        "56,566 SNVs predicted to alter RBP binding at interaction sites",
+        "SE311 SNVs reduce PTBP1 binding and BRCA1 transcription, raising olaparib sensitivity"
+      ],
+      "data": "CRIC-seq maps for 52 RBPs in HeLa cells",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.11.019.svg",
+        "caption": "Fig. | PTBP1 bridges the SE311 eRNA and the BRCA1 promoter uaRNA; SNVs in SE311 remove the bridge, lowering BRCA1 and sensitising cells to olaparib.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.molcel.2026.11.016",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "Spliceosomes assemble on excised linear introns to protect them from degradation.",
+      "authors": "Li GW, Wilkinson ME, Bartel DP",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.11.016",
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.016",
+      "topics": [
+        "RNA biology",
+        "Splicing"
+      ],
+      "summary": "Under prolonged stress, some budding-yeast introns persist as stable linear RNAs protected by a spliceosome. Cryo-EM structures of these stable-intron complexes show a remodeling-resistant Bact-like spliceosome that assembles onto linear introns after their excision from pre-mRNAs, suggesting excised introns compete with pre-mRNAs for splicing machinery.",
+      "key_points": [
+        "Cryo-EM shows stable introns held by a remodeling-resistant Bact-like spliceosome",
+        "The spliceosome reassembles on introns after excision, in stressed and unstressed cells",
+        "Most yeast introns may compete with pre-mRNAs for the splicing machinery"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.11.016.svg",
+        "caption": "Fig. | After excision, a linear intron is re-bound by a Bact-like spliceosome that shields it from degradation and sequesters splicing machinery.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03392-4",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "Prosit-PTM learns the unseen through data augmentation for PTM discovery.",
+      "authors": "Gabriel W, Zolg DP, Giurcoiu V, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03392-4",
+      "url": "https://doi.org/10.1038/s41592-026-03392-4",
+      "topics": [
+        "Methods",
+        "Machine learning",
+        "Resource"
+      ],
+      "summary": "The authors expanded the ProteomeTools dataset to over 977,000 synthetic peptides covering 22 PTM-residue combinations and trained Prosit-PTM, a model with chemically informed encoding and amino acid substitution-based augmentation. It predicts spectra for unseen PTMs zero-shot, improving PTM-site localization in phosphoproteomics, rescoring of HLA peptides and identification of multiply modified histone peptides.",
+      "key_points": [
+        "Over 977,000 synthetic peptides across 22 PTM-residue combinations",
+        "Zero-shot prediction for PTMs not seen in training",
+        "Better site localization, HLA peptide rescoring and histone PTM identification"
+      ],
+      "data": "ProteomeTools expansion (>977,000 synthetic peptides)",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03330-4",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "PennPRS: a centralized cloud computing platform for efficient polygenic risk score training.",
+      "authors": "Jin J, Li B, Wang X, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03330-4",
+      "url": "https://doi.org/10.1038/s41592-026-03330-4",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "PennPRS is a no-code cloud platform for training polygenic risk score models from GWAS summary data. Pseudo-training algorithms for seven single-ancestry, multi-ancestry and ensemble approaches approximate models tuned on large individual-level datasets and often outperform them when tuning samples are limited. Users can upload data or query over 27,000 GWAS Catalog datasets.",
+      "key_points": [
+        "Pseudo-training lets seven PRS methods run on summary statistics only",
+        "Often outperforms individual-level tuning when tuning samples are limited",
+        "Queries over 27,000 GWAS Catalog datasets; releases trained models"
+      ],
+      "data": "GWAS Catalog (>27,000 datasets)",
+      "code": "pennprs.org"
+    },
+    {
+      "id": "10.1016/j.ccell.2026.11.009",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "Clinical response to glioma virotherapy is linked to immune organization and T cell diversity.",
+      "authors": "Shin DH, Hudson WH, Akdemir KC, et al.",
+      "venue": "Cancer Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.ccell.2026.11.009",
+      "url": "https://doi.org/10.1016/j.ccell.2026.11.009",
+      "topics": [
+        "Cancer genomics",
+        "Spatial",
+        "Immuno-oncology",
+        "Clinical"
+      ],
+      "summary": "Surgical specimens from a window-of-opportunity trial of the oncolytic adenovirus Delta-24-RGD in malignant glioma showed that post-treatment TCR diversity was associated with overall survival. Spatially defined myeloid-T/NK-B/plasma immune triads, preferentially perivascular, were linked to survival and TCR diversity and to transcriptional programs in neighbouring tumour cells; a hamster glioma model reproduced triad formation.",
+      "key_points": [
+        "Post-treatment TCR diversity is associated with survival",
+        "Perivascular immune triads track survival and TCR diversity",
+        "Hamster glioma model recapitulates triad formation after virotherapy"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03383-5",
+      "date_added": "2026-12-14",
+      "published": "2026-12-09",
+      "title": "An automated proximity proteomics platform for unbiased method benchmarking and cross-verification.",
+      "authors": "Zhang Z, Lu Y, Lu W, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03383-5",
+      "url": "https://doi.org/10.1038/s41592-026-03383-5",
+      "topics": [
+        "Methods",
+        "Benchmarking"
+      ],
+      "summary": "An automated, multiplexed proteomic pipeline ran a head-to-head 'PL race' of proximity labeling methods. BioID was best for static compartments such as the ER membrane, APEX2 for dynamic structures, FlexID for transient STING trafficking interactomes and FLAPP for nuclear BRD4 interactomes; free photocatalysts compromised labeling and cross-validating methods increased hit confidence.",
+      "key_points": [
+        "BioID best for static compartments, APEX2 for dynamic structures",
+        "FlexID and FLAPP lead for transient and nuclear interactomes",
+        "Cross-validation across methods raises confidence in hits"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.xgen.2026.101458",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "Heimdall: Disentangling tokenizer design in single-cell foundation models.",
+      "authors": "Haber E, Alam S, Ho N, et al.",
+      "venue": "Cell Genomics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1016/j.xgen.2026.101458",
+      "url": "https://doi.org/10.1016/j.xgen.2026.101458",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Machine learning"
+      ],
+      "summary": "Heimdall decomposes the tokenizers of single-cell RNA-seq foundation models into modules and, using a minimal transformer backbone, shows that tokenizer design affects cross-tissue, cross-species and cross-gene-panel generalization and reverse perturbation prediction. Robust transfer depends on a few design axes, mainly gene identity, expression encoding and ordering, whose importance varies by task.",
+      "key_points": [
+        "Modular framework to dissect and redesign scFM tokenizers",
+        "No single globally optimal tokenizer",
+        "Gene identity, expression encoding and ordering are key design axes"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gr.281731.125",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "Pretraining context length yields task- and architecture-dependent effects in genomic foundation models.",
+      "authors": "Liu L, Zeng X, Gong Y, et al.",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.281731.125",
+      "url": "https://doi.org/10.1101/gr.281731.125",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Benchmarking"
+      ],
+      "summary": "A comprehensive empirical study of how pretraining context length affects genomic foundation models across downstream genomic tasks and architectures. The effect of longer context depends on both the task and the architecture's ability to capture long-range dependencies, giving guidance for long-context modelling in genomics.",
+      "key_points": [
+        "Systematic test of pretraining context length across tasks and architectures",
+        "Benefit of longer context is task- and architecture-dependent",
+        "Guidance for designing long-context genomic models"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag920",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "muat: portable transformer-based method for tumour classification and representation learning from somatic variants.",
+      "authors": "Sanjaya P, Katainen R, Pitkänen E, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag920",
+      "url": "https://doi.org/10.1093/bioinformatics/btag920",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning",
+        "Pan-cancer"
+      ],
+      "summary": "muat packages the MuAt and MuAt2 transformer architectures for tumour classification and representation learning from somatic variants in WGS and WES data, deployable via Bioconda and Docker. On the PCAWG whole-genome cohort it classifies 17 tumour types with 86.4% top-1 accuracy, with reproducible training and inference across environments.",
+      "key_points": [
+        "Portable, reproducible packaging of MuAt and MuAt2",
+        "86.4% top-1 accuracy across 17 tumour types on PCAWG",
+        "Supports WGS and WES somatic variants"
+      ],
+      "data": "PCAWG whole-genome cohort",
+      "code": "Bioconda and Docker"
+    },
+    {
+      "id": "10.1038/s41467-026-80297-y",
+      "date_added": "2026-12-14",
+      "published": "2026-12-14",
+      "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps.",
+      "authors": "Gross C, Potabattula R, Cheng F, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-80297-y",
+      "url": "https://doi.org/10.1038/s41467-026-80297-y",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Structural variants",
+        "Epigenomics"
+      ],
+      "summary": "A Nanopore-only workflow combining ultra-long reads and chromatin contact data produced 360 gapless chromosomes and 446 near-complete scaffolds across 23 diverse individuals. An HG002 assembly reached high consensus accuracy, including satellite arrays, without Duplex sequencing or hybrid polishing; contact data phased haplotypes without parental information and methylation identified parental origin.",
+      "key_points": [
+        "Single-platform Nanopore diploid T2T workflow across 23 individuals",
+        "Continuity and SV detection comparable to multi-platform references",
+        "Haplotype-resolved methylation and 3D genome maps"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag932",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling.",
+      "authors": "Lan W, Qin Q, Chen W, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag932",
+      "url": "https://doi.org/10.1093/bioinformatics/btag932",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "GCNHNDA is a dual-graph learning framework for predicting tRNA-derived small RNA (tsRNA)-disease associations. It builds a frozen tsRNA semantic graph from the RNA-FM language model, decouples the disease-tsRNA graph by degree and synthesizes hard negatives in the spectral domain; it outperforms existing methods in cross-validation and de novo tests.",
+      "key_points": [
+        "RNA-FM embeddings supply tsRNA sequence semantics",
+        "Spectral-domain hard negative sampling avoids easy-negative collapse",
+        "Outperforms existing methods in cross-validation and de novo tests"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1362",
+      "date_added": "2026-12-14",
+      "published": "2026-11-23",
+      "title": "Conservation of extended sequence and structure in the branchpoint-to-3' splice site region upstream of neural microexons.",
+      "authors": "Randazza A, Howe KE, McCoy JR, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1362",
+      "url": "https://doi.org/10.1093/nar/gkag1362",
+      "topics": [
+        "RNA biology",
+        "Splicing"
+      ],
+      "summary": "The authors defined sequence and RNA-structure features of neural microexons in humans and chick, showing stage-specific regulation during chick brain development that tracks SRRM4 and NOVA1. RNA structure probing found shared secondary structures in conserved regions, and both species show an extended branchpoint-to-3' splice site distance upstream of microexons.",
+      "key_points": [
+        "Subset of microexons regulated stage-specifically in chick brain",
+        "Conserved RNA structures in orthologous microexon pre-mRNAs",
+        "Extended branchpoint-to-3' splice site distance in human and chick"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1368",
+      "date_added": "2026-12-14",
+      "published": "2026-11-23",
+      "title": "Structural features of Alu RNA. Éminences grise behind ADAR-mediated Alu editing.",
+      "authors": "Borovská I, Leginus L, Hučko M, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1368",
+      "url": "https://doi.org/10.1093/nar/gkag1368",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "Structure-guided mutagenesis of reporters combined with RNA structure mapping shows that ADAR editing of inverted Alu repeats is not mainly set by predicted duplex stability or local sequence. Efficient editing instead depends on Alu RNA adopting a conserved ancestral structure, supported by effects of altered SRP9/14 levels.",
+      "key_points": [
+        "ADAR editing is not dictated by predicted duplex stability",
+        "Editing depends on a conserved ancestral Alu RNA structure",
+        "SRP9/14 levels influence the structure-dependent editing"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1358",
+      "date_added": "2026-12-14",
+      "published": "2026-11-23",
+      "title": "TRMT5-mediated m¹G37 modification regulates mitochondrial tRNA homeostasis and auditory function.",
+      "authors": "Meng F, Ji Y, Cai L, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1358",
+      "url": "https://doi.org/10.1093/nar/gkag1358",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "TRMT5 installs m¹G37 on four human mitochondrial tRNAs (Leu(CUN), Ala, Gln, Pro). Compound heterozygous TRMT5 variants (R248Q, K318E) from a patient with nonsyndromic sensorineural hearing loss impair tRNA binding and methyltransferase activity, altering mt-tRNA conformation, stability and aminoacylation and impairing mitochondrial translation and OXPHOS assembly.",
+      "key_points": [
+        "TRMT5 modifies four human mt-tRNAs with m¹G37",
+        "Patient variants lose tRNA binding and methyltransferase activity",
+        "Loss of m¹G37 impairs mt-tRNA stability, mitochondrial translation and OXPHOS"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41591-026-04841-5",
+      "date_added": "2026-12-14",
+      "published": "2026-12-11",
+      "title": "Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial.",
+      "authors": "Turner N, Goetz MP, Liu D, et al.",
+      "venue": "Nature Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41591-026-04841-5",
+      "url": "https://doi.org/10.1038/s41591-026-04841-5",
+      "topics": [
+        "Cancer genomics",
+        "Multi-omics",
+        "Clinical"
+      ],
+      "summary": "Exploratory multiomic analyses of monarchE tumours (RNA-exome for 3,747 and WES for 2,660 of 5,637 patients) found abemaciclib plus endocrine therapy benefit across intrinsic subtypes and inferred 21-gene recurrence risk groups. Invasive disease-free survival benefit was preserved for most genomic alterations, with exceptions among a small set of alterations including MYC.",
+      "key_points": [
+        "Benefit consistent across intrinsic subtypes and risk subgroups",
+        "Preserved for most genomic alterations",
+        "Largest adjuvant CDK4/6 inhibitor biomarker analysis to date"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.07.772074",
+      "date_added": "2026-12-14",
+      "published": "2026-12-08",
+      "title": "Multitask sequence-to-omics models learn spurious off-target effects of predictive motifs across cell contexts",
+      "authors": "Obbad K, Nair S, Min A, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.07.772074",
+      "url": "https://doi.org/10.64898/2026.12.07.772074",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Benchmarking"
+      ],
+      "summary": "Testing single-task and multitask chromatin accessibility models with sequence attribution and counterfactual perturbation, the authors find that multitask models assign biologically implausible effects to well-understood motifs in off-target cell contexts. Single-task models trained on compositionally matched backgrounds are unaffected and can guide counterfactual fine-tuning that suppresses the artifacts.",
+      "key_points": [
+        "Multitask models give spurious motif effects in off-target cell types",
+        "Standard evaluations miss these artifacts",
+        "Counterfactual fine-tuning with single-task models suppresses them"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.04.770559",
+      "date_added": "2026-12-14",
+      "published": "2026-12-07",
+      "title": "EpiFold predicts chromatin organization across genomic scales and biological settings",
+      "authors": "Yu S, Wong JH, Zhao H, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.770559",
+      "url": "https://doi.org/10.64898/2026.12.04.770559",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Epigenomics"
+      ],
+      "summary": "EpiFold is a deep learning framework that predicts cis and trans chromatin contact maps from sequence alone or with genomic and epigenomic profiles. It beats existing models on Hi-C and Micro-C, predicts HiChIP and ChIA-PET maps for histone marks, and predicts contact changes from structural variants and patient-specific copy-number alterations.",
+      "key_points": [
+        "Outperforms existing models on Hi-C and Micro-C across cell types",
+        "Predicts histone-mark-specific HiChIP and ChIA-PET contacts",
+        "Predicts effects of SVs and copy-number alterations on contacts"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.04.771453",
+      "date_added": "2026-12-14",
+      "published": "2026-12-08",
+      "title": "How much does cell state matter for regulatory genome segmentation? A leak-free benchmark with transcriptome-weighted label baselines",
+      "authors": "Pandey S",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.771453",
+      "url": "https://doi.org/10.64898/2026.12.04.771453",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Epigenomics"
+      ],
+      "summary": "A leak-free benchmark from 162 ENCODE v4 biosamples tests what a cell-aware regulatory annotator must beat. A transcriptome-similarity nearest-neighbour vote (RNA kNN) that never reads DNA outperforms a constitutive prior, and the paper proposes reporting results against RNA kNN, a cell-agnostic oracle bound and a shuffled-prompt control.",
+      "key_points": [
+        "Benchmark with paralog-based homology purge and held-out ontology terms",
+        "RNA kNN baseline beats a constitutive prior without reading DNA",
+        "Proposes standard baselines and controls for cell-aware annotators"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.10.19.760276",
+      "date_added": "2026-12-14",
+      "published": "2026-10-21",
+      "title": "A genomic foundation model for interpreting human genetic diversity",
+      "authors": "Xu Q, Wu Z, Dong M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.10.19.760276",
+      "url": "https://doi.org/10.64898/2026.10.19.760276",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "hEVO is a genomic foundation model pretrained on 4.784 billion haplotype sequences from whole-genome data of 63,809 individuals. It ranked first in 18 of 19 primary comparisons against models including Evo 2 and AlphaGenome, with zero-shot allele scores that generalized across variant benchmarks. This is a revised version (v2) of an October preprint that had not been posted.",
+      "key_points": [
+        "Pretrained on haplotypes from 63,809 individuals",
+        "Ranked first in 18 of 19 primary comparisons",
+        "Improves retrospective ClinVar reclassification"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.04.771483",
+      "date_added": "2026-12-14",
+      "published": "2026-12-08",
+      "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
+      "authors": "Yan X, Nagano M, Weng B, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.771483",
+      "url": "https://doi.org/10.64898/2026.12.04.771483",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Epigenomics"
+      ],
+      "summary": "XChroma, trained only on mouse ES cell Micro-C, predicts 1-kb-resolution contact maps in unseen human cell types and across mouse differentiation, and with accessibility predictors enables in silico mutagenesis from sequence. It predicts E-P loops from synthetic insertions that AlphaGenome cannot, and two predicted elements at the T (Brachyury) locus were validated by deletion.",
+      "key_points": [
+        "Predicts 1-kb contact maps in unseen cell types without fine-tuning",
+        "In silico mutagenesis from DNA sequence in unseen cell types",
+        "Two predicted T-locus regulatory elements validated by deletion"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.04.771437",
+      "date_added": "2026-12-14",
+      "published": "2026-12-08",
+      "title": "SARGENT: ARG-based modeling of complex traits across populations and through evolutionary time",
+      "authors": "Kuru N, Khalid S, Siepel A",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.04.771437",
+      "url": "https://doi.org/10.64898/2026.12.04.771437",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "SARGENT unifies linear mixed models with Bayesian sparse regression using genotypes and reconstructed ancestral recombination graphs, allowing for 'missing' heritability. In simulation it improves genomic prediction when some causal variants are absent from the genotypes, and shows that prediction portability across ancestries is driven by older alleles.",
+      "key_points": [
+        "Joint model of SNPs and local genealogies",
+        "Improves prediction when causal variants are unobserved",
+        "Allele age spectrum predicts portability across ancestry groups"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.03.771174",
+      "date_added": "2026-12-14",
+      "published": "2026-12-08",
+      "title": "Tahoe Signatures: a validated gene-set resource for interpreting perturbation transcriptomics",
+      "authors": "Sababi AM, Thomas N, Chegini A, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.03.771174",
+      "url": "https://doi.org/10.64898/2026.12.03.771174",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "Tahoe Signatures is a compact panel of 37 gene-sets for interpreting cell-autonomous cancer processes, selected from MSigDB and other sets after finding that hallmark and oncogenic signatures do not always behave as expected in large perturbation atlases. In cancer cell lines 34 of the 37 had a validated readout.",
+      "key_points": [
+        "37 validated gene-sets for cancer perturbation transcriptomics",
+        "34 of 37 processes had a validated readout",
+        "Captures more than proliferation modulation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.03.769225",
+      "date_added": "2026-12-14",
+      "published": "2026-12-07",
+      "title": "Assessing the influence of transcript enrichment methods on RNA-sequencing expression profiles",
+      "authors": "Grobler ML, Robinson C, Ravishankar A, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.03.769225",
+      "url": "https://doi.org/10.64898/2026.12.03.769225",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking"
+      ],
+      "summary": "Using harmonized Treehouse childhood cancer RNA-seq compendia, the authors compared Poly(A)-selection and rRNA-depletion libraries. The two detect different numbers of expressed genes, give different expression values and yield conflicting differential expression results when compared across methods, so enrichment method must be considered in cross-dataset analyses.",
+      "key_points": [
+        "PolyA and RiboD libraries give distinct transcriptomic profiles",
+        "Cross-method comparisons give conflicting differential expression",
+        "Enrichment method should be documented and accounted for"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.02.770692",
+      "date_added": "2026-12-14",
+      "published": "2026-12-08",
+      "title": "Spatial modeling reveals collagen IV guided motility as a driver of immune exclusion in immunotherapy-resistant clear cell renal cell carcinoma",
+      "authors": "Marzban S, Ha LG, Amelio AL, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.02.770692",
+      "url": "https://doi.org/10.64898/2026.12.02.770692",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Spatial",
+        "Immuno-oncology"
+      ],
+      "summary": "The authors built an agent-based model of tumour-immune interactions and a new calibration method using spatial statistics from patient samples before and after immunotherapy. Of three model variants, only one with collagen IV contact guidance causing immune exclusion explained the spatiotemporal dynamics of resistance.",
+      "key_points": [
+        "Agent-based model calibrated with spatial statistics on patient samples",
+        "Well-mixed and local-interaction variants fail to explain resistance",
+        "Collagen IV-guided immune exclusion suggested as a target"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.02.770488",
+      "date_added": "2026-12-14",
+      "published": "2026-12-08",
+      "title": "BRCA1 mutations drive conserved stromal remodeling and distinctive mesothelial enrichment in high-grade serous ovarian cancer",
+      "authors": "Lavon H, Stein Y, Agemy L, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.02.770488",
+      "url": "https://doi.org/10.64898/2026.12.02.770488",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Spatial"
+      ],
+      "summary": "Integrating single-cell transcriptomics, multiplexed imaging and ECM profiling across patient cohorts with metabolomics and 3D models, the authors show BRCA1-mutant HGSOC has fewer myofibroblastic CAFs and less fibrillar ECM than BRCA-wild-type tumours, with more inflammatory CAFs and mesothelial cells, and a distinct metabolic cancer-cell state.",
+      "key_points": [
+        "Fewer myCAFs and less fibrillar ECM in BRCA1-mutant HGSOC",
+        "More iCAFs and mesothelial cells, an HGSOC-specific feature",
+        "BRCA1-mutant cells induce inflammatory responses in stromal and mesothelial cells"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.3390/diagnostics16233942",
+      "date_added": "2026-12-14",
+      "published": "2026-11-24",
+      "title": "18F-FDG PET/CT Pitfall: Ollier Disease Mimicking Disseminated Bone Metastases in a Patient with High-Grade Glioma and an Intrathoracic Chordoma.",
+      "authors": "Dautov T, Toleuov D, Suttibayeva A, et al.",
+      "venue": "Diagnostics",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.3390/diagnostics16233942",
+      "url": "https://doi.org/10.3390/diagnostics16233942",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "Case report of a 30-year-old woman with Ollier disease, a resected glioblastoma and a hilar mass diagnosed as chordoma. Multiple low-FDG-uptake lytic bone lesions suggested metastases but were interpreted as enchondromas from CT morphology, asymmetric distribution and stability over six months, while the chordoma showed intense uptake.",
+      "key_points": [
+        "Ollier disease enchondromas can mimic bone metastases on staging PET/CT",
+        "Interpreted by CT morphology, distribution and stability, not FDG uptake alone",
+        "Patient also had an intrathoracic chordoma and glioblastoma"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.3389/fgene.2026.2046797",
+      "date_added": "2026-12-14",
+      "published": "2026-11-30",
+      "title": "Evolving tumor-immune genomic interfaces in primary and metastatic spinal tumors: biomarkers of immunotherapy response, resistance, and therapeutic opportunities.",
+      "authors": "Wang W, Xie S, Cao B, et al.",
+      "venue": "Frontiers in Genetics",
+      "type": "Review",
+      "tier": null,
+      "doi": "10.3389/fgene.2026.2046797",
+      "url": "https://doi.org/10.3389/fgene.2026.2046797",
+      "topics": [
+        "Chordoma",
+        "Immuno-oncology",
+        "Multi-omics"
+      ],
+      "summary": "Review of genomic and immune features of primary spinal tumours, including chordoma and chondrosarcoma, and vertebral metastases in relation to checkpoint inhibitor response. Chordoma is described as low-mutational-burden with lineage-dependent TBXT activity, recurrent CDKN2A/B loss and chromatin-remodelling defects; the authors propose a validation-first roadmap with lesion-matched sampling.",
+      "key_points": [
+        "Chordoma: low mutation burden, TBXT activity, CDKN2A/B loss",
+        "Bone-marrow, stromal and neural microenvironment shapes checkpoint response",
+        "Roadmap stresses prospective lesion-matched sampling"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1016/j.cell.2026.11.017",
       "date_added": "2026-12-11",
