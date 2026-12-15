@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif" font-size="14">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#2B3138">Two screens map lung TIL targets</text>
+<rect x="30" y="55" width="190" height="70" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="125" y="82" text-anchor="middle" fill="#1E5FA8" font-weight="bold">Reverse screen</text>
+<text x="125" y="104" text-anchor="middle" fill="#2B3138">Peptide-DNA pools</text>
+<rect x="30" y="145" width="190" height="70" rx="8" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="125" y="172" text-anchor="middle" fill="#3C9A2E" font-weight="bold">Forward screen</text>
+<text x="125" y="194" text-anchor="middle" fill="#2B3138">No prior candidates</text>
+<path d="M220 90 L290 135 M220 180 L290 150" stroke="#8A949E" stroke-width="2.5" fill="none"/>
+<circle cx="345" cy="142" r="55" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<text x="345" y="136" text-anchor="middle" fill="#2B3138" font-weight="bold">CD8+ TIL</text>
+<text x="345" y="156" text-anchor="middle" fill="#2B3138">TCR clonotypes</text>
+<path d="M400 142 L450 142" stroke="#8A949E" stroke-width="2.5"/>
+<rect x="450" y="55" width="160" height="70" rx="8" fill="#C8323F" fill-opacity="0.12" stroke="#C8323F" stroke-width="2"/>
+<text x="530" y="85" text-anchor="middle" fill="#C8323F" font-weight="bold">Neoantigens</text>
+<text x="530" y="106" text-anchor="middle" fill="#2B3138">About half</text>
+<rect x="450" y="145" width="160" height="70" rx="8" fill="#D98A00" fill-opacity="0.12" stroke="#D98A00" stroke-width="2"/>
+<text x="530" y="170" text-anchor="middle" fill="#D98A00" font-weight="bold">Shared antigens</text>
+<text x="530" y="192" text-anchor="middle" fill="#2B3138">Commonly expressed</text>
+<path d="M450 142 L430 90 L450 90 M450 142 L430 180 L450 180" stroke="#8A949E" stroke-width="2" fill="none"/>
+<rect x="30" y="255" width="580" height="110" rx="8" fill="#F4F6F8" stroke="#8A949E"/>
+<text x="320" y="282" text-anchor="middle" fill="#2B3138" font-weight="bold">Convergent TCRs across patients</text>
+<g fill="#1E5FA8"><circle cx="170" cy="320" r="14"/><circle cx="320" cy="320" r="14"/><circle cx="470" cy="320" r="14"/></g>
+<text x="170" y="350" text-anchor="middle" fill="#2B3138">Patient A</text>
+<text x="320" y="350" text-anchor="middle" fill="#2B3138">Patient B</text>
+<text x="470" y="350" text-anchor="middle" fill="#2B3138">Patient C</text>
+<path d="M184 320 L306 320 M334 320 L456 320" stroke="#3C9A2E" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="245" y="312" text-anchor="middle" fill="#3C9A2E">same TCR</text>
+<text x="395" y="312" text-anchor="middle" fill="#3C9A2E">same TCR</text>
+</svg>

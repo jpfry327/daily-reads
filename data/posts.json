@@ -1,13 +1,509 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-14T11:20:00Z",
+  "updated": "2026-12-15T11:05:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41592-026-03366-6",
-    "10.1016/j.molcel.2026.11.019",
-    "10.1016/j.molcel.2026.11.016"
+    "10.1016/j.ccell.2026.11.006",
+    "10.1038/s43018-026-01233-z",
+    "10.1038/s41592-026-03366-6"
   ],
   "posts": [
+    {
+      "id": "10.1016/j.ccell.2026.11.006",
+      "date_added": "2026-12-15",
+      "published": "2026-12-09",
+      "title": "Systematic discovery of lung cancer antigens using combined reverse and forward screening reveals convergent anti-tumor T cell responses.",
+      "authors": "Yahsi B, Lu BY, Burli A, et al.",
+      "venue": "Cancer Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.ccell.2026.11.006",
+      "url": "https://doi.org/10.1016/j.ccell.2026.11.006",
+      "topics": [
+        "Cancer genomics",
+        "Immuno-oncology",
+        "Clinical"
+      ],
+      "summary": "The authors mapped the targets of CD8+ tumour-infiltrating lymphocytes in metastatic non-small cell lung cancer. They combined a high-throughput reverse antigen workflow, screening peptide-encoding DNA pools, with a new scalable forward method that needs no prior candidate selection. About half of tumour-reactive TCR clonotypes were neoantigen-reactive and the rest recognised commonly expressed antigens, with some TCR sequences converging across patients.",
+      "key_points": [
+        "Reverse and forward antigen screens combined to map NSCLC TIL targets",
+        "About half of tumour-reactive TCRs were neoantigen-reactive; the rest targeted commonly expressed antigens",
+        "A subset of TCR sequences converged across different patients"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.ccell.2026.11.006.svg",
+        "caption": "Fig. | Reverse and forward screens identify neoantigen and shared-antigen targets of lung TIL TCRs, with some TCRs recurring across patients.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s43018-026-01233-z",
+      "date_added": "2026-12-15",
+      "published": "2026-12-07",
+      "title": "NF1 modulates microtubule repair and sensitivity to antibody-drug conjugates.",
+      "authors": "Duso B, Messuti E, Castiglioni A, et al.",
+      "venue": "Nature Cancer",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s43018-026-01233-z",
+      "url": "https://doi.org/10.1038/s43018-026-01233-z",
+      "topics": [
+        "Cancer genomics",
+        "Clinical"
+      ],
+      "summary": "Combining participant data, in vitro and in vivo models and biochemistry, the authors show that NF1 loss sensitises breast cancer cells to the antibody-drug conjugate T-DM1 through a RAS-independent role in microtubule dynamics and repair. NF1 acts as a microtubule-associated protein that enhances intratubular repair; its loss induces mitotic defects and aneuploidy. In patients, NF1 loss correlated with higher T-DM1 sensitivity.",
+      "key_points": [
+        "NF1 loss sensitises cells to T-DM1 independently of RAS",
+        "NF1 functions as a microtubule-associated protein that enhances intratubular repair",
+        "NF1 loss correlates with T-DM1 sensitivity in patients, suggesting a predictive biomarker"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s43018-026-01233-z.svg",
+        "caption": "Fig. | With NF1, microtubule damage from T-DM1 is repaired; without NF1, repair fails and cells are more sensitive.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.crmeth.2026.101678",
+      "date_added": "2026-12-15",
+      "published": "2026-12-14",
+      "title": "Sample-level modeling of single-cell data at scale with tinydenseR.",
+      "authors": "Milanez-Almeida P, Schildknecht D, Linder M, et al.",
+      "venue": "Cell Reports Methods",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1016/j.crmeth.2026.101678",
+      "url": "https://doi.org/10.1016/j.crmeth.2026.101678",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Benchmarking"
+      ],
+      "summary": "tinydenseR is a clustering-independent framework for detecting differential cell-state density across samples in single-cell studies with hundreds of samples and millions of cells. It works on scRNA-seq and on flow, mass and spectral cytometry. It is benchmarked on synthetic data and applied to xenograft, COVID-19, immuno-oncology trial and atlas datasets, outperforming existing workflows in speed and memory.",
+      "key_points": [
+        "Clustering-independent detection of differential cell-state density",
+        "Works on scRNA-seq and cytometry data",
+        "Faster and lighter than existing workflows; open-source R package"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.cels.2026.101790",
+      "date_added": "2026-12-15",
+      "published": "2026-12-14",
+      "title": "Context-dependent effects of mutations on alternative splicing decisions.",
+      "authors": "Li C, Unić S, Ramesohl D, et al.",
+      "venue": "Cell Systems",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1016/j.cels.2026.101790",
+      "url": "https://doi.org/10.1016/j.cels.2026.101790",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Isoforms",
+        "Machine learning"
+      ],
+      "summary": "Kinetic modelling is used to derive quantitative principles of splice-site competition and its effects on many splice isoforms. Statistical learning on a large mutagenesis dataset for CD19 mRNA splicing describes 93 isoforms, and genome-wide RNA-seq and synthetic splicing screens show that splice-site distance controls the switch to alternative or cryptic sites. Mutations between two nearby splice sites act directionally, regulating upstream and downstream effects in opposite directions.",
+      "key_points": [
+        "Kinetic model of splice-site competition describes 93 CD19 isoforms",
+        "Splice-site distance controls canonical versus alternative or cryptic site usage",
+        "Mutations between nearby sites show directional effects"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag934",
+      "date_added": "2026-12-15",
+      "published": "2026-12-14",
+      "title": "Auditing Pretraining Label Exposure and Simple Baselines in Cell-Line-Blind Drug Response Prediction.",
+      "authors": "Pratama R, Kim B, Park H, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag934",
+      "url": "https://doi.org/10.1093/bioinformatics/btag934",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Machine learning"
+      ],
+      "summary": "The study audits how pretraining label exposure and simple baselines shape reported performance in cell-line-blind drug response (IC50) prediction, using 173,942 GDSC drug-cell-line pairs. Pretraining gains depended on whether pretraining saw the test cell lines' labels, and standard memorization checks passed under exposure. Per-drug ridge regression and RNA nearest neighbours outperformed every deep model.",
+      "key_points": [
+        "Label exposure during pretraining inflates reported R2 and passes standard memorization checks",
+        "Simple baselines (per-drug ridge, RNA nearest neighbours) beat all deep models",
+        "MoSQ is competitive when pretraining is blind to evaluated labels"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1356",
+      "date_added": "2026-12-15",
+      "published": "2026-11-23",
+      "title": "PanTEon: a cross-kingdom framework to guide the design of transposable element classifiers.",
+      "authors": "Orozco-Arias S, Ferrer-Pomer I, de Goes FR, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1356",
+      "url": "https://doi.org/10.1093/nar/gkag1356",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Machine learning"
+      ],
+      "summary": "PanTEon is a deep-learning framework for reproducible transposable element classification. It combines a harmonized, taxonomically broad TE database (animals, plants, fungi) with a modular benchmarking platform covering nine machine-learning methods. Performance varied markedly across lineages (F1 0.31-0.95), ensembles and phylum-specific models helped, and cross-species generalization remained hard.",
+      "key_points": [
+        "Curated cross-kingdom TE database plus open benchmarking platform",
+        "Nine ML classifiers benchmarked; F1 ranged 0.31-0.95 across lineages and tools",
+        "Ensembles and phylum-specific models raise F1 by up to 0.09"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag921",
+      "date_added": "2026-12-15",
+      "published": "2026-12-09",
+      "title": "FIBRA+: An Analysis-Ready FASTQ Compression Framework Enabling Fine-Grained Random Access and Reconstruction-Free Pattern Matching.",
+      "authors": "Zhou Y, Wei Q, Shi X, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag921",
+      "url": "https://doi.org/10.1093/bioinformatics/btag921",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking"
+      ],
+      "summary": "FIBRA+ is a lossless FASTQ compression framework that supports fine-grained random access and exact pattern matching directly on compressed data. It uses dynamic Fibonacci encoding and pruned wavelet trees with a hybrid index. On real FASTQ datasets it reaches a mean compression ratio of 17.08% at 22.7 MB/s and is faster than BEETL and zgrep for pattern matching on the largest 39.36 GB dataset.",
+      "key_points": [
+        "Lossless compression with random access and no full decompression",
+        "Exact pattern matching with no false positives or negatives on compressed reads",
+        "About 5x faster than BEETL and 2.6x faster than zgrep on a 39.36 GB dataset"
+      ],
+      "data": "",
+      "code": "github.com/Mzzhou1/FIBRA"
+    },
+    {
+      "id": "10.1126/sciadv.aee7254",
+      "date_added": "2026-12-15",
+      "published": "2026-12-11",
+      "title": "Divergent immune-vascular dynamics govern response to immunotherapy in in-transit melanoma.",
+      "authors": "Bai X, Tian J, Al-Eryani G, et al.",
+      "venue": "Science Advances",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1126/sciadv.aee7254",
+      "url": "https://doi.org/10.1126/sciadv.aee7254",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Spatial",
+        "Immuno-oncology"
+      ],
+      "summary": "The authors integrated spatial proteomics, single-cell multiomics sequencing and whole genome sequencing from 54 pretreatment and progression biopsies of 26 in-transit metastasis melanoma patients, giving an atlas of cells, spatial niches and communication networks linked to outcome. ICI-resistant lesions showed reduced cross-presentation by cDC1s and tumour-immune-vasculature cross-talk in a neoangiogenic microenvironment.",
+      "key_points": [
+        "Atlas from spatial proteomics, single-cell multiome and WGS (54 biopsies, 26 patients)",
+        "Responders show a highly active multicellular network",
+        "Resistance linked to reduced cDC1 cross-presentation and neoangiogenic cross-talk"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1305",
+      "date_added": "2026-12-15",
+      "published": "2026-11-23",
+      "title": "Increased competition for eIF4 factors or 40S ribosomal subunits disfavors translation preinitiation complex assembly on poorly translated mRNAs with high G/A nucleotide ratios in 5' leaders.",
+      "authors": "Zhou F, Hou M, Lorsch JR, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1305",
+      "url": "https://doi.org/10.1093/nar/gkag1305",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "The ribosome concentration model was tested in a yeast reconstituted initiation system by measuring preinitiation complex assembly on all native mRNAs in parallel (Rec-Seq) at different 40S concentrations. Results broadly agree with the model. G nucleotides in 5' UTRs are associated with low PIC assembly and translation efficiency, and with higher sensitivity to limiting 40S and initiation factors.",
+      "key_points": [
+        "Rec-Seq measures PIC assembly on all native yeast mRNAs in parallel",
+        "Largely consistent with the ribosome concentration model",
+        "G nucleotides in 5' UTRs track with low PIC assembly and low translation efficiency"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.09.772588",
+      "date_added": "2026-12-15",
+      "published": "2026-12-11",
+      "title": "A Fetal kidney reference separates tumor-specific from maturation-related expression and copy-number signals in favorable-histology Wilms tumor",
+      "authors": "Karakach T, Barra J, Forbrigger Z, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.09.772588",
+      "url": "https://doi.org/10.64898/2026.12.09.772588",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Copy number"
+      ],
+      "summary": "Using a fetal kidney rather than mature kidney reference across 153 favorable-histology Wilms tumours, about 2,000 genes that looked tumour-specific instead reflected normal maturation. The authors developed Genome Crawler to infer chromosome 1q gain from tumour RNA, which tracked WGS copy number (Spearman 0.90) and was associated with relapse in 271 independent cases.",
+      "key_points": [
+        "Fetal kidney reference separates maturation from tumour-specific expression",
+        "RNA-derived 1q gain score tracks WGS copy number (rho 0.90) and relapse",
+        "MDM4 and MCL1 expression rises with 1q copy number"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.10.772974",
+      "date_added": "2026-12-15",
+      "published": "2026-12-12",
+      "title": "A single-cell transcriptomic atlas of head and neck squamous cell carcinoma with human papillomavirus quantification",
+      "authors": "Rahit K, An J, Mansi M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.10.772974",
+      "url": "https://doi.org/10.64898/2026.12.10.772974",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Single-cell",
+        "Resource"
+      ],
+      "summary": "388 public HNSCC scRNA-seq FASTQs from 218 patients across 13 studies were reprocessed through one uniform pipeline using a hybrid human and HPV reference. The result is an integrated atlas of 1,586,161 cells from 310 samples with a per-cell viral-load layer and harmonised metadata.",
+      "key_points": [
+        "Uniform reprocessing of 13 public HNSCC studies",
+        "Hybrid HPV reference gives per-cell viral load",
+        "Atlas of 1.59 million cells with batch-corrected embeddings and annotation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.07.772109",
+      "date_added": "2026-12-15",
+      "published": "2026-12-13",
+      "title": "Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing",
+      "authors": "Tran T, Le V, Nguyen C, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.07.772109",
+      "url": "https://doi.org/10.64898/2026.12.07.772109",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Single-cell",
+        "Immuno-oncology"
+      ],
+      "summary": "Across 74 droplet atlases (21.9 million cells), immunoglobulin transcripts in non-B cells arrived with plasma-cell markers at the plasma-cell ratio and scaled with the sample's plasma-cell Ig load. Plate-based libraries, carcinoma cell lines and xenografts showed little cancer-cell Ig, so the authors conclude that droplet-detected Ig in cancer cells matches ambient plasma-cell RNA and that claims of cancer-cell Ig need controls for this source.",
+      "key_points": [
+        "Ig in non-B cells tracks plasma-cell marker transcripts across 74 atlases",
+        "Plate-based libraries carry about 200-fold less epithelial Ig than droplet libraries",
+        "Cancer-cell Ig claims need ambient-RNA controls"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.06.24.734364",
+      "date_added": "2026-12-15",
+      "published": "2026-12-14",
+      "title": "Clear cell renal cell carcinoma consensus transcriptomic programs reveal converging trajectories towards aggressive disease",
+      "authors": "Elias R, Nimgaonkar V, Salgia N, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.06.24.734364",
+      "url": "https://doi.org/10.64898/2026.06.24.734364",
+      "topics": [
+        "Cancer genomics",
+        "Tumour evolution",
+        "Single-cell",
+        "Spatial"
+      ],
+      "summary": "A non-negative matrix factorization framework applied to three cohorts (2,163 specimens) defined 17 consensus transcriptomic programs, assigned to tumour or microenvironment sources using scRNA-seq and patient-derived tumorgrafts. Trajectory inference showed PBRM1-like and BAP1-like branches converging on a late transcriptomic stage associated with shorter survival and earlier recurrence, and prognostic across three randomized trials.",
+      "key_points": [
+        "17 consensus transcriptomic programs from 2,163 ccRCC specimens",
+        "PBRM1-like and BAP1-like branches converge on a late aggressive stage",
+        "Late stage is prognostic independent of clinical stage, grade and BAP1/PBRM1 status"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.01.26.701686",
+      "date_added": "2026-12-15",
+      "published": "2026-12-14",
+      "title": "scTREND: An annotation-free single-cell time-resolved and condition-dependent hazard model",
+      "authors": "Yuki S, Mizukoshi C, Hayashi S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.01.26.701686",
+      "url": "https://doi.org/10.64898/2026.01.26.701686",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Deconvolution"
+      ],
+      "summary": "scTREND learns single-cell embeddings, deconvolves bulk or spatial samples without labels and fits a conditional piecewise-constant hazard model to estimate cell-level hazard coefficients over time bins and conditions. It beat an existing method in most simulations and was applied to melanoma, COVID-19 and clear cell renal cell carcinoma, for example BAP1-dependent T-cell effects.",
+      "key_points": [
+        "Annotation-free, time-resolved, condition-dependent cell-level hazard model",
+        "Works with bulk RNA-seq and spatial transcriptomics via deconvolution",
+        "Applied to melanoma, COVID-19 and ccRCC"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.10.772835",
+      "date_added": "2026-12-15",
+      "published": "2026-12-11",
+      "title": "SeqRate infers transcriptional kinetics from total RNA sequencing",
+      "authors": "Konstantelos I, Stravopodis D, Nikolaou C",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.10.772835",
+      "url": "https://doi.org/10.64898/2026.12.10.772835",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "RNA modifications"
+      ],
+      "summary": "SeqRate attributes changes in total RNA-seq coverage (intronic profile, intronic base and exonic density) to initiation, elongation, intron processing or mRNA half-life without metabolic labelling. It assigned known perturbations to the expected kinetic step and agreed with metabolic-labelling estimates. After METTL3 inhibition it separated a gene-wide increase in mRNA half-life, graded with m6A content, from a smaller local effect on intron residence.",
+      "key_points": [
+        "Kinetic layer from standard total RNA-seq with explicit assumption checks",
+        "Recovers elongation, splicing and NMD perturbations and matches labelling data",
+        "METTL3 inhibition: half-life increase graded with m6A content"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.09.772736",
+      "date_added": "2026-12-15",
+      "published": "2026-12-11",
+      "title": "RNAProfile-Q: an RNA foundation model for post-transcriptional regulation",
+      "authors": "Ding K, Liu L, Parker B, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.09.772736",
+      "url": "https://doi.org/10.64898/2026.12.09.772736",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning",
+        "Splicing"
+      ],
+      "summary": "RNAProfile-Q uses a shared RNA sequence encoder with experiment-specific composable queries conditioning the decoders, predicting protein binding, structure, modification, polyadenylation, splicing and translation at nucleotide resolution. It outperforms specialist models for polyadenylation and N-methyladenosine modification, matches SpliceAI on splice sites, and ranks splice-disrupting variants across six genes (mean AUROC 0.837).",
+      "key_points": [
+        "Query-based framework unifies diverse post-transcriptional assays",
+        "Beats specialists on polyadenylation and m6A; matches SpliceAI",
+        "Generalises to withheld protein-cell combinations"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.10.772854",
+      "date_added": "2026-12-15",
+      "published": "2026-12-11",
+      "title": "Benchmarking computational methods for spatial multi-omics integration",
+      "authors": "Xiao G, Wang C, Liu Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.10.772854",
+      "url": "https://doi.org/10.64898/2026.12.10.772854",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Benchmarking"
+      ],
+      "summary": "15 spatial multi-omics integration methods were benchmarked on 39 slices from 23 datasets for integration quality, integration gain, robustness, scalability and usability. Multi-omics integration beat the best single-omics result in only 14% of evaluable comparisons. The authors also developed Spatial-OEC, a lightweight strategy applied to a slice of over 650,000 cells.",
+      "key_points": [
+        "15 methods, 39 slices, 23 datasets",
+        "Integration improved on best single omics in only 14% of comparisons",
+        "Spatial-OEC scales to over 650,000 cells"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.11.773206",
+      "date_added": "2026-12-15",
+      "published": "2026-12-12",
+      "title": "Comprehensive Performance Evaluation of Emerging Long-Read Sequencing Technologies",
+      "authors": "Wang Y, Cao S, Wang H, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.11.773206",
+      "url": "https://doi.org/10.64898/2026.12.11.773206",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read",
+        "Benchmarking"
+      ],
+      "summary": "Using HG002, CycloneSEQ was benchmarked against ONT and PacBio HiFi for read characteristics, alignment, variant detection and phasing. At 30x, structural variant F1 in challenging medically relevant genes was 0.838 (CycloneSEQ), 0.840 (ONT) and 0.835 (HiFi); CycloneSEQ gave the longest phase blocks (N50 2.124 Mb) and HiFi the best phasing accuracy.",
+      "key_points": [
+        "CycloneSEQ SV F1 close to ONT and HiFi at 30x",
+        "Longest phase blocks for CycloneSEQ; best phasing accuracy for HiFi",
+        "Reusable benchmarking framework for platform and depth choice"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.09.772618",
+      "date_added": "2026-12-15",
+      "published": "2026-12-12",
+      "title": "Alignment-aware spatial inference of differential expression across tissue sections with MAISE",
+      "authors": "Zhao Q, Greenwood C, Zhang Q",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.09.772618",
+      "url": "https://doi.org/10.64898/2026.12.09.772618",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial"
+      ],
+      "summary": "MAISE treats section-alignment error as Berkson measurement error and propagates it into spatially varying differential expression. It registers sections with a conditional variational autoencoder and adds the alignment contribution to the standard error. In simulations the false discovery proportion fell from 0.601 to near the nominal 0.05, and it was applied to MERFISH (Ts65Dn) and Visium (5xFAD) sections.",
+      "key_points": [
+        "Propagates registration error into spatial DE standard errors",
+        "FDP 0.601 when ignored vs near 0.05 when propagated (simulations)",
+        "Applied to MERFISH and Visium mouse models"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1038/s41592-026-03366-6",
       "date_added": "2026-12-14",

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif" font-size="14">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#2B3138">NF1 loss sensitises cells to T-DM1</text>
+<line x1="320" y1="50" x2="320" y2="380" stroke="#8A949E" stroke-dasharray="5 5"/>
+<text x="165" y="68" text-anchor="middle" font-weight="bold" fill="#3C9A2E">NF1 present</text>
+<text x="480" y="68" text-anchor="middle" font-weight="bold" fill="#C8323F">NF1 lost</text>
+<g stroke-linecap="round">
+<line x1="40" y1="150" x2="290" y2="150" stroke="#1E5FA8" stroke-width="22"/>
+<line x1="350" y1="150" x2="600" y2="150" stroke="#1E5FA8" stroke-width="22"/>
+</g>
+<text x="165" y="125" text-anchor="middle" fill="#2B3138">Microtubule</text>
+<rect x="150" y="139" width="30" height="22" fill="#fff" stroke="#C8323F" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="178" y="190" fill="#C8323F">T-DM1 damage</text>
+<circle cx="165" cy="235" r="26" fill="#3C9A2E"/>
+<text x="165" y="241" text-anchor="middle" fill="#fff" font-weight="bold">NF1</text>
+<path d="M165 209 L165 165" stroke="#3C9A2E" stroke-width="3"/>
+<text x="165" y="290" text-anchor="middle" fill="#2B3138">Intratubular repair</text>
+<text x="165" y="312" text-anchor="middle" fill="#2B3138">Cell tolerates drug</text>
+<rect x="450" y="139" width="30" height="22" fill="#fff" stroke="#C8323F" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="480" y="125" text-anchor="middle" fill="#2B3138">Microtubule</text>
+<text x="480" y="195" text-anchor="middle" fill="#C8323F">T-DM1 damage</text>
+<text x="480" y="240" text-anchor="middle" fill="#C8323F" font-size="28" font-weight="bold">✕</text>
+<text x="480" y="290" text-anchor="middle" fill="#2B3138">No repair</text>
+<text x="480" y="312" text-anchor="middle" fill="#2B3138">Mitotic defects, aneuploidy</text>
+<text x="480" y="340" text-anchor="middle" fill="#C8323F" font-weight="bold">Higher sensitivity</text>
+</svg>
