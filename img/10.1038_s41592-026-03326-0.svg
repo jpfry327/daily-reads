@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">REFLEX: paired TCR chains plus multiomics per T cell</text>
+<!-- T cell -->
+<circle cx="110" cy="150" r="55" fill="#fff" stroke="#2B3138" stroke-width="2"/>
+<circle cx="110" cy="150" r="22" fill="none" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M95 100 L95 82 M95 82 L88 72 M95 82 L102 72" stroke="#1E5FA8" stroke-width="3" fill="none"/>
+<path d="M125 100 L125 82 M125 82 L118 72 M125 82 L132 72" stroke="#D98A00" stroke-width="3" fill="none"/>
+<text x="110" y="230" text-anchor="middle" font-size="13" fill="#2B3138">Single T cell</text>
+<!-- arrow -->
+<line x1="185" y1="150" x2="245" y2="150" stroke="#2B3138" stroke-width="2.5"/><polygon points="245,142 260,150 245,158" fill="#2B3138"/>
+<!-- probe step -->
+<rect x="270" y="105" width="130" height="90" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="335" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E5FA8">RT + FLEX</text>
+<text x="335" y="152" text-anchor="middle" font-size="13" fill="#2B3138">probe-based</text>
+<text x="335" y="170" text-anchor="middle" font-size="13" fill="#2B3138">capture</text>
+<line x1="410" y1="150" x2="455" y2="150" stroke="#2B3138" stroke-width="2.5"/><polygon points="455,142 470,150 455,158" fill="#2B3138"/>
+<!-- outputs -->
+<g font-size="13" fill="#2B3138">
+<rect x="480" y="85" width="120" height="30" rx="5" fill="#1E5FA8"/><text x="540" y="105" text-anchor="middle" fill="#fff">TCR α + β pair</text>
+<rect x="480" y="125" width="120" height="30" rx="5" fill="#3C9A2E"/><text x="540" y="145" text-anchor="middle" fill="#fff">Cell-state RNA</text>
+<rect x="480" y="165" width="120" height="30" rx="5" fill="#D98A00"/><text x="540" y="185" text-anchor="middle" fill="#fff">Cell-line mutations</text>
+</g>
+<!-- bottom -->
+<rect x="40" y="260" width="560" height="110" rx="8" fill="#fff" stroke="#8A949E" stroke-width="1.5"/>
+<text x="60" y="285" font-size="13" font-weight="bold" fill="#2B3138">Checked against 10x 5′: TCR accuracy kept, throughput expanded</text>
+<text x="60" y="311" font-size="13" fill="#2B3138">Peptide-expanded T cells: more than 2 million profiled</text>
+<text x="60" y="333" font-size="13" fill="#2B3138">Cytomegalovirus-reactive clonotypes: more than 13,000 putative new</text>
+<text x="60" y="355" font-size="13" fill="#8A949E">Cost-efficient, scalable alternative</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">LeafCutter2: finding NMD-inducing splice events</text>
+<!-- pre-mRNA -->
+<text x="40" y="68" font-size="13" font-weight="bold" fill="#2B3138">Pre-mRNA</text>
+<rect x="40" y="80" width="80" height="26" fill="#1E5FA8"/><rect x="250" y="80" width="40" height="26" fill="#C8323F"/><rect x="420" y="80" width="80" height="26" fill="#1E5FA8"/>
+<line x1="120" y1="93" x2="250" y2="93" stroke="#8A949E" stroke-width="2"/><line x1="290" y1="93" x2="420" y2="93" stroke="#8A949E" stroke-width="2"/>
+<text x="270" y="124" text-anchor="middle" font-size="13" fill="#C8323F">Exon with stop codon</text>
+<!-- two outcomes -->
+<g stroke="#2B3138" stroke-width="2" fill="none"><path d="M270 134 L150 170"/><path d="M270 134 L460 170"/></g>
+<polygon points="150,170 160,160 164,172" fill="#2B3138"/><polygon points="460,170 450,160 448,172" fill="#2B3138"/>
+<!-- productive -->
+<text x="150" y="196" text-anchor="middle" font-size="13" font-weight="bold" fill="#3C9A2E">Productive</text>
+<rect x="85" y="206" width="60" height="24" fill="#1E5FA8"/><rect x="145" y="206" width="60" height="24" fill="#1E5FA8"/>
+<text x="150" y="252" text-anchor="middle" font-size="13" fill="#2B3138">Protein made</text>
+<!-- unproductive -->
+<text x="460" y="196" text-anchor="middle" font-size="13" font-weight="bold" fill="#C8323F">Unproductive</text>
+<rect x="370" y="206" width="50" height="24" fill="#1E5FA8"/><rect x="420" y="206" width="30" height="24" fill="#C8323F"/><rect x="450" y="206" width="50" height="24" fill="#1E5FA8"/>
+<text x="460" y="252" text-anchor="middle" font-size="13" fill="#2B3138">Premature stop → NMD decay</text>
+<g stroke="#C8323F" stroke-width="3"><line x1="540" y1="208" x2="565" y2="230"/><line x1="565" y1="208" x2="540" y2="230"/></g>
+<!-- bottom -->
+<rect x="40" y="280" width="560" height="100" rx="8" fill="#fff" stroke="#8A949E" stroke-width="1.5"/>
+<text x="60" y="305" font-size="13" font-weight="bold" fill="#2B3138">Applied to RNA-seq:</text>
+<text x="60" y="330" font-size="13" fill="#2B3138">• Unproductive sQTLs colocalise with eQTLs and GWAS loci</text>
+<text x="60" y="350" font-size="13" fill="#2B3138">• Testis maturation: conserved rise across species</text>
+<text x="60" y="370" font-size="13" fill="#2B3138">• Alzheimer's risk genes: TSPAN14, PICALM, CASS4</text>
+</svg>

@@ -1,13 +1,606 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-15T11:05:00Z",
+  "updated": "2026-12-16T11:15:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1016/j.ccell.2026.11.006",
-    "10.1038/s43018-026-01233-z",
-    "10.1038/s41592-026-03366-6"
+    "10.1038/s41588-026-02874-7",
+    "10.1038/s41592-026-03326-0",
+    "10.1038/s41592-026-03410-5"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41588-026-02874-7",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2.",
+      "authors": "Buen Abad Najar CF, Feng R, Dai C, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02874-7",
+      "url": "https://doi.org/10.1038/s41588-026-02874-7",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Splicing",
+        "Isoforms"
+      ],
+      "summary": "LeafCutter2 identifies and quantifies unproductive splicing, events that create premature stop codons and trigger nonsense-mediated decay, from short-read RNA-seq using only start and stop codon annotations. Applied to human and six other species it shows a conserved rise in unproductive splicing during testis maturation, and in Alzheimer's disease data it flags events in 17 risk genes, including TSPAN14, PICALM and CASS4.",
+      "key_points": [
+        "Calls NMD-inducing splice events and differential unproductive splicing from short-read RNA-seq",
+        "Maps unproductive splicing QTLs that often colocalise with eQTLs and GWAS loci",
+        "Adds regulatory insight beyond expression and protein QTLs in Alzheimer's disease"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02874-7.svg",
+        "caption": "LeafCutter2 separates productive splicing from exon inclusion that adds a premature stop codon and sends the transcript to NMD.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03326-0",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling.",
+      "authors": "Hart MR, Thomson ZJ, Kaul SN, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03326-0",
+      "url": "https://doi.org/10.1038/s41592-026-03326-0",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Immuno-oncology"
+      ],
+      "summary": "REFLEX (reverse-transcription-enabled FLEX) is a cost-efficient single-cell method that profiles paired-chain T cell receptors together with multiomic readouts at far higher throughput. Benchmarked against 10x 5', it keeps TCR accuracy; the authors profiled over 2 million peptide-expanded T cells and found more than 13,000 putative new cytomegalovirus-reactive clonotypes.",
+      "key_points": [
+        "Scalable paired-chain TCR plus multiomic single-cell profiling",
+        "TCR accuracy maintained against 10x 5' gold standard",
+        "Also extended to targeted detection of cancer cell line mutations"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03326-0.svg",
+        "caption": "REFLEX captures paired TCR alpha and beta chains, cell-state RNA and targeted mutations from each single T cell.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03410-5",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Mixture of experts enables efficient, effective and interpretable protein representation.",
+      "authors": "Sun N, Zou S, Tao T, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03410-5",
+      "url": "https://doi.org/10.1038/s41592-026-03410-5",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "ProteinMoE is a protein language model built as a sparse mixture of experts and scaled to 16 billion parameters, using only 28% of its parameters per amino acid. Pretrained on 1.2 trillion amino acids, it reaches state-of-the-art results on over 2,800 tasks, including mutation effect prediction, property prediction and sequence design, and its experts specialise in interpretable ways.",
+      "key_points": [
+        "Sparse experts cut computation by 67.7% and run up to three times faster than dense models of the same size",
+        "State-of-the-art on more than 2,800 tasks",
+        "Expert activations separate motifs, protein families and structural signals"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03410-5.svg",
+        "caption": "A router sends each amino acid to a few experts, with specialisation from motifs to families to structure.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02837-y",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction.",
+      "authors": "Beyeler MJ, Trofimova O, Bontempi D, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02837-y",
+      "url": "https://doi.org/10.1038/s41588-026-02837-y",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "The authors compared the retinal foundation model RETFound with clinically interpretable tangible image features. The fine-tuned model predicted simple features such as vessel density well (R2 0.91-0.93) but complex ones like tortuosity poorly (R2 0.24-0.43). GWAS of the latent variables and the features found mostly distinct genetic associations, so the two are complementary for gene association and disease prediction.",
+      "key_points": [
+        "Foundation-model latent variables and interpretable features give little overlapping GWAS signal",
+        "Latent variables associate with pigmentation pathways",
+        "Deep learning struggles with complex vascular features"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03343-z",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging.",
+      "authors": "Gunawan I, Dey M, Neumann DP, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03343-z",
+      "url": "https://doi.org/10.1038/s41592-026-03343-z",
+      "topics": [
+        "Methods",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "SemaPlex combines a simple experimental design with deep learning to multiply imaging plexity: several markers are merged in one fluorescence channel and then computationally unmixed. It resolved two to eight synthetically mixed markers per channel and, in a practical test, acquired ten markers over four channels (3 x 3-plex + 1).",
+      "key_points": [
+        "Generative semantic unmixing of multiple markers per imaging channel",
+        "Improves cell phenotype classification",
+        "Makes multiplexed imaging cheaper and more accessible"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s43588-026-01100-y",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Scalable phylogeny-guided alignment, genotyping and placement on pangenomes with Panmap.",
+      "authors": "Kramer AM, Zhang A, Ayala NM, et al.",
+      "venue": "Nature Computational Science",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s43588-026-01100-y",
+      "url": "https://doi.org/10.1038/s43588-026-01100-y",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "Panmap places, aligns and genotypes sequencing reads on mutation-annotated pangenomes of up to millions of genomes. A phylogenetically compressed k-mer index storing only branch differences cuts index size up to 600-fold and build time by over three orders of magnitude, placing a SARS-CoV-2 sample on 8 million genomes in under 2 minutes.",
+      "key_points": [
+        "Phylogenetically compressed k-mer index",
+        "Accurate haplotype identification and abundance estimation in metagenomes",
+        "Alignment-free placement of ancient environmental DNA"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s43588-026-01086-7",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Platform-specific count-matrix preprocessing workflows for spatial transcriptomics data analysis.",
+      "authors": "Du Y, Li S, Yang X, et al.",
+      "venue": "Nature Computational Science",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s43588-026-01086-7",
+      "url": "https://doi.org/10.1038/s43588-026-01086-7",
+      "topics": [
+        "Methods",
+        "Benchmarking",
+        "Spatial",
+        "Computational"
+      ],
+      "summary": "The authors benchmarked 371 count-matrix preprocessing workflows across 45 datasets from 11 spatial transcriptomics platforms, plus image preprocessing for imaging-based platforms. No workflow was best everywhere, but the best choice was consistent within a platform, which allowed platform-specific, data-structure-guided recommendations.",
+      "key_points": [
+        "No universal best preprocessing workflow",
+        "Optimal workflows consistent within a platform",
+        "Better preprocessing revealed spatial patterns hidden by suboptimal choices"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13073-026-01778-9",
+      "date_added": "2026-12-16",
+      "published": "2026-09-23",
+      "title": "SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics.",
+      "authors": "Liu Y, Zhang P, Luo X, et al.",
+      "venue": "Genome Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13073-026-01778-9",
+      "url": "https://doi.org/10.1186/s13073-026-01778-9",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Spatial",
+        "Computational"
+      ],
+      "summary": "SCmapST is a deep learning framework that maps single cells from scRNA-seq onto spatial locations in spatial transcriptomics data using a seeded matches strategy. It reconstructs global tissue topology while keeping local heterogeneity, and resolves co-localisation patterns, neuronal heterogeneity, tumour domains and liver zonation.",
+      "key_points": [
+        "Seeded matches-driven integration of single-cell and spatial data",
+        "Preserves local tissue heterogeneity",
+        "Resolves cell-type distributions in tumour domains"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1073/pnas.2612362123",
+      "date_added": "2026-12-16",
+      "published": "2026-12-22",
+      "title": "Recurrent conversion of H3K27me3-marked super-silencers into super-enhancers rewires transcriptional programs in metastatic cancer.",
+      "authors": "Huang D, Ovcharenko I",
+      "venue": "PNAS",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1073/pnas.2612362123",
+      "url": "https://doi.org/10.1073/pnas.2612362123",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Epigenomics",
+        "Pan-cancer"
+      ],
+      "summary": "The authors profiled H3K27me3-marked super-silencers across eight normal tissues and matched cancers. Normal super-silencers are evolutionarily constrained and silence lineage-specific transcription factors, but in cancer many convert into super-enhancers, with 16.9-fold enrichment for metastasis-associated GWAS variants and activation of factors such as FOXA1, HOXB8 and PAX9.",
+      "key_points": [
+        "Super-silencers maintain mature cell identity in normal tissue",
+        "Many convert to super-enhancers in metastatic cancer",
+        "Form self-reinforcing regulatory loops via transcription factors"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-79939-y",
+      "date_added": "2026-12-16",
+      "published": "2026-12-14",
+      "title": "The mammalian rapid tRNA decay pathway is critical for N^7^-methylguanosine-hypomodified tRNA degradation under physiological conditions.",
+      "authors": "Miyoshi K, Otsubo K, Kaneko S, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-79939-y",
+      "url": "https://doi.org/10.1038/s41467-026-79939-y",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "In human HCT116 cells, knockdown of the exonuclease XRN2 restored tRNA levels lost after METTL1 depletion. Time-resolved measurements showed that m7G-hypomodified tRNAs undergo accelerated XRN2-dependent decay even without heat stress, and partial loss of Drosophila Rat1 rescued male sterility of mettl1 mutants.",
+      "key_points": [
+        "Defines a constitutive rapid tRNA decay pathway in mammals",
+        "m7G loss triggers XRN2-dependent tRNA decay",
+        "Genetic rescue in Drosophila shows organismal relevance"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13073-026-01811-x",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Standardized transcriptome analysis improves rare disease diagnosis in the pan-European Solve-RD consortium.",
+      "authors": "Yépez VA, Luknárová R, Beijer D, et al.",
+      "venue": "Genome Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13073-026-01811-x",
+      "url": "https://doi.org/10.1186/s13073-026-01811-x",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Clinical"
+      ],
+      "summary": "The Solve-RD consortium built a harmonised framework to analyse 521 RNA-seq samples from more than 30 clinics, calling aberrant expression and splicing with OUTRIDER and FRASER 2.0 and a four-level scoring scheme. It gave molecular diagnoses for 20 of 243 previously unsolved families (8.2%) and identified 54 additional candidate genes.",
+      "key_points": [
+        "Standardised RNA-seq outlier analysis across tissues and sites",
+        "8.2% of unsolved families diagnosed",
+        "Four novel candidate disease genes"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1261/rna.081383.126",
+      "date_added": "2026-12-16",
+      "published": "2026-12-14",
+      "title": "Deaminase-based RNA recording enables high throughput mutational profiling of protein-RNA interactions.",
+      "authors": "Bakker RA, Nicholson OB, Park H, et al.",
+      "venue": "RNA",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1261/rna.081383.126",
+      "url": "https://doi.org/10.1261/rna.081383.126",
+      "topics": [
+        "RNA biology",
+        "Methods"
+      ],
+      "summary": "The authors use the engineered deaminase TadA8.20 to record protein-RNA recognition as nucleotide edits read by DNA sequencing. With the lambda N-boxB complex, pooled mutational scanning of both RNA and protein recovered key recognition residues, and in vitro and human-cell boxB libraries showed conserved sequence requirements.",
+      "key_points": [
+        "Deaminase edits record protein-RNA binding",
+        "Pooled scanning on RNA and protein sides",
+        "Works in vitro and in human cells"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag939",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "A Gibbs Sampler for Detecting Significant Chromatin Interactions from ChIA-PET data.",
+      "authors": "Zareifard H, Rezaeitabar V, Malekpour SA, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag939",
+      "url": "https://doi.org/10.1093/bioinformatics/btag939",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "The authors propose two Bayesian latent variable models, fitted by Gibbs sampling, that pick significant chromatin interactions from candidates called by ChIA-PET loop callers. Tested on simulated and real data from four cell lines and CTCF, RAD21 and RNA Pol II, they compare favourably with ChIA-PET2 and MICC.",
+      "key_points": [
+        "Binary and continuous latent-variable models of signal versus noise",
+        "Posterior probabilities quantify interaction credibility",
+        "Evaluated on GM12878, HCT116, K562 and MCF7"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1007/s11060-026-05902-y",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Endoscopic endonasal surgery for clival chordomas: a 20-year single-center experience of recurrence, survival, and prognostic factors.",
+      "authors": "Yilmaz E, Emengen A, Gokbel A, et al.",
+      "venue": "Journal of Neuro-Oncology",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.1007/s11060-026-05902-y",
+      "url": "https://doi.org/10.1007/s11060-026-05902-y",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "A retrospective single-centre series of 89 patients with clival chordoma treated by endoscopic endonasal surgery between 2005 and 2025. Maximal resection was achieved in 61.8%; at 5 years overall survival was 70.3% and radiological progression-free survival 40.8%.",
+      "key_points": [
+        "Tumour anatomy predicted likelihood of maximal resection",
+        "Subtotal resection and higher Ki-67 independently predicted worse survival",
+        "Median follow-up 76 months"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.bcp.2026.118744",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "CHPF promotes chordoma progression by stabilizing E2F1 and activating PGK1-mediated glycolytic reprogramming.",
+      "authors": "Lei J, Feng D, Hai B, et al.",
+      "venue": "Biochemical Pharmacology",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.1016/j.bcp.2026.118744",
+      "url": "https://doi.org/10.1016/j.bcp.2026.118744",
+      "topics": [
+        "Chordoma"
+      ],
+      "summary": "CHPF is raised in chordoma cells and tissue. Knockdown suppressed proliferation, migration and xenograft growth; mechanistically CHPF stabilises E2F1 (reducing its ubiquitination, with USP2 involvement), which drives PGK1 transcription and glycolytic reprogramming.",
+      "key_points": [
+        "CHPF stabilises E2F1 protein",
+        "E2F1 activates PGK1-mediated glycolysis",
+        "Tested in MUG-Chor1 and U-CH1 cells, xenografts and patient tissue"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.radcr.2026.11.017",
+      "date_added": "2026-12-16",
+      "published": "2026-12-01",
+      "title": "Intraosseous schwannoma of the lumbar spine: A case report.",
+      "authors": "Alsaedi S, Naief A, Baashar A, et al.",
+      "venue": "Radiology Case Reports",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.1016/j.radcr.2026.11.017",
+      "url": "https://doi.org/10.1016/j.radcr.2026.11.017",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "Case report of an intraosseous schwannoma of the L4 vertebral body with a prevertebral component. Imaging differential included chordoma, metastasis and plasmacytoma; biopsy confirmed schwannoma, treated with decompression, fusion, partial resection and radiotherapy.",
+      "key_points": [
+        "Osseous schwannoma can mimic chordoma and other aggressive lesions",
+        "Radiologic-pathologic correlation guided diagnosis",
+        "Chordoma appears only in the differential"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.07.771978",
+      "date_added": "2026-12-16",
+      "published": "2026-12-09",
+      "title": "The noncoding evolution of mammalian cancer",
+      "authors": "Padovani G, Smith LA, Gilman NP, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.07.771978",
+      "url": "https://doi.org/10.64898/2026.12.07.771978",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "The authors computed genome-wide evolutionary scores across 241 mammals and trained a machine learning model to predict cancer prevalence in 121 species. It identified 116 cis-regulatory elements, mostly not previously linked to cancer, and suggests that regulatory similarity guides model organism choice, with cats under-used as cancer models.",
+      "key_points": [
+        "Regulatory evolution predicts cancer prevalence across species",
+        "116 candidate cis-regulatory elements",
+        "Human-animal similarity varies by cancer type"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.14.773968",
+      "date_added": "2026-12-16",
+      "published": "2026-12-16",
+      "title": "LORIS: learning from non-coding RNA reduces reading frame bias and improves splice-variant prediction",
+      "authors": "Chen K, He C, Zhou J, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.14.773968",
+      "url": "https://doi.org/10.64898/2026.12.14.773968",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "Many sequence-based splicing predictors are sensitive to the three-nucleotide periodicity of coding regions, which biases variant-effect prediction. LORIS fine-tunes models on long non-coding RNAs, which are spliced but less coding-constrained, reducing the bias and improving variant-effect prediction in 22 of 25 model-benchmark comparisons.",
+      "key_points": [
+        "Fine-tuning on lncRNAs reduces reading frame bias",
+        "Works across different splicing models",
+        "Improved in 22 of 25 comparisons"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.11.773398",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "Ultra-short exon discovery reveals an overlooked layer of transcript diversity and complex RPS24 splicing",
+      "authors": "Gupta V, Kosmyna B, Gamble MJ, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.11.773398",
+      "url": "https://doi.org/10.64898/2026.12.11.773398",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Isoforms",
+        "Computational"
+      ],
+      "summary": "A pipeline combining a pseudogene-masked genome, modified two-pass STAR alignment and insertion-signature detection finds 2- and 3-nt micro-exons missed by standard RNA-seq analysis, giving 21 high-confidence 3-nt and 5 2-nt exons. In RPS24 it revealed a conserved 3-nt exon with tissue-specific inclusion, repressed by SRSF1 binding in some cells and supported by ribosome footprints.",
+      "key_points": [
+        "Computational framework for ultra-short exons",
+        "Conserved 3-nt RPS24 exon diversifies ribosomal protein isoforms",
+        "Evidence of translation from ribosome profiling"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.13.773717",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "RNA Zoo: a collection of AI models for RNA function prediction",
+      "authors": "Malekos E, Carpenter S",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.13.773717",
+      "url": "https://doi.org/10.64898/2026.12.13.773717",
+      "topics": [
+        "RNA biology",
+        "Methods",
+        "Machine learning",
+        "Benchmarking"
+      ],
+      "summary": "RNA Zoo is a Nextflow pipeline packaging 23 RNA deep learning models, 13 task-specific and 10 foundation models, in containers behind one interface. For five of nine models, GC content and 3-mer frequencies predicted most embedding variance; frozen embeddings with a linear head separated coding from noncoding transcripts better than an established tool when length and GC were matched.",
+      "key_points": [
+        "Unified, containerised access to 23 RNA models",
+        "Foundation embeddings largely track GC content and 3-mers in many models",
+        "Embedding heads beat one-hot baselines at modification-site prediction"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.10.772889",
+      "date_added": "2026-12-16",
+      "published": "2026-12-11",
+      "title": "pyMut: a Python toolkit for integrated somatic mutation analysis of VCF and MAF data in cancer genomics",
+      "authors": "Lopez de Uralde Grande A, Cuesta Bartolome J, Gomez Martinez S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.10.772889",
+      "url": "https://doi.org/10.64898/2026.12.10.772889",
+      "topics": [
+        "Cancer genomics",
+        "Methods",
+        "Computational"
+      ],
+      "summary": "pyMut is a modular Python toolkit that analyses VCF and MAF somatic mutation data in one data model, with tumour mutational burden, NMF mutational signature decomposition against COSMIC v3.4, Pfam domain enrichment, VEP annotation and OncoKB actionability. On TCGA LAML and PAAD it matched Maftools exactly for TMB (r = 1.000) and gave concordant signatures.",
+      "key_points": [
+        "Python-native alternative to Maftools",
+        "Unified VCF and MAF support with Parquet caching",
+        "Reproduces driver gene and domain hotspot patterns in TCGA"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.12.773580",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "FBLN2 exon 9 skipping shifts fibulin-2 towards its short isoform in systemic sclerosis skin",
+      "authors": "Gniadecki R, Hennessey D, Osman M",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.12.773580",
+      "url": "https://doi.org/10.64898/2026.12.12.773580",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Isoforms",
+        "Computational"
+      ],
+      "summary": "The authors re-analysed two public systemic sclerosis skin RNA-seq cohorts with rMATS-turbo and Salmon, controlling for cell-type composition. Of eight replicated events, only FBLN2 exon 9 (141 bp, in frame) stayed significant under both composition models, with inclusion falling from 0.68 to 0.50 and 0.66 to 0.42 and correlating with skin scores; intron retention did not replicate.",
+      "key_points": [
+        "Cross-cohort splicing replication with composition control",
+        "FBLN2 exon 9 skipping removes a calcium-binding EGF-like segment",
+        "Inclusion did not change over 48 weeks of treatment"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.09.771787",
+      "date_added": "2026-12-16",
+      "published": "2026-12-15",
+      "title": "What do published prognostic signatures measure in intrahepatic cholangiocarcinoma? A head-to-head benchmark",
+      "authors": "Wang W, Zhang C, Li Y-n, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.09.771787",
+      "url": "https://doi.org/10.64898/2026.12.09.771787",
+      "topics": [
+        "Cancer genomics",
+        "Benchmarking",
+        "Computational"
+      ],
+      "summary": "Thirteen published prognostic expression signatures were scored under a locked plan in a 244-patient resected iCCA cohort and external cohorts. Four survived (Sia, Andersen, Buffa, CIN70); they largely resolve into a hypoxia-proliferation component and an epithelial axis aligned with KRAS versus IDH/FGFR2 genotype, and none added demonstrable discrimination over genotype.",
+      "key_points": [
+        "Only 4 of 13 signatures met all criteria",
+        "Shared axis tracks KRAS versus IDH1/2 and FGFR2 genotype",
+        "C-index gains all had intervals including zero"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1016/j.ccell.2026.11.006",
       "date_added": "2026-12-15",
