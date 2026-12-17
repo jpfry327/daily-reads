@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">qRIBOmap: mRNA vs translating mRNA, same cell</text>
+<!-- cell -->
+<ellipse cx="190" cy="205" rx="150" ry="125" fill="#F4F6F8" stroke="#8A949E" stroke-width="2"/>
+<circle cx="190" cy="175" r="38" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<text x="190" y="180" text-anchor="middle" font-size="13" fill="#2B3138">Nucleus</text>
+<!-- free mRNA -->
+<path d="M85 255 q15 -20 30 0 t30 0" fill="none" stroke="#1E5FA8" stroke-width="3"/>
+<text x="115" y="285" text-anchor="middle" font-size="13" fill="#1E5FA8">Free mRNA</text>
+<!-- translating mRNA with ribosomes -->
+<path d="M205 255 q20 -22 40 0 t40 0 t30 0" fill="none" stroke="#C8323F" stroke-width="3"/>
+<circle cx="225" cy="240" r="9" fill="#D98A00"/><circle cx="265" cy="240" r="9" fill="#D98A00"/><circle cx="300" cy="253" r="9" fill="#D98A00"/>
+<text x="260" y="285" text-anchor="middle" font-size="13" fill="#C8323F">80S-bound mRNA</text>
+<text x="190" y="368" text-anchor="middle" font-size="13" fill="#2B3138">Brain tissue, in situ</text>
+<!-- arrow -->
+<path d="M350 205 L405 205" stroke="#2B3138" stroke-width="2.5"/><polygon points="405,196 422,205 405,214" fill="#2B3138"/>
+<!-- readout -->
+<text x="525" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="#2B3138">Per-cell readout</text>
+<rect x="440" y="100" width="170" height="40" rx="4" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="525" y="125" text-anchor="middle" font-size="13" fill="#1E5FA8">Transcriptome</text>
+<rect x="440" y="155" width="170" height="40" rx="4" fill="#fff" stroke="#C8323F" stroke-width="2"/>
+<text x="525" y="180" text-anchor="middle" font-size="13" fill="#C8323F">Translatome</text>
+<text x="525" y="225" text-anchor="middle" font-size="13" fill="#2B3138">Translation efficiency</text>
+<!-- young vs aged -->
+<rect x="440" y="245" width="75" height="34" rx="4" fill="#3C9A2E"/><text x="477" y="267" text-anchor="middle" font-size="13" fill="#fff">Young</text>
+<rect x="535" y="245" width="75" height="34" rx="4" fill="#8A949E"/><text x="572" y="267" text-anchor="middle" font-size="13" fill="#fff">Aged</text>
+<text x="525" y="310" text-anchor="middle" font-size="13" fill="#2B3138">Translatome shifts</text>
+<text x="525" y="328" text-anchor="middle" font-size="13" fill="#2B3138">more with age</text>
+</svg>

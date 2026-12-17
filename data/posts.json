@@ -1,13 +1,691 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-16T11:15:00Z",
+  "updated": "2026-12-17T11:10:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41588-026-02874-7",
-    "10.1038/s41592-026-03326-0",
-    "10.1038/s41592-026-03410-5"
+    "10.1038/s41586-026-11434-2",
+    "10.1038/s41586-026-11394-7",
+    "10.1038/s41586-026-11430-6"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41586-026-11434-2",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain.",
+      "authors": "Tian J, Guo J, Roy AR, et al.",
+      "venue": "Nature",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41586-026-11434-2",
+      "url": "https://doi.org/10.1038/s41586-026-11434-2",
+      "topics": [
+        "RNA biology",
+        "Spatial",
+        "Single-cell",
+        "Multi-omics"
+      ],
+      "summary": "qRIBOmap is a spatial platform that profiles the transcriptome and the translatome in the same cell by detecting mRNAs bound to assembled 80S ribosomes. In young and aged mouse brain it co-profiled 2,043 genes and found that the translatome is perturbed by ageing more than the transcriptome, especially in neurons.",
+      "key_points": [
+        "Probes for 80S-bound mRNA give in situ translation efficiency per cell",
+        "Genes such as Sox4 and Ilf3 and synaptic and immune pathways show translational remodelling with age",
+        "Signal recognition particle levels rise in somata with age"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41586-026-11434-2.svg",
+        "caption": "qRIBOmap reads free mRNA and ribosome-bound mRNA in the same cell to give transcriptome, translatome and translation efficiency, compared between young and aged brain.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41586-026-11430-6",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes.",
+      "authors": "Stanley RF, Zhang BD, Argyropoulos KV, et al.",
+      "venue": "Nature",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41586-026-11430-6",
+      "url": "https://doi.org/10.1038/s41586-026-11430-6",
+      "topics": [
+        "Cancer genomics",
+        "Spatial",
+        "Single-cell",
+        "Splicing"
+      ],
+      "summary": "Single-cell spatial profiling of gene expression, T cell receptors, MDS mutations and RNA isoforms in 41 MDS and 15 control bone marrow biopsies, paired with aspirate immunogenomics. New computational niche comparisons show reorganised T cell immunity, and mutant megakaryocytes express TGFβ that suppresses local T cell cytotoxicity.",
+      "key_points": [
+        "More than 7.47 million cells analysed in situ",
+        "In situ genotyping links mutant cells to local immune suppression",
+        "Aberrant splicing of TGFβ pathway genes disrupts signalling in mutant cells"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41586-026-11430-6.svg",
+        "caption": "Mutant megakaryocytes secrete TGFβ that suppresses T cell cytotoxicity, while aberrant splicing of TGFβ pathway genes blunts signalling in the mutant cells themselves.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41586-026-11394-7",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing.",
+      "authors": "van Zuiden W, Meimoun T, Bar C, et al.",
+      "venue": "Nature",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41586-026-11394-7",
+      "url": "https://doi.org/10.1038/s41586-026-11394-7",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Isoforms",
+        "Multi-omics"
+      ],
+      "summary": "TDP-43 pathology in Alzheimer's disease is associated with a conserved splicing signature that includes elongated APP isoforms. The data argue for a cytoplasmic gain of function in which TDP-43 co-sequesters splicing-regulatory RNA-binding proteins, uniting AD, ALS and FTD.",
+      "key_points": [
+        "Defines TDP-43-dependent mis-spliced mRNAs in AD, including APP",
+        "APP isoform imbalance partly mediates the link between TDP-43 and amyloid-β burden",
+        "Knockdown of TDP-43-associated RBPs reproduces disease splicing changes"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41586-026-11394-7.svg",
+        "caption": "Nuclear TDP-43 supports normal APP splicing, while cytoplasmic TDP-43 sequesters splicing RBPs and drives an elongated APP isoform.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41556-026-02150-0",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling.",
+      "authors": "Zhao XF, Tian X, Liu M, et al.",
+      "venue": "Nature Cell Biology",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41556-026-02150-0",
+      "url": "https://doi.org/10.1038/s41556-026-02150-0",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "TIA1 binds the 3' UTR of cGAS mRNA and represses its translation. The ALS/FTD-linked TIA1 P362L mutation loses this binding, raising cGAS translation and cGAS-STING signalling, and worsening TDP-43 pathology and neurodegeneration in vivo.",
+      "key_points": [
+        "cGAS is a translational target of TIA1, independent of stress granules",
+        "P362L raises cGAS-STING signalling in macrophages and microglia",
+        "Links RNA-binding protein dysfunction to neuroinflammation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03364-8",
+      "date_added": "2026-12-17",
+      "published": "2026-12-14",
+      "title": "Massively parallel analysis of coding mutations with CodonPrime.",
+      "authors": "Zhao X, Panagiotou I, Collier R, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03364-8",
+      "url": "https://doi.org/10.1038/s41592-026-03364-8",
+      "topics": [
+        "Cancer genomics",
+        "Machine learning",
+        "Resource"
+      ],
+      "summary": "CodonPrime uses codon degeneracy around a mutation to widen the set of usable prime-editing guide RNAs, raising per-mutation editing efficiency 11.4-fold. It screened about 2,500 amino acid mutations in 298 cancer genes, and about 10% enhanced growth, including 30 uncharacterised candidates such as HNF1A R272C.",
+      "key_points": [
+        "Expands targetable substitutions by more than 50%",
+        "Reveals dominant effects in paralogues such as RHOBTB1/2",
+        "Includes a transformer-based pegRNA design toolkit"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03354-w",
+      "date_added": "2026-12-17",
+      "published": "2026-12-14",
+      "title": "HBMAP: Bayesian inference of neural circuits from barcoded projection mapping.",
+      "authors": "Wade S, Agboraw E, Liu J, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03354-w",
+      "url": "https://doi.org/10.1038/s41592-026-03354-w",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "HBMAP is a hierarchical Bayesian mixture model for barcode-count data from single-neuron projection mapping. Applied to published datasets it finds shared projection patterns, integrates data across subjects and quantifies uncertainty.",
+      "key_points": [
+        "Models barcode counts directly instead of thresholding",
+        "Accounts for subject variability",
+        "Applied to published datasets only"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41588-026-02862-x",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Leveraging shared and opposing genetic mechanisms underlying dilated and hypertrophic cardiomyopathies.",
+      "authors": "Kramarenko DR, Haydarlou P, Powell GJ, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02862-x",
+      "url": "https://doi.org/10.1038/s41588-026-02862-x",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "Using GWAS data from 9,365 DCM cases, 5,900 HCM cases and over 1.2 million controls, the authors show the two cardiomyopathies are largely inversely associated genetically. Case-case GWAS finds 100 loci (17 new), and polygenic scores separate DCM from HCM (AUC 0.78-0.85).",
+      "key_points": [
+        "Shared-effect analysis finds one locus near CASQ2",
+        "Several loci map to potential drug targets such as ADM and CACNA2D2",
+        "Opposing effects suggest therapies may act oppositely in DCM and HCM"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41586-026-11440-4",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Conformational ensemble prediction for multidomain proteins and complexes.",
+      "authors": "Zhu J, von Bülow S, Liu H, et al.",
+      "venue": "Nature",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41586-026-11440-4",
+      "url": "https://doi.org/10.1038/s41586-026-11440-4",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "IDPFold2 is a generative model that adds a mixture-of-experts to flow matching to predict conformational ensembles of proteins with both folded and disordered regions. It outperforms prior methods on functional states and experimental observables, and extends to assemblies of IDRs in large complexes.",
+      "key_points": [
+        "Routes residues from different regions to specialised experts",
+        "Handles multidomain proteins and complexes",
+        "Protein-structure topic: posted under the Tier 1 rule for computational papers"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-79597-0",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Leveraging phylogenetic uncertainty using SPICE for robust reconstruction of copy-number tumor evolution.",
+      "authors": "Bunkum A, McGranahan N, Jamal-Hanjani M, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-79597-0",
+      "url": "https://doi.org/10.1038/s41467-026-79597-0",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Tumour evolution",
+        "Copy number"
+      ],
+      "summary": "SPICE reconstructs thousands of equally plausible copy-number phylogenies to quantify uncertainty for each event. On synthetic genomes it beats earlier methods, and on 50 metastatic prostate samples and 15,877 breast and ovarian cells it reveals late enrichment of progression events and rules out implausible metastatic migrations.",
+      "key_points": [
+        "Quantifies rather than ignores phylogenetic uncertainty",
+        "Finds parallel-event signatures of different DNA repair defects",
+        "Works on bulk and single-cell data"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag941",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell.",
+      "authors": "Radig J, Welz C, Jerome M, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag941",
+      "url": "https://doi.org/10.1093/bioinformatics/btag941",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Single-cell",
+        "Benchmarking"
+      ],
+      "summary": "kaleidoCell is a GPU-accelerated consensus NMF framework that finds meta-programs recurring across scRNA-seq samples, about twice as fast as geneNMF. In a panobinostat-treated glioblastoma cohort it shows a metallothionein stress programme and loss of an astrocyte-like programme.",
+      "key_points": [
+        "Auto-generates an HTML report with markers, enrichment and UMAPs",
+        "Flags IER3 co-induction as a candidate survival signal",
+        "Installable with pip"
+      ],
+      "data": "",
+      "code": "github.com/JeanRadig/KaleidoCell"
+    },
+    {
+      "id": "10.1186/s13059-026-04287-5",
+      "date_added": "2026-12-17",
+      "published": "2026-09-25",
+      "title": "ERVmancer: a phylogeny-guided framework for decoding human endogenous retrovirus regulatory mechanisms in health and disease.",
+      "authors": "Patterson A, Duong B, Yoon L, et al.",
+      "venue": "Genome Biology",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13059-026-04287-5",
+      "url": "https://doi.org/10.1186/s13059-026-04287-5",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read",
+        "Benchmarking"
+      ],
+      "summary": "ERVmancer uses phylogeny to resolve ambiguous short-read mapping to repetitive HERV sequences and quantifies expression from single loci up to whole clades. Benchmarked against matched long reads it outperforms existing tools, and it identifies p53-mediated suppression of HERVH-LTR7.",
+      "key_points": [
+        "Resolves multi-mapping reads by phylogeny",
+        "Applied to multiple sclerosis and breast cancer data",
+        "Tag gap: no tag for transposable-element biology"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.crmeth.2026.101696",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "A virtual-cell engine for dissecting dynamic gene regulatory network and in silico perturbation.",
+      "authors": "Peng R, Gao Y, Chen Y, et al.",
+      "venue": "Cell Reports Methods",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1016/j.crmeth.2026.101696",
+      "url": "https://doi.org/10.1016/j.crmeth.2026.101696",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Machine learning"
+      ],
+      "summary": "CellProphet frames dynamic GRN inference as forecasting: a Transformer learns directed TF-target coefficients from pseudotime windows. It tops eleven methods across seven BEELINE datasets and predicts cell-fate changes after Gata1 and Spi1 perturbation.",
+      "key_points": [
+        "Produces time-resolved GRNs",
+        "Supports in silico perturbation",
+        "Predicted Nanog targets backed by epigenomic data"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gr.281694.125",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Extending proteomic accessibility to transcriptome-only single-cell data through adaptive consensus learning.",
+      "authors": "Li B, Li CY, Hong YJ, et al.",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.281694.125",
+      "url": "https://doi.org/10.1101/gr.281694.125",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Benchmarking"
+      ],
+      "summary": "AdaPro predicts protein levels from scRNA-seq by iteratively reweighting several base predictors toward mutually consistent consensus profiles. It beats the evaluated baselines under limited references, dropout and batch effects.",
+      "key_points": [
+        "Treats consensus as optimisation, not a static ensemble",
+        "Preserves inter-cell-type structure",
+        "Targets the many RNA-only single-cell datasets"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1387",
+      "date_added": "2026-12-17",
+      "published": "2026-11-23",
+      "title": "KDM: embedding DNA/RNA motifs and sequences in a shared k-mer space for unified discovery, analysis, and binding prediction.",
+      "authors": "Fumagalli L, Becchi T, Cereda M, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1387",
+      "url": "https://doi.org/10.1093/nar/gkag1387",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Machine learning"
+      ],
+      "summary": "KDM represents motifs and sequences as distributions over a shared k-mer dictionary, so scoring, matching, discovery and binding prediction use one primitive. Across 1,324 TF ChIP-seq and 161 RBP eCLIP experiments it matches CentriMo and Tomtom, and its predictor rivals deep-learning models.",
+      "key_points": [
+        "Deep learning overtakes k-mer methods only at the largest training sizes",
+        "Covers DNA and RNA-binding proteins",
+        "Interpretable end to end"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1158/1078-0432.CCR-26-2473",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Extrachromosomal DNA Drives Oncogene Amplification in Pediatric Rhabdomyosarcoma and Predicts Inferior Survival in Embryonal Subtype.",
+      "authors": "Saoud C, Vanoli F, Vanderbilt C, et al.",
+      "venue": "Clinical Cancer Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1158/1078-0432.CCR-26-2473",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-26-2473",
+      "topics": [
+        "Cancer genomics",
+        "Sarcoma",
+        "Copy number",
+        "Machine learning"
+      ],
+      "summary": "ecDNA was found in 62.4% of 101 pediatric RMS genomes with amplicons, and 38.1% of amplicons were ecDNA, carrying MYCN, the 12q13-15 cluster and PAX7::FOXO1. Longitudinal samples show ecDNA evolving, and ecDNA predicted worse survival in embryonal RMS.",
+      "key_points": [
+        "ecDNA is the main route of oncogene amplification in RMS",
+        "A machine-learning model inferred ecDNA from MSK-IMPACT with 89% accuracy",
+        "Independent predictor of survival in ERMS"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1255",
+      "date_added": "2026-12-17",
+      "published": "2026-11-23",
+      "title": "mRNAfold: co-optimization of global stability, local structure, and codon choice via suboptimal folding.",
+      "authors": "Ward M, Richardson M, Lin H, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1255",
+      "url": "https://doi.org/10.1093/nar/gkag1255",
+      "topics": [
+        "RNA biology",
+        "Machine learning"
+      ],
+      "summary": "mRNAfold is a folding algorithm and package for designing mRNAs, exploring near-optimal synonymous sequences with UTRs and local-structure control. Thermodynamically optimised mRNAs degraded 30-40% more slowly in solution, and start-codon structure affected protein output only for low-codon-optimality mRNAs.",
+      "key_points": [
+        "Mixed: algorithm plus degradation and expression assays",
+        "Separates the roles of structure and codon optimality",
+        "Relevant to mRNA medicines"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1306",
+      "date_added": "2026-12-17",
+      "published": "2026-11-23",
+      "title": "An expanded role for DNA polymerase theta in single-strand annealing reveals a distinct repair signature in homologous recombination deficient cancers.",
+      "authors": "Jalan M, Buechelmaier ES, Rafailov J, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1306",
+      "url": "https://doi.org/10.1093/nar/gkag1306",
+      "topics": [
+        "Cancer genomics",
+        "Multi-omics",
+        "Pan-cancer"
+      ],
+      "summary": "POLQ promotes single-strand annealing as well as MMEJ, through its ATPase activity and on sequences with at least 80% identity. Homeology-dependent repair signatures appear across tumour genomes and associate with HR deficiency and high POLQ.",
+      "key_points": [
+        "Suggests counting homeology indels in HRD classification",
+        "Reinforces POLQ as a synthetic-lethal target",
+        "Tag gap: no tag for DNA repair"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.15.774256",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Interaction between mutational processes and coding sequences drive enrichments of specific loss-of-function mutations in tumor suppressor genes",
+      "authors": "Kaur D, Gao Z",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.15.774256",
+      "url": "https://doi.org/10.64898/2026.12.15.774256",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Pan-cancer"
+      ],
+      "summary": "The authors enumerated every possible loss-of-function mutation in 84 tumour suppressors and scored each COSMIC SBS signature's propensity to create them. SBS10a, SBS10d and SBS36 favour stop-gains, matching POLE-mutant tumours, and TCGA and PCAWG show signature-specific hotspots.",
+      "key_points": [
+        "Stop-gains concentrate in C>A and C>T contexts",
+        "Mutational process shapes which driver mutations arise",
+        "Supported by TCGA and PCAWG data"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.10.772814",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Pan-lung cancer analysis using guided multi-omics factor analysis reveals cross-histology and within histology heterogeneity",
+      "authors": "Amerifar S, Moslehi Z, Bogatyrova O, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.10.772814",
+      "url": "https://doi.org/10.64898/2026.12.10.772814",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Multi-omics",
+        "Pan-cancer"
+      ],
+      "summary": "Gene-set-guided multi-omics factor analysis of 3,353 lung adenocarcinoma, squamous and small cell patients finds programmes that cross histology. A neuroendocrine-high programme predicts shorter survival and a TLS-like immune programme longer survival, both replicated in 1,226 patients.",
+      "key_points": [
+        "Both programmes stay prognostic after adjustment",
+        "Resolves heterogeneity within histologies",
+        "Independent cohort validation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.01.15.699695",
+      "date_added": "2026-12-17",
+      "published": "2026-01-15",
+      "title": "Reconstructing clone-resolved transcriptional programs from bulk tumor sequencing (PICTographPlus)",
+      "authors": "Lai J, Yang Y, Noller K, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.01.15.699695",
+      "url": "https://doi.org/10.64898/2026.01.15.699695",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Tumour evolution",
+        "Deconvolution"
+      ],
+      "summary": "PICTographPlus deconvolves bulk expression by genetic clone using DNA-derived clone proportions from paired DNA and RNA sequencing, and assigns pathway gains and losses to branches of the clonal tree. Revised version (v4) of a January preprint.",
+      "key_points": [
+        "Matches measured clone expression in breast tumours",
+        "Flags branches the samples cannot resolve",
+        "Tested in colorectal organoids, lung and pancreatic cancers"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.06.04.730097",
+      "date_added": "2026-12-17",
+      "published": "2026-06-09",
+      "title": "SHERLOC: interpretable deep learning of longitudinal ctDNA for early treatment monitoring in breast and lung cancer",
+      "authors": "Mamann A, Das J, Benkirane H, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.06.04.730097",
+      "url": "https://doi.org/10.64898/2026.06.04.730097",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning",
+        "Clinical"
+      ],
+      "summary": "SHERLOC is a deep-learning Cox model for short, high-dimensional ctDNA series, with an encoder pre-trained on 24,947 MSK-CHORD patients. In PADA-1 and IMpower150 it has the highest C-index of twelve methods (0.733 and 0.696) and stratifies survival beyond clinical covariates and RECIST. Revised version (v2).",
+      "key_points": [
+        "Benchmarked on 100 identical splits",
+        "Driven by ctDNA burden, its change and TP53, KEAP1, KRAS",
+        "Works after about one month of treatment"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.14.773953",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation",
+      "authors": "Chu V, Secrier M, Pan S",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.14.773953",
+      "url": "https://doi.org/10.64898/2026.12.14.773953",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Single-cell"
+      ],
+      "summary": "Five LLM agents were benchmarked on 73 cancer scRNA-seq datasets across 14 tumour types. Mean annotation accuracy was 0.275-0.514 with their own clustering, and gave gains in 61 of 73 datasets once ground-truth partitions were supplied.",
+      "key_points": [
+        "End-to-end agents cluster in a single pass without refinement",
+        "Clustering quality constrains annotation",
+        "Workflow design may matter as much as the model"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.14.773927",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "A Decade in Anti-Cancer Drug Sensitivity Prediction: An in-depth Analysis of Published Deep Learning Models",
+      "authors": "Herrmann L, Rolli L-M, Eckhart L, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.14.773927",
+      "url": "https://doi.org/10.64898/2026.12.14.773927",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Machine learning"
+      ],
+      "summary": "Seven published deep-learning drug sensitivity models were re-implemented and tested on one dataset in cell-blind, drug-blind and random settings. None consistently beat simple baselines, and in blind settings gains over a mean predictor were marginal.",
+      "key_points": [
+        "Predictions track cell-line sensitivity and drug concentration range",
+        "Recommends multiple error and ranking metrics",
+        "Evaluated at cell-line and drug level"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.10.29.762743",
+      "date_added": "2026-12-17",
+      "published": "2026-10-30",
+      "title": "A comprehensive map of the sequence basis of transcription initiation in humans (ENCODE PRO-cap GRAMMAR)",
+      "authors": "He AY, Tian C, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.10.29.762743",
+      "url": "https://doi.org/10.64898/2026.10.29.762743",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Resource"
+      ],
+      "summary": "An atlas of 224 interpretable deep-learning models trained on PRO-cap data across human organs and cancer types predicts initiation profiles from local DNA sequence. It reveals core promoter and lineage-specific TF lexicons. Revised version (v2); weakest topical fit.",
+      "key_points": [
+        "Models cover all major organs and cancer types",
+        "Gives practices for interpreting short-motif models",
+        "Resource of trained models"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.10.772997",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "The Universal Gearbox: Discrete Translational Efficiency Tiers Predict Protein Expression Across All Domains of Life",
+      "authors": "Thompson DL, Ray WC",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.10.772997",
+      "url": "https://doi.org/10.64898/2026.12.10.772997",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "The codon-based Protein Expression Index learns 61 codon weights from mass-spec abundances of 860,141 genes in 347 species, and beats legacy metrics (rho 0.500 in humans). Compressed to ten tiers it keeps 99.6% of accuracy and tracks yeast ribosome A-site dwell times.",
+      "key_points": [
+        "Needs no tRNA data",
+        "Weights correlate only weakly with tRNA gene counts",
+        "Spans all domains of life"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.10.772671",
+      "date_added": "2026-12-17",
+      "published": "2026-12-16",
+      "title": "Longitudinal cell-free DNA sequencing reveals persistent platinum mutational signatures in normal cells after chemotherapy and evidence of APOBEC mutagenesis",
+      "authors": "Poulsgaard GA, Sucipto AK, Diekema MH, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.10.772671",
+      "url": "https://doi.org/10.64898/2026.12.10.772671",
+      "topics": [
+        "Cancer genomics",
+        "Clinical"
+      ],
+      "summary": "Mutational signatures from 1,230 plasma cfDNA genomes of 144 stage III colorectal patients show 5-FU and platinum signatures in ctDNA. In normal-cell cfDNA, platinum substitutions persisted 30-36 months after surgery, and APOBEC signatures SBS2 and DBS11 rose after chemotherapy.",
+      "key_points": [
+        "Chemotherapy mutagenesis can be read noninvasively from standard WGS",
+        "Platinum signatures persist for years in normal cells",
+        "Relevant to interpreting mutation-based liquid biopsies"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1038/s41588-026-02874-7",
       "date_added": "2026-12-16",
