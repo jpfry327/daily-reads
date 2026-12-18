@@ -1,6 +1,217 @@
 {
   "updates": [
     {
+      "date": "2026-12-18T11:05:00Z",
+      "summary": "Added 8 Tier 1 papers (3 featured), 6 Tier 2 papers and 7 preprints; no new chordoma papers (all 4 chordoma hits this week were already posted).",
+      "counts": {
+        "tier1": 8,
+        "tier2": 6,
+        "preprint": 7,
+        "chordoma": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "10.1038/s41592-026-03373-7",
+          "title": "Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes.",
+          "venue": "Nature Methods",
+          "tier": 1,
+          "topic": "Cancer genomics"
+        },
+        {
+          "id": "10.1038/s41592-026-03353-x",
+          "title": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing.",
+          "venue": "Nature Methods",
+          "tier": 1,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1126/science.aef0738",
+          "title": "mRNAs undergo 5' nucleotide additions in response to UTP fluctuations.",
+          "venue": "Science",
+          "tier": 1,
+          "topic": "RNA biology"
+        },
+        {
+          "id": "10.1038/s41588-026-02848-9",
+          "title": "Simple models of nonrandom mating and environmental transmission bias standard human genetics statistical methods.",
+          "venue": "Nature Genetics",
+          "tier": 1,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1126/science.aeb4238",
+          "title": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis.",
+          "venue": "Science",
+          "tier": 1,
+          "topic": "Cancer genomics"
+        },
+        {
+          "id": "10.1038/s41594-026-01943-z",
+          "title": "Multimodal large language model enables protein function prediction.",
+          "venue": "Nature Structural & Molecular Biology",
+          "tier": 1,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1038/s41592-026-03409-y",
+          "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context.",
+          "venue": "Nature Methods",
+          "tier": 1,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1038/s41592-026-03395-1",
+          "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling.",
+          "venue": "Nature Methods",
+          "tier": 1,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1038/s41467-026-79104-5",
+          "title": "Retrospective single cell lineage tracing with highly mutable homopolymers.",
+          "venue": "Nature Communications",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1093/bioinformatics/btag877",
+          "title": "NANdomer: a Python package for reference-guided reconstruction and alignment of random oligomer sequences.",
+          "venue": "Bioinformatics",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1261/rna.081082.126",
+          "title": "Higher-order RNA structural motif modules reveal spatial principles of RNA organization and function.",
+          "venue": "RNA",
+          "tier": 2,
+          "topic": "RNA biology"
+        },
+        {
+          "id": "10.1093/bioinformatics/btag946",
+          "title": "Computing the optimal BWT and r-index of very large string collections.",
+          "venue": "Bioinformatics",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1261/rna.081115.126",
+          "title": "Acute EIF4G1 depletion reveals transcript-wide determinants of initiation factor dependence and activates initiation-specific ribosome quality control.",
+          "venue": "RNA",
+          "tier": 2,
+          "topic": "RNA biology"
+        },
+        {
+          "id": "10.1186/s13059-026-04377-4",
+          "title": "Benchmarking a novel scalable Nanopore Amplicon Genotyping workflow against Sanger sequencing for accurate variant detection.",
+          "venue": "Genome Biology",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.64898/2026.12.16.774198",
+          "title": "m6A enhances spliceosomal vulnerability and innate immune activation in MYC-driven Triple Negative Breast Cancer",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "RNA biology"
+        },
+        {
+          "id": "10.64898/2026.12.11.773354",
+          "title": "Scalable genotype-phenotype mapping of somatic clones in hundreds of thousands of single cells (GoTHaM)",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.64898/2026.12.15.773462",
+          "title": "Structural Backbones of Higher-Order Chromatin Architecture",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.64898/2026.12.09.772114",
+          "title": "External state programs shape the structure and trajectory of metastatic melanoma",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Cancer genomics"
+        },
+        {
+          "id": "10.64898/2025.12.20.695703",
+          "title": "Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Cancer genomics"
+        },
+        {
+          "id": "10.64898/2026.12.12.773537",
+          "title": "Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Cancer genomics"
+        },
+        {
+          "id": "10.64898/2026.12.16.773118",
+          "title": "A pan-cancer harmonized multi-omic drug response dataset for cell lines, organoids, and xenografts (CODERData)",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Cancer genomics"
+        }
+      ],
+      "skipped": [
+        {
+          "title": "Genome-wide association study of child health and development in Japan (Nature)",
+          "reason": "Cohort GWAS resource with no author list in PubMed; weak fit, left out despite the Tier 1 computational rule"
+        },
+        {
+          "title": "Large-scale genetics, fine-mapping and single-cell analyses of glaucoma risk (Nat Genet)",
+          "reason": "Mixed (new scRNA-seq) and off-topic for Tier 1"
+        },
+        {
+          "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling (Nat Methods)",
+          "reason": "Microbial genomics is out of scope"
+        },
+        {
+          "title": "Timeline annotation of human cancer cell lines (Cell Rep Methods)",
+          "reason": "Weak topic match for Tier 2"
+        },
+        {
+          "title": "Ensembl 2027 (NAR)",
+          "reason": "General database update, not a close topic match"
+        },
+        {
+          "title": "FOLD-FISH oligo DNA FISH in FFPE tissue (Nat Commun)",
+          "reason": "Wet-lab method, weak cancer-genomics angle"
+        },
+        {
+          "title": "Influenza A segment 7 splicing cis-elements (NAR)",
+          "reason": "Viral splicing, experimental, not a close match"
+        },
+        {
+          "title": "Spatial multi-omics of cancer nests in TNBC (bioRxiv)",
+          "reason": "Standard application of spatial profiling, no new method"
+        },
+        {
+          "title": "ont-region-report (bioRxiv)",
+          "reason": "Not cancer related, small tool"
+        },
+        {
+          "title": "Mol Cell preview on RBM33 and enhancer RNA demethylation",
+          "reason": "Commentary; companion research paper not in this week's results"
+        }
+      ],
+      "notes": [
+        "Two Tier 2 candidates (PNAS super-silencers, Nat Commun m7G tRNA decay) turned out to be already posted and were dropped.",
+        "Chordoma PubMed hits (4) were all already posted; no chordoma preprints found.",
+        "bioRxiv connector was unstable (503s, 30 records per page rather than 100); bioinformatics category for 12-14 and 12-18 may be incompletely read, so a preprint could have been missed.",
+        "No PubMed paper could be confirmed CC BY, so all 3 featured posts use Claude illustrations.",
+        "Science paper 10.1126/science.aef0738 has no fitting tag in config/interests.md for 5' end/transcription-start work; posted with main topic only.",
+        "Rule unclear: Tier 1 'every purely computational paper' was applied loosely to include protein-function and neuroscience tools; a stricter reading would drop ProteinChat, TomoSegNet and muSim.",
+        "Preprint 10.64898/2025.12.20.695703 is v2 of an older preprint with a never-posted DOI, so treated as new."
+      ]
+    },
+    {
       "date": "2026-12-17T11:10:00Z",
       "summary": "Added 8 Tier 1 papers (3 featured with new illustrations), 9 Tier 2 papers and 9 preprints; no new chordoma papers (the 5 chordoma hits were already posted).",
       "counts": {
@@ -1353,205 +1564,6 @@
         "Some Tier 2 papers have publication dates before the window (found via PubMed entry date).",
         "Tags have no entry for extrachromosomal DNA, RNA structure or GWAS/population genetics.",
         "Neither Tier 1 featured paper has an open licence, so both pictures are Claude illustrations. Two preprints are all-rights-reserved (cc_no)."
-      ]
-    },
-    {
-      "date": "2026-12-09T11:30:00Z",
-      "summary": "Added 4 Tier 1 items (3 research papers featured with illustrations, plus 1 review), 5 Tier 2 papers and 10 preprints; no new chordoma papers (all 9 PubMed chordoma hits were already posted). Both connectors worked; most strong matches in the window were already posted on earlier days.",
-      "counts": {
-        "tier1": 4,
-        "tier2": 5,
-        "preprint": 10,
-        "chordoma": 0,
-        "removed": 0
-      },
-      "added": [
-        {
-          "id": "10.1038/s41588-026-02869-4",
-          "title": "Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma.",
-          "venue": "Nature Genetics",
-          "tier": 1,
-          "topic": "Cancer genomics"
-        },
-        {
-          "id": "10.1016/j.molcel.2026.10.010",
-          "title": "RBM33 induces leukemogenic chromatin remodeling in AML through eRNA m6A demethylation.",
-          "venue": "Molecular Cell",
-          "tier": 1,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.1016/j.molcel.2026.11.013",
-          "title": "Unfolded proteins drive m6A-dependent paraspeckle collapse to facilitate RNA export.",
-          "venue": "Molecular Cell",
-          "tier": 1,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.1093/nar/gkag1203",
-          "title": "VastDB 2.0: a multispecies atlas of alternative splicing profiles, evolution, and function",
-          "venue": "Nucleic Acids Research",
-          "tier": 2,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.1186/s13059-026-04342-1",
-          "title": "STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits",
-          "venue": "Genome Biology",
-          "tier": 2,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.1016/j.tig.2026.11.004",
-          "title": "Genetic buffering by the RNA splicing machinery",
-          "venue": "Trends in Genetics",
-          "tier": "review",
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.1038/s41467-026-78923-w",
-          "title": "Visual LLM-guided consensus spatial domain detection with L-STAR",
-          "venue": "Nature Communications",
-          "tier": 2,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.1093/bioinformatics/btag911",
-          "title": "Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL",
-          "venue": "Bioinformatics",
-          "tier": 2,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.1158/0008-5472.CAN-25-1550",
-          "title": "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems",
-          "venue": "Cancer Research",
-          "tier": 2,
-          "topic": "Cancer genomics"
-        },
-        {
-          "id": "10.64898/2026.12.06.771656",
-          "title": "Adding new transcripts and fusion junctions to reference annotations from nanopore direct RNA reads with Autoref",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.08.772123",
-          "title": "Systematic Benchmarking of Sequencing-based Spatial Transcriptomics Workflows",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.03.771101",
-          "title": "MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.04.771369",
-          "title": "Flow matching-based transcript assignment with EBB&Flow",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.02.770482",
-          "title": "NEST: Spatial transcriptome reconstruction with native gene anchoring and selective graph learning",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.02.770588",
-          "title": "NICHESv2: edge-level ligand-receptor communication analysis with deterministic scoring and flexible neighborhood aggregation",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.07.772129",
-          "title": "The juxtaposition index J maps where spatial expression domains meet, with a spectral test for every gene pair",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.01.770421",
-          "title": "Recurrent Malignant States and Altered Intercellular Communication in Primary and Lung Metastatic Osteosarcoma",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Cancer genomics"
-        },
-        {
-          "id": "10.64898/2026.12.04.771416",
-          "title": "The genotype-shaped DNA methylation landscape of pheochromocytoma and paraganglioma: endpoint-dependent detectability of metastasis imprints in primary tumors and their amplification in metastatic tissue",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Cancer genomics"
-        },
-        {
-          "id": "10.64898/2026.12.01.770523",
-          "title": "Mechanosensing machinery in human bladder tumors is a myeloid program",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Cancer genomics"
-        }
-      ],
-      "skipped": [
-        {
-          "title": "A self-supervised foundation model ... STED microscopy (Nat Methods) and ~20 other on-topic or computational Tier 1 papers",
-          "reason": "ALREADY POSTED: 33 of the 127 hits have DOIs in existing_dois.txt, incl. T2T-CHM13 recombination map (02860), STEP (02846), PEINT (Nature 11370), plasma protein genetic adjustment (02822), CAD rare variants (02840), LUNA, SLAy, HMFF, DELSSOME, STED-FM, TSP, SQUASSH, ZOOM, RFDpoly, NCI PDMR, osimertinib/KAB Cancer Cell, SPARP-seq, METTL3 papers, pedigree T2T centromeres, PARPi centromeres"
-        },
-        {
-          "title": "Repairing circles: MMEJ sustains ecDNA in cancer (Mol Cell)",
-          "reason": "Preview/commentary on a Nature paper, not a research article, despite article_type Journal Article"
-        },
-        {
-          "title": "MAPKing lineage plasticity in EGFR-targeted therapy of lung cancer (Cancer Cell)",
-          "reason": "Preview/commentary; the research paper is already posted"
-        },
-        {
-          "title": "Challenges posed by extrachromosomal DNA in cancer (Nat Genet)",
-          "reason": "Review in a non-review journal"
-        },
-        {
-          "title": "A universal log for medical AI (Nature, MEDLOG)",
-          "reason": "Computational/informatics protocol for clinical AI deployment, not computational biology; closest miss"
-        },
-        {
-          "title": "Spatiotemporal transcriptomic atlas of human embryos (Nat Cell Biol)",
-          "reason": "New experimental single-cell/spatial atlas of embryogenesis; not a main topic and not purely computational"
-        },
-        {
-          "title": "Mismatch-programmed ADARs enable precision base editing (Nat Biotechnol)",
-          "reason": "Experimental DNA base editing tool; not on-topic, not computational"
-        },
-        {
-          "title": "Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia (Science)",
-          "reason": "New ancient-DNA data and population history; not on-topic, not purely computational"
-        },
-        {
-          "title": "Cell enlargement drives chromosomal instability and drug resistance (Mol Cell)",
-          "reason": "Experimental cell biology of CDK4/6i resistance; not genomic analysis"
-        },
-        {
-          "title": "Contact-dependent intercellular dTMP transfer / NF1 and ADCs (Nat Cancer)",
-          "reason": "Experimental cancer biology; not genomic, not RNA, not computational"
-        }
-      ],
-      "notes": [
-        "Search re-run exactly as specified: 127 hits (edat 2026/12/02-2026/12/09), all 127 read (title+abstract for shortlist, titles for all). 33 Tier 1 research DOIs were already in existing_dois.txt, which removed nearly every computational qualifier; only 3 new qualifiers remain, so the 10-cap is not reached and nothing is dropped for the cap.",
-        "Ranking: 1 myeloma (mixed, on-topic Cancer genomics), then two experimental RNA biology / m6A Mol Cell papers.",
-        "get_copyright_status for all 3 picks: Nat Genet paper (c) The Author(s) with no license type (is_open_access false, license unknown); both Mol Cell papers 'All rights reserved' (Elsevier).",
-        "Abstracts do not state data or code availability, so data and code are empty strings. Author lists are first three authors + et al. (myeloma 47 authors, RBM33 14, paraspeckle 15).",
-        "_rank of the myeloma paper is mixed (WGS and scRNA of patient cohorts plus mouse models). Topic tags were chosen from interests.md only.",
-        "Unclear rule: whether non-genomic computational methods (neuroscience, microscopy, structural simulation, medical-AI logging) count as 'purely computational biology' for Tier 1. This run treated them as qualifying (they were already posted earlier), but MEDLOG was skipped as clinical informatics.",
-        "Licences: the 3 featured Tier 1 papers are not CC BY, so illustrations were drawn.",
-        "bioRxiv search_preprints returns at most 30 results per page even with limit=100; the task paged until a short page.",
-        "Unclear rule: whether non-genomic computational methods count as \"purely computational biology\" for Tier 1."
       ]
     }
   ]

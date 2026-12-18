@@ -1,13 +1,563 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-17T11:10:00Z",
+  "updated": "2026-12-18T11:05:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41586-026-11434-2",
-    "10.1038/s41586-026-11394-7",
-    "10.1038/s41586-026-11430-6"
+    "10.1038/s41592-026-03373-7",
+    "10.1038/s41592-026-03353-x",
+    "10.1126/science.aef0738"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41592-026-03373-7",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes.",
+      "authors": "Zhang Y, Qu H, Qin Q, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03373-7",
+      "url": "https://doi.org/10.1038/s41592-026-03373-7",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Long-read",
+        "Structural variants"
+      ],
+      "summary": "The authors evaluate diploid donor-specific assemblies, built from hybrid long-read data, as the reference for calling somatic structural variants in six tumour-normal cell-line pairs. They built EchoSV to merge haplotype-based calls and found that donor-specific references find at least 20% more SVs than GRCh38 or CHM13 while reducing germline artefacts.",
+      "key_points": [
+        "Works across Illumina, HiFi and ONT data",
+        "Donor-specific SVs are mostly indels in repeats and satellite regions",
+        "Better read-mapping quality on the donor assembly"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03373-7.svg",
+        "caption": "Reads on a linear reference give germline artefact SVs at a donor-only repeat, while a two-haplotype donor assembly gives cleaner somatic calls that EchoSV merges.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03353-x",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing.",
+      "authors": "You Y, Solano AN, Lancaster J, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03353-x",
+      "url": "https://doi.org/10.1038/s41592-026-03353-x",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Benchmarking",
+        "Isoforms"
+      ],
+      "summary": "LongBench is a matched reference dataset of bulk, single-cell and single-nucleus data from eight lung cancer cell lines with spike-ins. It was sequenced with ONT cDNA, ONT direct RNA, PacBio Kinnex and Illumina, and used to assess capture, quantification, differential expression, isoform usage and variants.",
+      "key_points": [
+        "Gene-level differential expression agrees across protocols",
+        "Transcript and isoform results vary with read length and platform",
+        "Single-nucleus data detect fewer features"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03353-x.svg",
+        "caption": "Bulk, single-cell and single-nucleus samples from eight lung cancer cell lines are run on four platforms and compared on capture, quantification, differential expression, isoforms and variants.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1126/science.aef0738",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "mRNAs undergo 5' nucleotide additions in response to UTP fluctuations.",
+      "authors": "Liu JF, Nicholson LS, Chen X, et al.",
+      "venue": "Science",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1126/science.aef0738",
+      "url": "https://doi.org/10.1126/science.aef0738",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "The paper describes '5' expansion', where U or A nucleotides are added to the 5' end of mRNAs at transcription start sites with short U or A tracts. Short nascent transcripts dissociate and reanneal upstream, and high UTP promotes this reinitiation, which raises expression.",
+      "key_points": [
+        "Affects thousands of genes",
+        "Evolutionarily conserved and dynamically regulated",
+        "Links nucleotide availability to the mRNA 5' sequence"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1126_science.aef0738.svg",
+        "caption": "At a start site with a short U tract, low UTP gives an mRNA beginning at the site, while high UTP lets the nascent RNA reanneal upstream and gain an added U, lengthening the 5' end.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02848-9",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "Simple models of nonrandom mating and environmental transmission bias standard human genetics statistical methods.",
+      "authors": "Border R, Wang J, Caggiano C, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02848-9",
+      "url": "https://doi.org/10.1038/s41588-026-02848-9",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking"
+      ],
+      "summary": "Theory and simulation show that widely used estimators of genetic architecture are distorted when multivariate assortative mating and vertical transmission act together. GWAS false positives inflate and off-target associations accumulate at very large sample sizes. The authors release the forward-time simulation library xftsim.",
+      "key_points": [
+        "Estimates of the biological variance component are inflated",
+        "GWAS false-positive rates rise at large sample sizes",
+        "xftsim supports method comparison"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1126/science.aeb4238",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis.",
+      "authors": "Xiao Y, Shi DD, Guo L, et al.",
+      "venue": "Science",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1126/science.aeb4238",
+      "url": "https://doi.org/10.1126/science.aeb4238",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Epigenomics",
+        "Tumour evolution"
+      ],
+      "summary": "Time-resolved single-cell genomics of Idh-mutant glioma initiation in engineered mice shows that mutant Idh switches neural progenitors towards oligodendrocyte precursor cells. This is mediated by hypermethylation and silencing of the Gsx2 promoter, and restoring Gsx2 blocks glioma initiation.",
+      "key_points": [
+        "Lineage switching through Gsx2 promoter hypermethylation",
+        "Gsx2 ablation recapitulates the effect",
+        "Defines a distinct tumour-cell state"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41594-026-01943-z",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "Multimodal large language model enables protein function prediction.",
+      "authors": "Guo H, Huo M, Cheng X, et al.",
+      "venue": "Nature Structural & Molecular Biology",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41594-026-01943-z",
+      "url": "https://doi.org/10.1038/s41594-026-01943-z",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "ProteinChat is a multimodal language model that reads an amino acid sequence and writes a description of the protein's function. It was trained on over 1.5 million Swiss-Prot protein-prompt-answer triplets and supports interactive dialogue.",
+      "key_points": [
+        "One model for many function-prediction tasks",
+        "Outperforms baselines on expert and automated metrics",
+        "Answers can be refined interactively"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03409-y",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context.",
+      "authors": "Seghiri R, Gallego Nicolás JD, Brandt R, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03409-y",
+      "url": "https://doi.org/10.1038/s41592-026-03409-y",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "TomoSegNet pairs a cryo-ET simulator with a biophysical membrane model to generate synthetic training data. A segmentation network trained only on this data outperforms advanced models on experimental tomograms and recovers membranes lost to imaging distortions.",
+      "key_points": [
+        "Trained only on synthetic data",
+        "Simulator includes physical inference",
+        "Evaluated on diverse experimental tomograms"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03395-1",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "muSim: a goal-driven framework for elucidating the neural control of movement through musculoskeletal modeling.",
+      "authors": "Almani MN, Lazzari J, Saxena S",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03395-1",
+      "url": "https://doi.org/10.1038/s41592-026-03395-1",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "muSim trains a recurrent network model of motor cortex by deep reinforcement learning inside musculoskeletal physics engines. It predicts recorded cortical activity in macaque and mouse and generalises beyond the training range. Posted under the Tier 1 rule for computational papers, although it is neuroscience.",
+      "key_points": [
+        "Modular framework with perturbation modules",
+        "Predicts neural data in two species",
+        "Generalises beyond the training range"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-79104-5",
+      "date_added": "2026-12-18",
+      "published": "2026-11-07",
+      "title": "Retrospective single cell lineage tracing with highly mutable homopolymers.",
+      "authors": "Cheng PC, Kamenev D, Kameneva P, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-79104-5",
+      "url": "https://doi.org/10.1038/s41467-026-79104-5",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Epigenomics"
+      ],
+      "summary": "RETrace2 is a single-cell dual-omic method that reconstructs lineage from highly mutable homopolymers and reads sparse methylation in the same cells to identify cell types. It is validated with in vitro ground-truth models and multi-organ lineage trees from Msh2-deficient mice.",
+      "key_points": [
+        "Homopolymers are about twice as informative as conventional microsatellites",
+        "Resolution under 5 cell divisions in microsatellite-unstable organisms",
+        "Lineage and cell type are read from the same cells"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag877",
+      "date_added": "2026-12-18",
+      "published": "2026-11-30",
+      "title": "NANdomer: a Python package for reference-guided reconstruction and alignment of random oligomer sequences.",
+      "authors": "Alagna N, Drescher L, Gerber S",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag877",
+      "url": "https://doi.org/10.1093/bioinformatics/btag877",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read",
+        "RNA modifications"
+      ],
+      "summary": "NANdomer builds read-specific references and alignments for reads that contain random-oligomer regions, taking an unaligned BAM and a FASTA template. Its output feeds downstream RNA modification analysis, and it is benchmarked on direct RNA sequencing reads against Betta.",
+      "key_points": [
+        "IUPAC-aware alignment with identity and length filters",
+        "Retained 3-10% of reads in the direct-RNA benchmark",
+        "Handles highly degenerate randomer data"
+      ],
+      "data": "Zenodo 10.5281/zenodo.22800255",
+      "code": "github.com/Luxen13/NANdOmer"
+    },
+    {
+      "id": "10.1261/rna.081082.126",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "Higher-order RNA structural motif modules reveal spatial principles of RNA organization and function.",
+      "authors": "Rahaman MM, Zhang S",
+      "venue": "RNA",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1261/rna.081082.126",
+      "url": "https://doi.org/10.1261/rna.081082.126",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "RNAMotifModule detects recurrent spatial assemblies of annotated structural motifs across RNA 3D structures, with permutation-based significance testing. Several modules fall within experimentally identified protein-binding regions in S. cerevisiae CLIP-seq data.",
+      "key_points": [
+        "Modules occur more often than chance",
+        "Include repeated and heterogeneous motif combinations",
+        "Some link to RNA-protein interaction sites"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag946",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "Computing the optimal BWT and r-index of very large string collections.",
+      "authors": "Cenzato D, Guerrini V, Lipták Z, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag946",
+      "url": "https://doi.org/10.1093/bioinformatics/btag946",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking"
+      ],
+      "summary": "optBWT is the first tool to build a Burrows-Wheeler Transform with a guaranteed minimum number of equal-letter runs, combining BWT construction, the SAP-array and a reordering algorithm. It is tested on real and simulated read collections.",
+      "key_points": [
+        "Up to 31 times fewer runs on some read collections",
+        "Negligible overhead",
+        "Time and space competitive with other BWT tools"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1261/rna.081115.126",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "Acute EIF4G1 depletion reveals transcript-wide determinants of initiation factor dependence and activates initiation-specific ribosome quality control.",
+      "authors": "Knotts ZD, Marr MT",
+      "venue": "RNA",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1261/rna.081115.126",
+      "url": "https://doi.org/10.1261/rna.081115.126",
+      "topics": [
+        "RNA biology",
+        "Multi-omics"
+      ],
+      "summary": "Acute EIF4G1 degradation in human cells, followed by polysome profiling and mRNA-seq, measured transcript-specific changes in polysome association. 1,250 mRNAs were sensitive to the loss and 1,663 were translationally enhanced; the enhanced transcripts were longer with higher coding-sequence GC content.",
+      "key_points": [
+        "Depletion activates initiation-specific ribosome quality control (RPS3 mono-ubiquitination)",
+        "Features beyond the 5'UTR affect EIF4G1 dependence",
+        "A synthetic reporter confirms the GC effect"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13059-026-04377-4",
+      "date_added": "2026-12-18",
+      "published": "2026-12-04",
+      "title": "Benchmarking a novel scalable Nanopore Amplicon Genotyping workflow against Sanger sequencing for accurate variant detection.",
+      "authors": "Güse E, Weich A, Wessely A, et al.",
+      "venue": "Genome Biology",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13059-026-04377-4",
+      "url": "https://doi.org/10.1186/s13059-026-04377-4",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Benchmarking",
+        "Clinical"
+      ],
+      "summary": "Nanopore Amplicon Genotyping is a low-cost automated amplicon workflow on a benchtop sequencer. It was benchmarked against Sanger sequencing using three amplicons from 47 heterogeneous tumour samples.",
+      "key_points": [
+        "Detected all Sanger-identified SNVs",
+        "Also called extra low-frequency variant candidates",
+        "Needs no manual curation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.16.774198",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "m6A enhances spliceosomal vulnerability and innate immune activation in MYC-driven Triple Negative Breast Cancer",
+      "authors": "Coscujuela Tarrero L, Garbeglio G, de Polo A, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.16.774198",
+      "url": "https://doi.org/10.64898/2026.12.16.774198",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "RNA modifications",
+        "Immuno-oncology"
+      ],
+      "summary": "Splicing inhibition causes double-stranded RNA to accumulate and triggers innate immune signalling in MYC-driven triple-negative breast cancer. Co-inhibiting m6A deposition amplifies the response beyond either perturbation alone and suppresses MYC, leading to senescence.",
+      "key_points": [
+        "Combined splicing and m6A inhibition gives a disproportionate dsRNA build-up",
+        "Activates innate immune signalling",
+        "Suppresses MYC and engages senescence"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.11.773354",
+      "date_added": "2026-12-18",
+      "published": "2026-12-14",
+      "title": "Scalable genotype-phenotype mapping of somatic clones in hundreds of thousands of single cells (GoTHaM)",
+      "authors": "Pelt J, Eton EO, Thress AG, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.11.773354",
+      "url": "https://doi.org/10.64898/2026.12.11.773354",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Multi-omics",
+        "Tumour evolution"
+      ],
+      "summary": "GoTHaM couples targeted genomic amplification with whole-transcriptome capture in capsules using combinatorial indexing. Applied to 588,934 blood cells from four people with TET2-mutant clonal haematopoiesis, it genotyped 86.8% of cells.",
+      "key_points": [
+        "Genotype-specific probes allow flow sorting of mutant cells",
+        "TET2-mutant cells are enriched in myeloid and dendritic lineages and depleted from T cells",
+        "Mutant monocytes upregulate an IL1B/TNF/NF-kB programme"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.15.773462",
+      "date_added": "2026-12-18",
+      "published": "2026-12-16",
+      "title": "Structural Backbones of Higher-Order Chromatin Architecture",
+      "authors": "Huang Z, Duhamel J, Golts S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.15.773462",
+      "url": "https://doi.org/10.64898/2026.12.15.773462",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Single-cell",
+        "Epigenomics"
+      ],
+      "summary": "A hypergraph framework extracts 'backbones' of multi-way contacts from long-read Pore-C data from mouse ES cells, with human data for validation. Backbones are scored with nonlinear singular vector centrality and poset-based Forman-Ricci curvature.",
+      "key_points": [
+        "Higher-order contacts make up about two-thirds of reads",
+        "Population backbones cover more locus pairs than controls in every evaluated single cell",
+        "Backbones guide augmentation of sparse single-cell Pore-C data"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.09.772114",
+      "date_added": "2026-12-18",
+      "published": "2026-12-15",
+      "title": "External state programs shape the structure and trajectory of metastatic melanoma",
+      "authors": "Weir JA, Wong CW, Alakwe D, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.09.772114",
+      "url": "https://doi.org/10.64898/2026.12.09.772114",
+      "topics": [
+        "Cancer genomics",
+        "Spatial",
+        "Single-cell",
+        "Immuno-oncology"
+      ],
+      "summary": "Slide-tags single-nucleus spatial transcriptomics in human metastatic melanoma defined 6 recurrent hubs and 19 'external state programs' of spatially coordinated ligand expression. An AI-agent environment links the data to 56 external resources, with experimental validation.",
+      "key_points": [
+        "T-cell-exclusion hub is enriched for SPP1+ macrophages and POSTN+ fibroblasts",
+        "POSTN promotes melanoma de-differentiation",
+        "SPP1 protects melanoma cells from IFNg- and TNF-induced growth inhibition"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2025.12.20.695703",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer",
+      "authors": "Nguyen HCB, Li L, Karimzadeh M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2025.12.20.695703",
+      "url": "https://doi.org/10.64898/2025.12.20.695703",
+      "topics": [
+        "Cancer genomics",
+        "Machine learning",
+        "Multi-omics"
+      ],
+      "summary": "The study maps orphan non-coding RNAs (oncRNAs) across head and neck squamous cell carcinoma using TCGA and CPTAC-3. oncRNA64585 is validated in vitro and in syngeneic mouse models, and plasma oncRNA profiles predict oral cancer up to 4 years before diagnosis.",
+      "key_points": [
+        "oncRNA profiles stratify tumours by anatomical site",
+        "oncRNA64585 acts through PRC2 on cell-cycle and apoptosis programmes",
+        "Plasma prediction accuracy above 90%"
+      ],
+      "data": "TCGA, CPTAC-3",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.12.773537",
+      "date_added": "2026-12-18",
+      "published": "2026-12-15",
+      "title": "Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics",
+      "authors": "Lopez-Marti P, Robert-Finestra T, Medvedeva G, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.12.773537",
+      "url": "https://doi.org/10.64898/2026.12.12.773537",
+      "topics": [
+        "Cancer genomics",
+        "Epigenomics",
+        "Multi-omics"
+      ],
+      "summary": "epiCOGS integrates a B-cell differentiation gene-regulatory roadmap with GWAS of seven B-cell malignancies for functional fine-mapping. It prioritises 840 protein-coding genes, 89 of them druggable.",
+      "key_points": [
+        "1.4-fold more high-confidence causal variants than standard fine-mapping",
+        "Variants enriched in enhancers at earlier B-cell stages than expected",
+        "ERG-locus variants implicate ETS2, PSMG1 and HMGN1 in paediatric B-ALL"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.16.773118",
+      "date_added": "2026-12-18",
+      "published": "2026-12-17",
+      "title": "A pan-cancer harmonized multi-omic drug response dataset for cell lines, organoids, and xenografts (CODERData)",
+      "authors": "Jacobson J, Mahlich Y, Koussa NC, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.16.773118",
+      "url": "https://doi.org/10.64898/2026.12.16.773118",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Resource",
+        "Pan-cancer"
+      ],
+      "summary": "CODERData brings together 18 harmonised, fully provenanced multi-omics and drug-response datasets across cell lines, PDX models and organoids, accessible through the coderdata Python package.",
+      "key_points": [
+        "Covers three model-system types",
+        "A federated build process keeps data updated",
+        "The package handles download, formatting, splitting and basic ML integration"
+      ],
+      "data": "",
+      "code": "pnnl-compbio.github.io/coderdata"
+    },
     {
       "id": "10.1038/s41586-026-11434-2",
       "date_added": "2026-12-17",

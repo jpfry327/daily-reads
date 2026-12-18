@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">Which reference calls somatic SVs best?</text>
+<line x1="320" y1="50" x2="320" y2="300" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="165" y="68" text-anchor="middle" font-size="14" font-weight="bold" fill="#2B3138">GRCh38 or CHM13</text>
+<rect x="30" y="140" width="270" height="14" rx="3" fill="#8A949E"/>
+<rect x="150" y="140" width="40" height="14" fill="#C8323F"/>
+<text x="170" y="130" text-anchor="middle" font-size="13" fill="#C8323F">Donor-only repeat</text>
+<g fill="#1E5FA8"><rect x="60" y="165" width="70" height="7" rx="3"/><rect x="140" y="178" width="80" height="7" rx="3"/><rect x="95" y="191" width="70" height="7" rx="3"/><rect x="205" y="165" width="70" height="7" rx="3"/></g>
+<path d="M170 215 L170 245" stroke="#C8323F" stroke-width="2.5"/><polygon points="162,243 170,257 178,243" fill="#C8323F"/>
+<rect x="55" y="262" width="220" height="30" rx="4" fill="#fff" stroke="#C8323F" stroke-width="2"/>
+<text x="165" y="282" text-anchor="middle" font-size="13" fill="#C8323F">Germline artefact SVs</text>
+<text x="480" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#2B3138">Diploid donor assembly</text>
+<text x="335" y="118" font-size="13" fill="#1E5FA8">Hap 1</text>
+<rect x="385" y="108" width="240" height="14" rx="3" fill="#1E5FA8"/>
+<text x="335" y="150" font-size="13" fill="#3C9A2E">Hap 2</text>
+<rect x="385" y="140" width="240" height="14" rx="3" fill="#3C9A2E"/>
+<g fill="#8A949E"><rect x="400" y="165" width="70" height="7" rx="3"/><rect x="480" y="178" width="70" height="7" rx="3"/><rect x="540" y="165" width="70" height="7" rx="3"/></g>
+<path d="M500 105 Q535 82 570 105" fill="none" stroke="#D98A00" stroke-width="3"/>
+<text x="535" y="206" text-anchor="middle" font-size="13" fill="#D98A00">Arc = somatic SV</text>
+<path d="M480 215 L480 245" stroke="#3C9A2E" stroke-width="2.5"/><polygon points="472,243 480,257 488,243" fill="#3C9A2E"/>
+<rect x="365" y="262" width="230" height="30" rx="4" fill="#fff" stroke="#3C9A2E" stroke-width="2"/>
+<text x="480" y="282" text-anchor="middle" font-size="13" fill="#3C9A2E">Cleaner somatic calls</text>
+<rect x="190" y="322" width="260" height="40" rx="6" fill="#F4F6F8" stroke="#2B3138" stroke-width="2"/>
+<text x="320" y="347" text-anchor="middle" font-size="14" font-weight="bold" fill="#2B3138">EchoSV merges haplotype calls</text>
+</svg>

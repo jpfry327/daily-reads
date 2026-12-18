@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">LongBench: one sample, many protocols</text>
+<rect x="20" y="55" width="150" height="70" rx="6" fill="#F4F6F8" stroke="#8A949E" stroke-width="2"/>
+<text x="95" y="82" text-anchor="middle" font-size="13" fill="#2B3138">8 lung cancer</text>
+<text x="95" y="100" text-anchor="middle" font-size="13" fill="#2B3138">cell lines + spike-ins</text>
+<rect x="20" y="145" width="150" height="34" rx="4" fill="#fff" stroke="#1E5FA8" stroke-width="2"/><text x="95" y="167" text-anchor="middle" font-size="13" fill="#1E5FA8">Bulk</text>
+<rect x="20" y="190" width="150" height="34" rx="4" fill="#fff" stroke="#3C9A2E" stroke-width="2"/><text x="95" y="212" text-anchor="middle" font-size="13" fill="#3C9A2E">Single cell</text>
+<rect x="20" y="235" width="150" height="34" rx="4" fill="#fff" stroke="#D98A00" stroke-width="2"/><text x="95" y="257" text-anchor="middle" font-size="13" fill="#D98A00">Single nucleus</text>
+<path d="M180 145 L220 145 L220 269 L180 269 M220 192 L250 192" stroke="#8A949E" stroke-width="2" fill="none"/>
+<rect x="260" y="100" width="150" height="34" rx="4" fill="#1E5FA8"/><text x="335" y="122" text-anchor="middle" font-size="13" fill="#fff">ONT cDNA</text>
+<rect x="260" y="150" width="150" height="34" rx="4" fill="#C8323F"/><text x="335" y="172" text-anchor="middle" font-size="13" fill="#fff">ONT direct RNA</text>
+<rect x="260" y="200" width="150" height="34" rx="4" fill="#3C9A2E"/><text x="335" y="222" text-anchor="middle" font-size="13" fill="#fff">PacBio Kinnex</text>
+<rect x="260" y="250" width="150" height="34" rx="4" fill="#8A949E"/><text x="335" y="272" text-anchor="middle" font-size="13" fill="#fff">Illumina</text>
+<text x="525" y="85" text-anchor="middle" font-size="14" font-weight="bold" fill="#2B3138">Compared on</text>
+<g font-size="13" fill="#2B3138"><text x="450" y="125">Transcript capture</text><text x="450" y="155">Quantification</text><text x="450" y="185">Differential expression</text><text x="450" y="215">Isoform usage</text><text x="450" y="245">Variants</text></g>
+<rect x="60" y="318" width="520" height="52" rx="6" fill="#F4F6F8" stroke="#2B3138" stroke-width="2"/>
+<text x="320" y="340" text-anchor="middle" font-size="13" fill="#2B3138">Gene-level DE agrees across protocols;</text>
+<text x="320" y="358" text-anchor="middle" font-size="13" fill="#2B3138">isoform calls differ by length and platform</text>
+</svg>
