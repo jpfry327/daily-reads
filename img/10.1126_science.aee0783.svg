@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#2B3138">ECM holds back neuroendocrine fate</text>
+<!-- left: ECM present -->
+<text x="150" y="64" text-anchor="middle" font-size="15" font-weight="700" fill="#1E5FA8">Adenocarcinoma</text>
+<rect x="40" y="82" width="220" height="22" rx="6" fill="#8A949E" fill-opacity="0.35" stroke="#8A949E" stroke-width="1.5"/>
+<text x="150" y="98" text-anchor="middle" font-size="13" fill="#2B3138">ECM</text>
+<g stroke="#2B3138" stroke-width="3"><path d="M110 106 v18"/><path d="M190 106 v18"/></g>
+<text x="110" y="140" text-anchor="middle" font-size="13" fill="#2B3138">Integrin</text>
+<rect x="60" y="150" width="180" height="46" rx="23" fill="#1E5FA8" fill-opacity="0.15" stroke="#1E5FA8" stroke-width="2.5"/>
+<text x="150" y="179" text-anchor="middle" font-size="15" font-weight="700" fill="#1E5FA8">YAP/TEAD on</text>
+<path d="M150 198 V228" stroke="#1E5FA8" stroke-width="2.5"/><path d="M136 228 H164" stroke="#1E5FA8" stroke-width="4"/>
+<rect x="95" y="238" width="110" height="34" rx="8" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<text x="150" y="261" text-anchor="middle" font-size="14" fill="#2B3138">ASCL1 off</text>
+<text x="150" y="304" text-anchor="middle" font-size="13" fill="#2B3138">Lineage stays put</text>
+<!-- transition arrow -->
+<path d="M282 190 H350" stroke="#C8323F" stroke-width="3"/><path d="M346 180 L362 190 L346 200Z" fill="#C8323F"/>
+<text x="320" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#C8323F">ECM lost</text>
+<!-- right: ECM lost -->
+<text x="490" y="64" text-anchor="middle" font-size="15" font-weight="700" fill="#C8323F">Neuroendocrine</text>
+<rect x="380" y="82" width="220" height="22" rx="6" fill="#8A949E" fill-opacity="0.1" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="490" y="98" text-anchor="middle" font-size="13" fill="#8A949E">ECM gone</text>
+<rect x="400" y="124" width="180" height="30" rx="8" fill="#D98A00" fill-opacity="0.15" stroke="#D98A00" stroke-width="2"/>
+<text x="490" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#D98A00">LATS1/2 on</text>
+<path d="M490 156 V176" stroke="#2B3138" stroke-width="2.5"/><path d="M476 176 H504" stroke="#2B3138" stroke-width="4"/>
+<rect x="400" y="186" width="180" height="30" rx="15" fill="#fff" stroke="#1E5FA8" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="490" y="206" text-anchor="middle" font-size="14" fill="#1E5FA8">YAP/TEAD off</text>
+<rect x="400" y="236" width="180" height="34" rx="8" fill="#C8323F" fill-opacity="0.12" stroke="#C8323F" stroke-width="2.5"/>
+<text x="490" y="259" text-anchor="middle" font-size="14" font-weight="700" fill="#C8323F">ASCL1 induced</text>
+<text x="490" y="298" text-anchor="middle" font-size="13" fill="#2B3138">FOXA1 + TEAD move to</text>
+<text x="490" y="316" text-anchor="middle" font-size="13" fill="#2B3138">neuroendocrine enhancers</text>
+<text x="320" y="372" text-anchor="middle" font-size="13" fill="#8A949E">Schematic of the proposed pathway</text>
+</svg>

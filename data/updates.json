@@ -1,6 +1,164 @@
 {
   "updates": [
     {
+      "date": "2026-12-21T11:10:00Z",
+      "summary": "Added 3 Tier 1 papers (all featured, with illustrations), 7 Tier 2 papers and 3 preprints; no new chordoma papers (the 3 chordoma hits this week were already posted). The bioRxiv listing returned only 30 results per page and often timed out, so preprint coverage is partial.",
+      "counts": {
+        "tier1": 3,
+        "tier2": 7,
+        "preprint": 3,
+        "chordoma": 0,
+        "removed": 0
+      },
+      "added": [
+        {
+          "id": "10.1038/s41588-026-02864-9",
+          "title": "Powerful mapping of cis-genetic effects on gene expression across diverse populations identifies disease-critical genes.",
+          "venue": "Nature Genetics",
+          "tier": 1,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1038/s41588-026-02868-5",
+          "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database.",
+          "venue": "Nature Genetics",
+          "tier": 1,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1126/science.aee0783",
+          "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD.",
+          "venue": "Science",
+          "tier": 1,
+          "topic": "Cancer genomics"
+        },
+        {
+          "id": "10.1093/nar/gkag1381",
+          "title": "Polaris: a versatile and efficient framework for chromatin loop annotation from bulk and single-cell contact maps.",
+          "venue": "Nucleic Acids Research",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1093/nar/gkag1377",
+          "title": "ContextTAD: context-aware boundary learning for TAD calling from Hi-C contact maps.",
+          "venue": "Nucleic Acids Research",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1073/pnas.2632265123",
+          "title": "SpaceExpress enables differential spatial transcriptomics with natural coordinate systems.",
+          "venue": "PNAS",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1093/bioinformatics/btag953",
+          "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover.",
+          "venue": "Bioinformatics",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1186/s13073-026-01781-0",
+          "title": "DrugSAGE: a transcriptome aggregation approach using cell lines for drug response imputation.",
+          "venue": "Genome Medicine",
+          "tier": 2,
+          "topic": "Cancer genomics"
+        },
+        {
+          "id": "10.1126/sciadv.aek0631",
+          "title": "DynaST-seq enables transcriptome-wide profiling of spatiotemporal dynamics of gene expression in tissues.",
+          "venue": "Science Advances",
+          "tier": 2,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.1093/nar/gkag1314",
+          "title": "Alternatively spliced 3'UTR drives FUS-dependent mRNA condensates that reprogram beta-catenin localization, uncoupling adhesion from transcription.",
+          "venue": "Nucleic Acids Research",
+          "tier": 2,
+          "topic": "RNA biology"
+        },
+        {
+          "id": "10.1093/nar/gkag1347",
+          "title": "Identification of cis-acting elements that regulate influenza A virus segment 7 differential mRNA splicing.",
+          "venue": "Nucleic Acids Research",
+          "tier": 2,
+          "topic": "RNA biology"
+        },
+        {
+          "id": "10.1093/nar/gkag1353",
+          "title": "Q185 methylation and K63 hydroxylation of eRF1 regulate distinct checkpoints of human translation termination.",
+          "venue": "Nucleic Acids Research",
+          "tier": 2,
+          "topic": "RNA biology"
+        },
+        {
+          "id": "10.64898/2025.12.19.695616",
+          "title": "Hidden sampling biases inflate performance in gene regulatory network inference.",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.64898/2026.12.13.772561",
+          "title": "When Does a Second Sequencing Technology Help? Late Fusion of Technology-Specific DeepVariant Models under Reduced Coverage.",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Methods"
+        },
+        {
+          "id": "10.64898/2026.12.13.773541",
+          "title": "ScaleST: Predicting Spatial Gene Expression at and Beyond Spot Resolution from Histology.",
+          "venue": "bioRxiv",
+          "tier": null,
+          "topic": "Methods"
+        }
+      ],
+      "skipped": [
+        {
+          "title": "Large-scale genetics integrated with fine-mapping and single-cell analyses prioritizes effector genes ... glaucoma risk (Nat Genet)",
+          "reason": "Mixed, with new scRNA-seq, and not a main topic"
+        },
+        {
+          "title": "The missing denominator: survivorship bias in cancer evolution (Cancer Cell)",
+          "reason": "Perspective with no data"
+        },
+        {
+          "title": "Large-scale single-cell long-read genomics enables high-resolution microbiome profiling (Nat Methods)",
+          "reason": "Microbial focus is out of scope"
+        },
+        {
+          "title": "TGFb blockade overcomes BRAF/MEK inhibitor resistance in anaplastic thyroid cancer with clonal hematopoiesis (Nat Cancer)",
+          "reason": "Mouse experimental work, weak genomics angle"
+        },
+        {
+          "title": "Protecting patient privacy in clinical foundation models (Science)",
+          "reason": "Policy forum, commentary-like"
+        },
+        {
+          "title": "EnhancerAtlas 3.0 (Nucleic Acids Res)",
+          "reason": "Database resource rather than a new method"
+        },
+        {
+          "title": "The transposon addiction model (Trends Genet)",
+          "reason": "Review not on any main topic"
+        },
+        {
+          "title": "Long-read telomere inheritance in human trios (Nat Commun)",
+          "reason": "Main point is telomere biology, not a main topic"
+        }
+      ],
+      "notes": [
+        "bioRxiv search_preprints returned 30 results per page (not 100), so the README's 'fewer than 100 means last page' rule cannot be used; I paged where possible, but calls often failed with 503 or timeouts. Only cancer biology (first page), bioinformatics (two pages) and genomics (first page) were read; genetics was not retrieved. Several shortlisted preprints were already posted.",
+        "The 7 PubMed searches were run in full; abstract triage was delegated to subagents and DOIs checked against posts.json.",
+        "GestaltMatcher (clinical-genetics AI) and the influenza splicing and eRF1 papers are borderline matches I included.",
+        "No Figure 1 reuse was possible (none of the featured papers is open access), so all 3 pictures are illustrations."
+      ]
+    },
+    {
       "date": "2026-12-18T11:05:00Z",
       "summary": "Added 8 Tier 1 papers (3 featured), 6 Tier 2 papers and 7 preprints; no new chordoma papers (all 4 chordoma hits this week were already posted).",
       "counts": {
@@ -1361,209 +1519,6 @@
         "No Tier 1 paper had a reusable (CC BY) licence, so all 3 featured posts have Claude illustrations.",
         "The bioRxiv connector returned 30 rows per call regardless of limit=100; paging continued until a page had fewer than 30 rows (404 rows across 4 categories). Preview abstracts are truncated, so a chordoma mention late in an abstract could be missed.",
         "The Wt1 and two NAR papers carry November publication dates but entered PubMed in the 7-day window."
-      ]
-    },
-    {
-      "date": "2026-12-10T11:30:00Z",
-      "summary": "Added 2 Tier 1 research papers (both purely computational, featured with illustrations), 8 Tier 2 papers and 10 preprints; no new chordoma papers (all 9 PubMed chordoma hits already posted, none among preprints). Only 2 new Tier 1 papers qualified, so the third featured slot keeps the earlier Nature Genetics paper.",
-      "counts": {
-        "tier1": 2,
-        "tier2": 8,
-        "preprint": 10,
-        "chordoma": 0,
-        "removed": 0
-      },
-      "added": [
-        {
-          "id": "10.1038/s41586-026-11407-5",
-          "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5.",
-          "venue": "Nature",
-          "tier": 1,
-          "topic": "Cancer genomics"
-        },
-        {
-          "id": "10.1038/s41592-026-03376-4",
-          "title": "Neural spectral prediction for structure annotation with tandem mass spectrometry.",
-          "venue": "Nature Methods",
-          "tier": 1,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.1101/gad.353759.126",
-          "title": "NUAK1 phosphorylates the ZTTK syndrome-associated splicing factor SON to control neuronal morphogenesis.",
-          "venue": "Genes & Development",
-          "tier": 2,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.1261/rna.081133.126",
-          "title": "3'-end processing produces functional nonstop mRNAs in the mitochondria of opportunistic pathogen Candida albicans and other Serinales yeasts.",
-          "venue": "RNA",
-          "tier": 2,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.1186/s13059-026-04248-y",
-          "title": "Structural variants contribute substantially to complex trait heritability.",
-          "venue": "Genome Biology",
-          "tier": 2,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.1093/nar/gkag1337",
-          "title": "tinyRNA-seq: an optimized approach to sequencing tiny RNAs and primitive RNA genomes.",
-          "venue": "Nucleic Acids Research",
-          "tier": 2,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.1093/nar/gkag1260",
-          "title": "Structures of human ADAR2 reveal the effects of dsRNA helical defects on binding and editing specificity.",
-          "venue": "Nucleic Acids Research",
-          "tier": 2,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.1093/nar/gkag1326",
-          "title": "SUMOylation of SLBP promotes histone mRNA degradation to maintain genomic stability.",
-          "venue": "Nucleic Acids Research",
-          "tier": 2,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.1158/1078-0432.CCR-26-0148",
-          "title": "Differentiating Clonal Hematopoiesis Hotspot Variants in Patients with Advanced Solid Tumors: Analysis of a Japanese Real-World Clinicogenomic Database",
-          "venue": "Clinical Cancer Research",
-          "tier": 2,
-          "topic": "Cancer genomics"
-        },
-        {
-          "id": "10.1038/s41467-026-79221-1",
-          "title": "MMC-seq enables efficient long-read eccDNA profiling from low-input samples.",
-          "venue": "Nature Communications",
-          "tier": 2,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.04.771268",
-          "title": "nf-core/oncoanalyser: a Nextflow pipeline for comprehensive cancer DNA and RNA analysis",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Cancer genomics"
-        },
-        {
-          "id": "10.64898/2026.12.08.772101",
-          "title": "Closing the exon-edge gap: disease-specific variant interpretation for NF1 that flags missed splicing defects for RNA testing",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.64898/2026.12.09.772473",
-          "title": "Beyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.64898/2026.12.01.766586",
-          "title": "SpaceMarkers 2: Tissue based cell-cell communication inference from spatial transcriptomic data",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.1101/2025.06.04.657908",
-          "title": "SSCD: Improving Differential Expression and Survival Analyses with Sample Specific Compartment Deconvolution",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2025.12.05.692676",
-          "title": "XC-ID: De novo identification of the active X chromosome in single-cell RNA-seq",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.04.771454",
-          "title": "Cell type Interaction Decomposition resolves bulk gene co-expression into cell type abundance and co-regulation",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.07.772095",
-          "title": "Calibre: calibrated inference of context-dependent cis-regulatory element-gene links from single-cell multiome data",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        },
-        {
-          "id": "10.64898/2026.12.08.772314",
-          "title": "Cellular stress reshapes mitochondrial ribosome footprint abundance and distribution on human mitochondrial transcripts",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "RNA biology"
-        },
-        {
-          "id": "10.64898/2026.12.04.771383",
-          "title": "cellink bridges donor genotypes and single-cell profiles for end-to-end single-cell genetics",
-          "venue": "bioRxiv",
-          "tier": null,
-          "topic": "Methods"
-        }
-      ],
-      "skipped": [
-        {
-          "title": "Nature: dengue growth modelling; Nat Struct Mol Biol: DAQ cryo-EM model error analysis",
-          "reason": "Computational but epidemiology / protein-structure validation, treated as off-topic or out of scope"
-        },
-        {
-          "title": "Nat Genet: lamina-detachment papers; Cell: TE co-option and transcription factors",
-          "reason": "Experimental / off main topics"
-        },
-        {
-          "title": "Genome Med: Senescent CAFs secrete Tenascin-C (ovarian cancer)",
-          "reason": "Experimental, not a close match to a main topic"
-        },
-        {
-          "title": "Cell Rep Methods: FIBRA+ FASTQ compression; RBP-FAM protein-RNA binding prediction",
-          "reason": "Generic tools, not a close match for Tier 2"
-        },
-        {
-          "title": "Nat Rev Cancer: extracellular vesicle roadmap",
-          "reason": "Review in a review journal but not on a main topic"
-        },
-        {
-          "title": "Tahoe Signatures; MnM-seq; PANCprofiler (bioRxiv)",
-          "reason": "Preprint cap/close-match: weaker matches than the 10 posted"
-        },
-        {
-          "title": "Pheno-MYCN (bioRxiv)",
-          "reason": "Histology deep-learning study, only a stretch for Cancer genomics"
-        },
-        {
-          "title": "Adipose RNA-feature colocalization at T2D loci (bioRxiv)",
-          "reason": "Human-genetics focus, weaker RNA-biology match"
-        },
-        {
-          "title": "Transcript enrichment methods in RNA-seq (bioRxiv)",
-          "reason": "On topic but weaker match; would be the 11th preprint"
-        },
-        {
-          "title": "UniProt / miRNATissueAtlas database updates",
-          "reason": "Database releases, not a close match"
-        }
-      ],
-      "notes": [
-        "bioRxiv search_preprints returns at most 30 results per page regardless of limit, so the README's 'fewer than 100' paging rule would stop after page 1; paged in steps of 30 instead.",
-        "Tier 1 'every purely computational paper' vs out-of-scope (protein structure, epidemiology) is ambiguous; ICEBERG (mass-spec ML) posted under Methods, dengue modelling and cryo-EM validation skipped.",
-        "For revised preprints (v2+), the 'published' date shown is the revision-listing date for some; the rules don't say which to use.",
-        "Some Tier 2 papers have publication dates before the window (found via PubMed entry date).",
-        "Tags have no entry for extrachromosomal DNA, RNA structure or GWAS/population genetics.",
-        "Neither Tier 1 featured paper has an open licence, so both pictures are Claude illustrations. Two preprints are all-rights-reserved (cc_no)."
       ]
     }
   ]

@@ -1,13 +1,412 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-18T11:05:00Z",
+  "updated": "2026-12-21T11:10:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41592-026-03373-7",
-    "10.1038/s41592-026-03353-x",
-    "10.1126/science.aef0738"
+    "10.1038/s41588-026-02864-9",
+    "10.1038/s41588-026-02868-5",
+    "10.1126/science.aee0783"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41588-026-02864-9",
+      "date_added": "2026-12-21",
+      "published": "2026-12-18",
+      "title": "Powerful mapping of cis-genetic effects on gene expression across diverse populations identifies disease-critical genes.",
+      "authors": "Akamatsu K, Golzari S, Amariuta T",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02864-9",
+      "url": "https://doi.org/10.1038/s41588-026-02864-9",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Multi-omics"
+      ],
+      "summary": "MAGEPRO fits a regularised linear combination of eQTL summary statistics from several ancestries to predict gene expression in understudied populations and cell types. It outperformed existing tools in simulations and in eight eQTL cohorts across three ancestries. Combined with GWAS summary statistics it found 2,331 gene-trait associations not reported before.",
+      "key_points": [
+        "Multi-ancestry eQTL summary statistics improve cis-expression prediction",
+        "66 traits (22 phenotypes, 3 ancestries) analysed",
+        "Many new gene-trait links replicate across ancestries"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02864-9.svg",
+        "caption": "eQTL summary statistics from three ancestries are blended by MAGEPRO to predict expression in a target population, which is then tested against GWAS.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02868-5",
+      "date_added": "2026-12-21",
+      "published": "2026-12-18",
+      "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database.",
+      "authors": "Lesmann H, Hustinx A, Moosa S, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02868-5",
+      "url": "https://doi.org/10.1038/s41588-026-02868-5",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Resource"
+      ],
+      "summary": "The authors built the GestaltMatcher Database and used its FAIR subset (10,980 portraits, 8,346 patients, 581 disorders) to test how ancestry affects AI-based facial phenotyping. Adding non-European training data raised top-1 accuracy for non-European patients by 17.1 percentage points without hurting European patients.",
+      "key_points": [
+        "GMDB is a global, FAIR reference resource",
+        "1,493 images are previously unpublished",
+        "Diversifying training data and the gallery improves equity"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02868-5.svg",
+        "caption": "A model trained on one ancestry group misses a new patient's syndrome, while one trained on several groups matches it.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1126/science.aee0783",
+      "date_added": "2026-12-21",
+      "published": "2026-12-17",
+      "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD.",
+      "authors": "Han T, Sun Z, Lange M, et al.",
+      "venue": "Science",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1126/science.aee0783",
+      "url": "https://doi.org/10.1126/science.aee0783",
+      "topics": [
+        "Cancer genomics",
+        "Epigenomics"
+      ],
+      "summary": "ECM-integrin-YAP1/TEAD signalling restrains the switch from prostate adenocarcinoma to neuroendocrine prostate cancer. Losing it activates LATS1/2, suppresses YAP/TEAD and induces ASCL1. FOXA1 and TEAD redistribute to neuroendocrine-specific enhancers, and FOXA1 pioneer activity is required.",
+      "key_points": [
+        "Integrin-YAP/TEAD signalling acts as a brake on the neuroendocrine transition",
+        "NOTCH and AR cooperate with YAP/TEAD to repress ASCL1",
+        "Enhancer redistribution of FOXA1 and TEAD accompanies the transition"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1126_science.aee0783.svg",
+        "caption": "With ECM, integrin-driven YAP/TEAD keeps ASCL1 off; without it LATS1/2 switches YAP/TEAD off and ASCL1 turns on.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1093/nar/gkag1381",
+      "date_added": "2026-12-21",
+      "published": "2026-11-23",
+      "title": "Polaris: a versatile and efficient framework for chromatin loop annotation from bulk and single-cell contact maps.",
+      "authors": "Hou Y, Baguette A, Blanchette M, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1381",
+      "url": "https://doi.org/10.1093/nar/gkag1381",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Epigenomics",
+        "Single-cell"
+      ],
+      "summary": "Polaris is a chromatin loop caller that combines local interaction patterns with wider axis-aligned context such as stripes, domain boundaries and other loops. It works across depths, resolutions, species and assays, and recovers known long-range loops from as few as 25 aggregated cells. Applied to five H1-hESC assays it finds a shared core of loop anchors.",
+      "key_points": [
+        "Uses kb-to-Mb context, not only small local windows",
+        "Robust on sparse and single-cell contact maps",
+        "Shared core of loop anchors across five H1-hESC assays"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1377",
+      "date_added": "2026-12-21",
+      "published": "2026-11-23",
+      "title": "ContextTAD: context-aware boundary learning for TAD calling from Hi-C contact maps.",
+      "authors": "Long W, Hou Y, Zhang Y",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1377",
+      "url": "https://doi.org/10.1093/nar/gkag1377",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Epigenomics"
+      ],
+      "summary": "ContextTAD is a deep-learning TAD caller that learns left and right boundary tracks from wide Hi-C windows, optimised for the downstream TAD pairing. It is trained on improved annotations that integrate high-coverage Hi-C with other boundary-associated signals. In benchmarks it gave the best overall recovery of biologically supported TADs.",
+      "key_points": [
+        "Context-aware boundary learning",
+        "Improved training annotations for supervision",
+        "Robust across sequencing depth and cell types"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1073/pnas.2632265123",
+      "date_added": "2026-12-21",
+      "published": "2026-12-18",
+      "title": "SpaceExpress enables differential spatial transcriptomics with natural coordinate systems.",
+      "authors": "Kim Y, Ojha A, Schrader A, et al.",
+      "venue": "PNAS",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1073/pnas.2632265123",
+      "url": "https://doi.org/10.1073/pnas.2632265123",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Machine learning"
+      ],
+      "summary": "SpaceExpress is a statistical tool for phenotype-associated differences in spatial gene expression. A neural network embeds several spatial transcriptomics samples in a common latent space, and spline regression then tests differential spatial expression with FDR control and replicate handling. It was shown on synthetic data and on real honey bee and mouse datasets.",
+      "key_points": [
+        "Extends differential expression analysis to spatial omics",
+        "Common latent coordinate system across samples",
+        "Shows which tissue regions diverge between conditions"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag953",
+      "date_added": "2026-12-21",
+      "published": "2026-12-18",
+      "title": "FastCrossMap: A High-Performance Tool for Genome Coordinate Liftover.",
+      "authors": "Wang Z, Zhang Y, Wu Z, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag953",
+      "url": "https://doi.org/10.1093/bioinformatics/btag953",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking"
+      ],
+      "summary": "FastCrossMap is a Rust liftover tool built on binary-indexed-tree search, zero-copy parsing and streaming. Single-threaded it is about 10.8x faster than CrossMap for BED and 12.8x for BAM, with much lower memory use, and it supports eight file formats.",
+      "key_points": [
+        "10.78x (BED) and 12.75x (BAM) speedup over CrossMap",
+        "Supports BED, BAM/SAM, VCF, GVCF, GFF/GTF, Wiggle, BigWig and MAF",
+        "Cross-platform, MIT licence"
+      ],
+      "data": "Zenodo 10.5281/zenodo.23373898",
+      "code": "github.com/biodancerwangzhi/fast-crossmap"
+    },
+    {
+      "id": "10.1186/s13073-026-01781-0",
+      "date_added": "2026-12-21",
+      "published": "2026-09-30",
+      "title": "DrugSAGE: a transcriptome aggregation approach using cell lines for drug response imputation.",
+      "authors": "Jia P, Zhao Z",
+      "venue": "Genome Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13073-026-01781-0",
+      "url": "https://doi.org/10.1186/s13073-026-01781-0",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning",
+        "Single-cell"
+      ],
+      "summary": "DrugSAGE is a graph neural network that predicts drug response from transcriptomes by aggregating features from each sample and its most similar neighbours, with an interpretable gene-pathway layer. It was benchmarked on independent bulk and single-cell datasets and linked to known drug targets and treatment-stratified patients.",
+      "key_points": [
+        "Neighbour-aggregating graph neural network",
+        "Pathway-annotated interpretable layer",
+        "Predicts single-cell drug responses"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1126/sciadv.aek0631",
+      "date_added": "2026-12-21",
+      "published": "2026-12-18",
+      "title": "DynaST-seq enables transcriptome-wide profiling of spatiotemporal dynamics of gene expression in tissues.",
+      "authors": "Yin K, Qin Y, Cheng R, et al.",
+      "venue": "Science Advances",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1126/sciadv.aek0631",
+      "url": "https://doi.org/10.1126/sciadv.aek0631",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Multi-omics"
+      ],
+      "summary": "DynaST-seq combines in vivo metabolic RNA labelling, in-tissue nucleoside conversion and sequencing-based spatial transcriptomics to separate nascent from pre-existing RNA. This gives spatial maps of RNA kinetics and turnover. In a kidney injury model it reveals spatiotemporal response heterogeneity and space- and time-dependent transcription factors.",
+      "key_points": [
+        "Adds a temporal dimension to spatial transcriptomics",
+        "Spatial maps of RNA turnover and kinetics",
+        "Applied to acute kidney injury"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1314",
+      "date_added": "2026-12-21",
+      "published": "2026-11-23",
+      "title": "Alternatively spliced 3'UTR drives FUS-dependent mRNA condensates that reprogram beta-catenin localization, uncoupling adhesion from transcription.",
+      "authors": "Hong D, Kim N, Jo Y, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1314",
+      "url": "https://doi.org/10.1093/nar/gkag1314",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Isoforms",
+        "Multi-omics"
+      ],
+      "summary": "Transcriptome-wide analysis finds alternatively spliced 3'UTRs altered in cancer, including in CTNNB1. The CTNNB1 3'UTR-2 isoform (alternative exon 16A, bound by FUS) forms cytoplasmic mRNA condensates that trap beta-catenin away from adherens junctions while keeping its nuclear activity, promoting EMT and invasion. The 3'UTR-2 signature tracks with poor colorectal cancer outcome.",
+      "key_points": [
+        "Alternatively spliced 3'UTRs are altered in cancer",
+        "FUS-dependent condensates uncouple beta-catenin adhesion from transcription",
+        "3'UTR-2 signature predicts poor colorectal cancer outcome"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1347",
+      "date_added": "2026-12-21",
+      "published": "2026-11-23",
+      "title": "Identification of cis-acting elements that regulate influenza A virus segment 7 differential mRNA splicing.",
+      "authors": "Zhou S, Pinto RM, Chook HW, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1347",
+      "url": "https://doi.org/10.1093/nar/gkag1347",
+      "topics": [
+        "RNA biology",
+        "Splicing"
+      ],
+      "summary": "Mutagenesis of segment 7 splicing signals (polypyrimidine tracts, branch point A713, splice donor) shows that the M1:M2 balance is set by suboptimal donor and polypyrimidine tract signals. Polypyrimidine tract and branch point mutants give viable virus, whereas the donor tolerates no mutation.",
+      "key_points": [
+        "5' tract acts positively and 3' tract negatively on splicing",
+        "A713 is the likely branch point",
+        "Polypyrimidine tract and branch point changes tolerated; donor intolerant"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1353",
+      "date_added": "2026-12-21",
+      "published": "2026-11-23",
+      "title": "Q185 methylation and K63 hydroxylation of eRF1 regulate distinct checkpoints of human translation termination.",
+      "authors": "Shuvalov A, Biziaev N, Toropygin IY, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1353",
+      "url": "https://doi.org/10.1093/nar/gkag1353",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "Using matched recombinant eRF1 carrying one or both modifications in cell-free translation and a reconstituted mammalian system, the authors show that K63 hydroxylation aids stop-codon recognition and early accommodation. Q185 methylation stimulates eRF3a GTPase activity and termination in weak contexts, and suppresses inappropriate eRF1 accommodation on the UGG sense codon.",
+      "key_points": [
+        "Two modifications control distinct termination checkpoints",
+        "Q185 methylation restricts elongation-phase accommodation",
+        "Reconstituted human system"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2025.12.19.695616",
+      "date_added": "2026-12-21",
+      "published": "2026-12-14",
+      "title": "Hidden sampling biases inflate performance in gene regulatory network inference.",
+      "authors": "Stock M, Ratajczak F, Bertin P, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2025.12.19.695616",
+      "url": "https://doi.org/10.64898/2025.12.19.695616",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Machine learning"
+      ],
+      "summary": "The authors show that the way negative regulatory interactions are sampled for training and evaluation of supervised GRN inference introduces node-degree biases. Under these protocols, simple degree-based heuristics match or beat state-of-the-art graph neural networks. They introduce a degree-aware sampling approach that removes the artefact.",
+      "key_points": [
+        "Widely used negative sampling lets models exploit node degree",
+        "Degree heuristics match or exceed GNNs under biased evaluation",
+        "Degree-aware sampling gives fairer benchmarks"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.13.772561",
+      "date_added": "2026-12-21",
+      "published": "2026-12-15",
+      "title": "When Does a Second Sequencing Technology Help? Late Fusion of Technology-Specific DeepVariant Models under Reduced Coverage.",
+      "authors": "Lazaro J, Meseguer L, Solis M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.13.772561",
+      "url": "https://doi.org/10.64898/2026.12.13.772561",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read",
+        "Machine learning"
+      ],
+      "summary": "Each technology (Illumina short reads and ONT long reads) is processed by its own unmodified DeepVariant model, and lightweight heads fuse the outputs. On Genome in a Bottle data with a held-out individual, fusion reduces classification errors at every coverage from 40x to 5x, with the gain growing as coverage falls.",
+      "key_points": [
+        "Late fusion of existing technology-specific callers",
+        "Most gain at candidates shared across technologies",
+        "Representation-level head most stable at 5x"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.13.773541",
+      "date_added": "2026-12-21",
+      "published": "2026-12-15",
+      "title": "ScaleST: Predicting Spatial Gene Expression at and Beyond Spot Resolution from Histology.",
+      "authors": "He X, Li S, Qiu Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.13.773541",
+      "url": "https://doi.org/10.64898/2026.12.13.773541",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Machine learning"
+      ],
+      "summary": "ScaleST predicts spot-level and super-resolution (8 um grid) spatial gene expression from H&E images using attention over an expanded tissue neighbourhood, trained only with spot-level supervision. It improved mean Pearson correlation by 14.4-16.2% over the strongest baseline across three breast cancer and cutaneous squamous cell carcinoma cohorts, and beat iStar in super-resolution tests.",
+      "key_points": [
+        "One framework for spot-level and super-resolution prediction",
+        "Predicted maps support domain and cell-type annotation",
+        "Tested on 35 patients and 116 sections"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1038/s41592-026-03373-7",
       "date_added": "2026-12-18",

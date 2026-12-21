@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#2B3138">Borrowing eQTLs across ancestries</text>
+<!-- three source cohorts -->
+<g font-size="14" font-weight="700">
+<rect x="24" y="60" width="170" height="82" rx="10" fill="#1E5FA8" fill-opacity="0.1" stroke="#1E5FA8" stroke-width="2"/>
+<text x="38" y="82" fill="#1E5FA8">Ancestry 1 eQTLs</text>
+<rect x="24" y="158" width="170" height="82" rx="10" fill="#3C9A2E" fill-opacity="0.1" stroke="#3C9A2E" stroke-width="2"/>
+<text x="38" y="180" fill="#3C9A2E">Ancestry 2 eQTLs</text>
+<rect x="24" y="256" width="170" height="82" rx="10" fill="#D98A00" fill-opacity="0.1" stroke="#D98A00" stroke-width="2"/>
+<text x="38" y="278" fill="#D98A00">Ancestry 3 eQTLs</text>
+</g>
+<!-- small variant-effect ticks -->
+<g stroke-width="5" stroke-linecap="round">
+<g stroke="#1E5FA8"><path d="M44 130v-26M70 130v-14M96 130v-34M124 130v-10M150 130v-22M176 130v-16"/></g>
+<g stroke="#3C9A2E"><path d="M44 228v-12M70 228v-30M96 228v-18M124 228v-26M150 228v-8M176 228v-20"/></g>
+<g stroke="#D98A00"><path d="M44 326v-20M70 326v-8M96 326v-28M124 326v-16M150 326v-30M176 326v-12"/></g>
+</g>
+<!-- arrows into combiner -->
+<g stroke="#8A949E" stroke-width="2.5" fill="none"><path d="M196 101 L252 170"/><path d="M196 199 H252"/><path d="M196 297 L252 228"/></g>
+<rect x="252" y="150" width="130" height="100" rx="12" fill="#fff" stroke="#2B3138" stroke-width="2.5"/>
+<text x="317" y="188" text-anchor="middle" font-size="16" font-weight="700" fill="#2B3138">MAGEPRO</text>
+<text x="317" y="210" text-anchor="middle" font-size="13" fill="#2B3138">weighted blend</text>
+<text x="317" y="228" text-anchor="middle" font-size="13" fill="#2B3138">of sources</text>
+<!-- target population -->
+<path d="M384 200 H430" stroke="#2B3138" stroke-width="2.5" fill="none"/>
+<path d="M430 192 L444 200 L430 208Z" fill="#2B3138"/>
+<rect x="448" y="120" width="170" height="82" rx="10" fill="#C8323F" fill-opacity="0.08" stroke="#C8323F" stroke-width="2"/>
+<text x="462" y="144" font-size="14" font-weight="700" fill="#C8323F">Target population</text>
+<text x="462" y="168" font-size="13" fill="#2B3138">Predicted cis-expression</text>
+<path d="M462 186 q16 -22 32 0 t32 0 t32 0 t32 0" stroke="#C8323F" stroke-width="3" fill="none"/>
+<path d="M533 204 V236" stroke="#2B3138" stroke-width="2.5"/>
+<path d="M525 230 L533 244 L541 230Z" fill="#2B3138"/>
+<rect x="448" y="248" width="170" height="90" rx="10" fill="#fff" stroke="#2B3138" stroke-width="2"/>
+<text x="533" y="274" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">GWAS summary stats</text>
+<text x="533" y="298" text-anchor="middle" font-size="13" fill="#2B3138">+ predicted expression</text>
+<text x="533" y="322" text-anchor="middle" font-size="13" font-weight="700" fill="#3C9A2E">New gene-trait links</text>
+<text x="320" y="376" text-anchor="middle" font-size="13" fill="#8A949E">Schematic, not to scale</text>
+</svg>

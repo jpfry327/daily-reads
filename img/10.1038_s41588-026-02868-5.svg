@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#2B3138">Who is in the training set?</text>
+<defs>
+<g id="f"><circle r="17" fill="#fff" stroke="#2B3138" stroke-width="2"/><circle cx="-6" cy="-3" r="2" fill="#2B3138"/><circle cx="6" cy="-3" r="2" fill="#2B3138"/><path d="M-6 6 q6 5 12 0" stroke="#2B3138" stroke-width="2" fill="none"/></g>
+</defs>
+<!-- row 1 -->
+<text x="24" y="70" font-size="15" font-weight="700" fill="#C8323F">Training: one ancestry group</text>
+<g fill="#1E5FA8" fill-opacity="0.12" stroke="#1E5FA8" stroke-width="2"><rect x="24" y="82" width="250" height="70" rx="10"/></g>
+<use href="#f" x="56" y="117"/><use href="#f" x="106" y="117"/><use href="#f" x="156" y="117"/><use href="#f" x="206" y="117"/><use href="#f" x="250" y="117" opacity="0"/>
+<path d="M280 117 H340" stroke="#2B3138" stroke-width="2.5"/><path d="M336 109 L350 117 L336 125Z" fill="#2B3138"/>
+<use href="#f" x="388" y="117"/>
+<text x="388" y="152" text-anchor="middle" font-size="13" fill="#2B3138">New patient</text>
+<path d="M418 117 H468" stroke="#2B3138" stroke-width="2.5" stroke-dasharray="5 4"/>
+<g stroke="#C8323F" stroke-width="5" stroke-linecap="round"><path d="M500 100 L526 130 M526 100 L500 130"/></g>
+<text x="513" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#C8323F">Syndrome missed</text>
+<line x1="24" y1="184" x2="616" y2="184" stroke="#8A949E" stroke-width="1.5" stroke-dasharray="6 5"/>
+<!-- row 2 -->
+<text x="24" y="218" font-size="15" font-weight="700" fill="#3C9A2E">Training: many ancestry groups</text>
+<g fill="#3C9A2E" fill-opacity="0.12" stroke="#3C9A2E" stroke-width="2"><rect x="24" y="230" width="250" height="70" rx="10"/></g>
+<use href="#f" x="56" y="265"/><use href="#f" x="106" y="265"/><use href="#f" x="156" y="265"/><use href="#f" x="206" y="265"/>
+<g fill="#D98A00"><circle cx="106" cy="288" r="4"/><circle cx="156" cy="288" r="4"/><circle cx="206" cy="288" r="4"/></g>
+<path d="M280 265 H340" stroke="#2B3138" stroke-width="2.5"/><path d="M336 257 L350 265 L336 273Z" fill="#2B3138"/>
+<use href="#f" x="388" y="265"/>
+<text x="388" y="300" text-anchor="middle" font-size="13" fill="#2B3138">New patient</text>
+<path d="M418 265 H468" stroke="#2B3138" stroke-width="2.5"/>
+<path d="M498 266 L510 280 L534 250" stroke="#3C9A2E" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="513" y="300" text-anchor="middle" font-size="13" font-weight="700" fill="#3C9A2E">Syndrome matched</text>
+<text x="320" y="360" text-anchor="middle" font-size="13" fill="#2B3138">GestaltMatcher Database: face-based matching</text>
+<text x="320" y="380" text-anchor="middle" font-size="13" fill="#8A949E">Orange dots: added non-European patients</text>
+</svg>
