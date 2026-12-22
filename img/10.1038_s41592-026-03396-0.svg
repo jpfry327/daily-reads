@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#2B3138">Can histology sharpen spatial maps?</text>
+<!-- coarse grid -->
+<text x="100" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#8A949E">Low-res spots</text>
+<g stroke="#8A949E" stroke-width="2" fill="#8A949E" fill-opacity="0.12">
+<rect x="40" y="78" width="40" height="40"/><rect x="80" y="78" width="40" height="40"/><rect x="120" y="78" width="40" height="40"/>
+<rect x="40" y="118" width="40" height="40"/><rect x="80" y="118" width="40" height="40"/><rect x="120" y="118" width="40" height="40"/>
+<rect x="40" y="158" width="40" height="40"/><rect x="80" y="158" width="40" height="40"/><rect x="120" y="158" width="40" height="40"/>
+</g>
+<ellipse cx="100" cy="138" rx="46" ry="38" fill="none" stroke="#C8323F" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="100" y="222" text-anchor="middle" font-size="13" fill="#C8323F">+ tissue image</text>
+<!-- arrow + methods -->
+<path d="M170 138 H236" stroke="#2B3138" stroke-width="2.5"/><path d="M236 130 L250 138 L236 146Z" fill="#2B3138"/>
+<rect x="254" y="104" width="132" height="68" rx="12" fill="#fff" stroke="#2B3138" stroke-width="2.5"/>
+<text x="320" y="134" text-anchor="middle" font-size="15" font-weight="700" fill="#2B3138">Super-resolution</text>
+<text x="320" y="154" text-anchor="middle" font-size="13" fill="#2B3138">methods compared</text>
+<path d="M390 138 H456" stroke="#2B3138" stroke-width="2.5"/><path d="M456 130 L470 138 L456 146Z" fill="#2B3138"/>
+<!-- fine grid -->
+<text x="548" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#1E5FA8">Predicted high-res</text>
+<g stroke="#1E5FA8" stroke-width="1.5" fill="#1E5FA8" fill-opacity="0.12">
+<path d="M488 78h120v120h-120z"/>
+</g>
+<g stroke="#1E5FA8" stroke-width="1.2">
+<path d="M508 78v120M528 78v120M548 78v120M568 78v120M588 78v120M488 98h120M488 118h120M488 138h120M488 158h120M488 178h120"/>
+</g>
+<text x="548" y="222" text-anchor="middle" font-size="13" fill="#2B3138">per-gene expression</text>
+<!-- test settings -->
+<line x1="30" y1="244" x2="610" y2="244" stroke="#8A949E" stroke-width="1.5"/>
+<text x="320" y="268" text-anchor="middle" font-size="15" font-weight="700" fill="#2B3138">Three test settings</text>
+<g font-size="13" fill="#2B3138" text-anchor="middle">
+<rect x="40" y="282" width="170" height="64" rx="10" fill="#3C9A2E" fill-opacity="0.1" stroke="#3C9A2E" stroke-width="2"/>
+<path d="M52 328 q8 -24 26 -16 q12 8 4 16z" fill="#3C9A2E" fill-opacity="0.5"/>
+<text x="100" y="318" text-anchor="start" transform="translate(0,0)">Measured region</text>
+<rect x="235" y="282" width="170" height="64" rx="10" fill="#D98A00" fill-opacity="0.1" stroke="#D98A00" stroke-width="2"/>
+<path d="M247 328 q8 -24 26 -16 q12 8 4 16z" fill="none" stroke="#D98A00" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="292" y="318" text-anchor="start">Unmeasured region</text>
+<rect x="430" y="282" width="170" height="64" rx="10" fill="#1E5FA8" fill-opacity="0.1" stroke="#1E5FA8" stroke-width="2"/>
+<rect x="446" y="304" width="20" height="20" fill="none" stroke="#1E5FA8" stroke-width="2"/><rect x="454" y="298" width="20" height="20" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="486" y="318" text-anchor="start">Adjacent slide</text>
+</g>
+<text x="320" y="378" text-anchor="middle" font-size="13" fill="#2B3138">Finer input is not always better: spatial detail vs counts per spot</text>
+</svg>

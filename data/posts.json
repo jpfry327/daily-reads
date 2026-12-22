@@ -1,13 +1,716 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-21T11:10:00Z",
+  "updated": "2026-12-22T11:10:28Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41588-026-02864-9",
-    "10.1038/s41588-026-02868-5",
-    "10.1126/science.aee0783"
+    "10.1038/s41592-026-03396-0",
+    "10.1038/s41592-026-03322-4",
+    "10.1038/s41588-026-02878-3"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41592-026-03396-0",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "Systematic evaluation of super-resolution methods in spatial transcriptomics.",
+      "authors": "Gu T, Yang X, Yan Y, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03396-0",
+      "url": "https://doi.org/10.1038/s41592-026-03396-0",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Spatial"
+      ],
+      "summary": "A Registered Report that benchmarks histology-guided super-resolution methods, which predict high-resolution spatial gene expression from low-resolution spatial transcriptomics, using low-resolution inputs simulated from 13 high-resolution datasets on three platforms. Accuracy depended on expression level and spatial pattern, and finer input resolution did not consistently help.",
+      "key_points": [
+        "Tested prediction inside measured regions, in unmeasured regions and across adjacent slides",
+        "Performance varied with the size and location of the measured region",
+        "Finer input resolution traded spatial specificity against transcripts per spot"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03396-0.svg",
+        "caption": "Low-resolution spots plus a tissue image feed super-resolution methods, which are tested in measured regions, unmeasured regions and adjacent slides.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03322-4",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "An agentic AI spatial molecular foundation model of the brain.",
+      "authors": "He Y, Sheng H, Yuan M, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03322-4",
+      "url": "https://doi.org/10.1038/s41592-026-03322-4",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Spatial"
+      ],
+      "summary": "FuseMap is a self-supervised deep-learning framework that integrates seven mouse-brain spatial transcriptomics atlases (18.6 million cells/spots, 434 sections) into one foundation model and molecular common coordinate framework. It harmonises cell-type and region annotations, imputes expression across the transcriptome and guides targeted gene-panel selection.",
+      "key_points": [
+        "Unifies gene, cell and spatial representations across seven atlases and platforms",
+        "Imputes spatial expression for the full transcriptome",
+        "Guides design of targeted gene panels"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03322-4.svg",
+        "caption": "Seven mouse-brain atlases are fused by FuseMap into one coordinate system that yields harmonised labels, imputed genes and gene-panel designs.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03293-6",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "Template-based RNA structure prediction advanced through a blind code competition.",
+      "authors": "Lee Y, He S, Kretsch RC, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03293-6",
+      "url": "https://doi.org/10.1038/s41592-026-03293-6",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning",
+        "Benchmarking"
+      ],
+      "summary": "A Kaggle code competition with more than 1,700 teams and 43 unreleased structures tested RNA 3D structure prediction from sequence. The top three entries matched the CASP16 winners within statistical error, and the winning strategy used template discovery without deep learning. Combining the best strategies gave a single model, RNAPro, that outperformed individual entries on the same test set.",
+      "key_points": [
+        "Top Kaggle algorithms scored within error of CASP16 winners",
+        "Winning pipeline discovered 3D templates, not deep learning",
+        "RNAPro combines the strategies and beat the individual models retrospectively"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03390-6",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM.",
+      "authors": "Kiewisz R, Fabig G, Conway W, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03390-6",
+      "url": "https://doi.org/10.1038/s41592-026-03390-6",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "TARDIS-EM is a transformer-based deep-learning framework that segments membranes and filaments in electron micrographs and tomograms, from cryogenic and plastic-embedded samples, in two and three dimensions. It cuts annotation time from months to minutes and was applied to over 13,000 tomograms.",
+      "key_points": [
+        "Geometric transformer gives instance segmentation of filaments and membranes",
+        "Pretrained models work on 2D and 3D, cryo and plastic-embedded data",
+        "Demonstrated on more than 13,000 tomograms"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41588-026-02878-3",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "Polygenic risk for schizophrenia is associated with alternative polyadenylation as a molecular mechanism contributing to synaptic impairment.",
+      "authors": "Raabe FJ, Atella A, Hausruckinger A, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02878-3",
+      "url": "https://doi.org/10.1038/s41588-026-02878-3",
+      "topics": [
+        "RNA biology",
+        "Multi-omics",
+        "Isoforms"
+      ],
+      "summary": "Multi-omic profiling of iPSC-derived cortical neurons from people with schizophrenia, bipolar disorder, major depression and controls found little global convergence of diagnosis or polygenic risk, except for alternative polyadenylation of 3' UTRs. APA changes were enriched in synaptic genes such as GRIA1 and linked to RNA-binding proteins including the risk gene PTBP2.",
+      "key_points": [
+        "Altered APA is a schizophrenia- and risk-associated signature in synaptic genes",
+        "Linked to dysregulated RNA-binding proteins including PTBP2",
+        "RBP perturbation recapitulated subsets of the APA changes"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02878-3.svg",
+        "caption": "Altered poly(A) site choice in the GRIA1 3' UTR in iPSC neurons, linked to the RNA-binding protein PTBP2 and to synaptic genes.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1186/s13073-026-01766-z",
+      "date_added": "2026-12-22",
+      "published": "2026-10-01",
+      "title": "Genome-wide meQTL mapping reveals genetic control of DNA methylation in colon cancer.",
+      "authors": "Hou H, Zhou Y, Chen X, et al.",
+      "venue": "Genome Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13073-026-01766-z",
+      "url": "https://doi.org/10.1186/s13073-026-01766-z",
+      "topics": [
+        "Cancer genomics",
+        "Epigenomics",
+        "Multi-omics"
+      ],
+      "summary": "Whole-genome, whole-genome bisulfite and RNA sequencing of tumour and matched normal tissue from 250 East Asian patients with colon cancer was used to map meQTLs at single-base resolution. Colocalisation and mediation analyses connect these genetic effects on methylation to colorectal cancer risk.",
+      "key_points": [
+        "Over 48 million cis SNP-CpG associations identified",
+        "Combined meQTL, eQTL and eQTM analysis",
+        "Functional annotation, colocalisation and mediation link meQTLs to CRC risk"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.crmeth.2026.101697",
+      "date_added": "2026-12-22",
+      "published": "2026-12-17",
+      "title": "Timeline annotation of human cancer cell lines.",
+      "authors": "Suhonen J, Entola T, Ruiz W, et al.",
+      "venue": "Cell Reports Methods",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1016/j.crmeth.2026.101697",
+      "url": "https://doi.org/10.1016/j.crmeth.2026.101697",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "A curated timeline of the establishment dates of 1,861 human cancer cell lines, linked to Cancer Dependency Map identifiers, RRIDs and the original source publications. It lets researchers test how cell-line age covaries with genomic, transcriptomic and dependency data when assembling panels.",
+      "key_points": [
+        "Covers the 1950s to the 2020s",
+        "Identifier-linked to DepMap and RRIDs",
+        "Community resource for temporal covariance analyses"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gr.282235.126",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "ADAPRE infers causal gene regulatory networks from Perturb-seq via adaptive instrumental variable modeling.",
+      "authors": "Sun Z, Kang H, Keles S",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.282235.126",
+      "url": "https://doi.org/10.1101/gr.282235.126",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell"
+      ],
+      "summary": "ADAPRE infers causal gene regulatory networks from Perturb-seq by treating CRISPRi perturbations as instrumental variables in a Poisson-lognormal model, adaptively accounting for variable knockdown strength. It can recover cyclic structures and outperformed existing methods; applied to a K562 dataset it gave networks enriched for known interactions.",
+      "key_points": [
+        "CRISPR interventions used as instrumental variables",
+        "Allows cyclic regulatory structure",
+        "Tested on a K562 Perturb-seq dataset"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gr.282335.126",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "CAMP enables coreset-accelerated metacell partitioning for atlas-scale single-cell transcriptomics.",
+      "authors": "Li D, Ko YK, Canzar S",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.282335.126",
+      "url": "https://doi.org/10.1101/gr.282335.126",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell"
+      ],
+      "summary": "CAMP builds metacells by sampling a lightweight coreset of anchor cells and assigning the rest by expression similarity, instead of iterating on the full dataset. On a 504,028-cell fetal atlas it finishes in under 8 minutes while several competing methods exceed 48 hours or run out of memory.",
+      "key_points": [
+        "Coreset anchors replace full-dataset optimisation",
+        "Compact, well-separated, biologically coherent metacells",
+        "Supports cell-type annotation and coexpression analysis downstream"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s43588-026-01102-w",
+      "date_added": "2026-12-22",
+      "published": "2026-12-01",
+      "title": "Using multi-agent reinforcement learning to infer virtual cell models representing cell dynamics and interactions with CellTRIP.",
+      "authors": "Cohen Kalafut N, He C, Sheng J, et al.",
+      "venue": "Nature Computational Science",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s43588-026-01102-w",
+      "url": "https://doi.org/10.1038/s43588-026-01102-w",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Single-cell"
+      ],
+      "summary": "CellTRIP is a multi-agent reinforcement-learning method that infers a virtual-cell model of the cell dynamics underlying single-cell expression data, treating each cell as an agent. It was benchmarked on simulated and real data, including drug-treated cancer cells and Drosophila embryo reconstruction, and supports in silico perturbation.",
+      "key_points": [
+        "Cells modelled as agents with self-attention and targeted rewards",
+        "Tested on drug response in cancer cells and spatiotemporal embryo data",
+        "Interactive in silico perturbation of the learned environment"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag951",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference.",
+      "authors": "Zhou J, Wu H, Dou Y, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag951",
+      "url": "https://doi.org/10.1093/bioinformatics/btag951",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "MechaGRN is a direction-aware graph neural network for gene regulatory network inference. It combines self-attention over expression data, learnable forward and reverse propagation weights for asymmetric TF-target links, and higher-order structure enhancement.",
+      "key_points": [
+        "Explicitly models regulatory direction",
+        "Captures cascade and cooperative motifs",
+        "Uses direction-sensitive edge representations"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag950",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome.",
+      "authors": "Gao L, Zhang Y, Song J, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag950",
+      "url": "https://doi.org/10.1093/bioinformatics/btag950",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Single-cell"
+      ],
+      "summary": "TCR-GACGen is a gated-attention generative model that produces TCR CDR3 candidates conditioned on single-cell gene expression profiles and antigen specificity. It links transcriptional T-cell states to TCR sequence space for rational TCR design.",
+      "key_points": [
+        "Bridges expression profiles and discrete TCR sequences",
+        "Bidirectional decoder starts from conserved flanking regions",
+        "Syntactic smoothing reduces bias in TCR distribution"
+      ],
+      "data": "",
+      "code": "github.com/gaol00034/TCR-GACGen"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag945",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "A Weighted Estimation Approach to Correct for Imperfect Mutation Detection Due to Intra-tumor Heterogeneity in Tumor Sequencing.",
+      "authors": "Mauguen A, Ostrovnaya I",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag945",
+      "url": "https://doi.org/10.1093/bioinformatics/btag945",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Tumour evolution"
+      ],
+      "summary": "Somatic mutations are detected with imperfect sensitivity because of intra-tumour heterogeneity and limited depth, which biases comparisons of mutation prevalence between patient groups such as responders and non-responders. The authors propose a weighted estimator that adjusts for this and compare it with the unweighted approach.",
+      "key_points": [
+        "Corrects for missed mutations in single-region sequencing",
+        "Targets bias and inflated type I error in group comparisons",
+        "Assumes a sensitivity surrogate observed only for called mutations"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-79336-5",
+      "date_added": "2026-12-22",
+      "published": "2026-11-11",
+      "title": "UMIche: a UMI-centric analysis platform for enhancing molecular quantification accuracy in bulk and single-cell sequencing.",
+      "authors": "Sun J, Li S, Canzar S, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-79336-5",
+      "url": "https://doi.org/10.1038/s41467-026-79336-5",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Single-cell"
+      ],
+      "summary": "UMIche is an open-source platform for UMI-based molecular quantification in bulk and single-cell RNA-seq, with a unified framework to benchmark UMI collapsing methods on monomer and homotrimer UMIs. Most methods perform similarly at low error, while set-cover optimisation and majority voting are more robust as UMI errors increase.",
+      "key_points": [
+        "Unified benchmarking of UMI error-correction methods",
+        "Tested on simulated and experimental datasets with ground truth",
+        "Set-cover and majority voting most robust at high error"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-80259-4",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort.",
+      "authors": "Haiman CA, Bogumil D, Wang A, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-80259-4",
+      "url": "https://doi.org/10.1038/s41467-026-80259-4",
+      "topics": [
+        "Cancer genomics",
+        "Clinical"
+      ],
+      "summary": "In 9,556 men of the Multiethnic Cohort, a 451-variant genetic risk score was higher in Black men and, once adjusted for, reduced the Black-white relative risk for prostate cancer incidence from 1.83 to 0.92 and for mortality from 2.37 to 1.16. The score explained more variation than race, supporting genetics over race in early-detection guidelines.",
+      "key_points": [
+        "GRS explains more variation in incidence and mortality than race",
+        "Residual mortality gap suggests differences in care",
+        "Argues for genetic information over race in screening guidelines"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1186/s13059-026-04285-7",
+      "date_added": "2026-12-22",
+      "published": "2026-09-24",
+      "title": "KNOT: a knockoff-augmented neural network for identifying risk variants and epistatic interactions in family-based association studies.",
+      "authors": "Fu Y, Yang Y",
+      "venue": "Genome Biology",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13059-026-04285-7",
+      "url": "https://doi.org/10.1186/s13059-026-04285-7",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "KNOT is a knockoff-augmented neural network for variable selection with false discovery rate control in family-based association studies. It uses contrastive learning and attention to model relatedness and linkage disequilibrium plus a permutation test for epistasis, and outperformed conventional methods in two autism family cohorts.",
+      "key_points": [
+        "Knockoffs give FDR-controlled risk variant selection",
+        "Detects epistatic interactions",
+        "Applied to two autism spectrum disorder family cohorts"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1277",
+      "date_added": "2026-12-22",
+      "published": "2026-12-18",
+      "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species.",
+      "authors": "Xian Y, Xia Z, Li Y, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1277",
+      "url": "https://doi.org/10.1093/nar/gkag1277",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Epigenomics",
+        "Resource"
+      ],
+      "summary": "EnhancerAtlas 3.0 integrates 45,664 datasets from 23 technologies across 26 species and 1,627 tissue and cell types into 40 million consensus enhancers and 30 million predicted enhancer-gene links. A Dice-coefficient weighted integration and a benchmark of 17 machine-learning algorithms underpin the annotations.",
+      "key_points": [
+        "Weighted integration of multi-track enhancer evidence",
+        "17 species and 11 technologies added since version 2.0",
+        "Enhancer-gene interactions predicted across 602 tissue and cell types"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.11.773391",
+      "date_added": "2026-12-22",
+      "published": "2026-12-18",
+      "title": "Aneuploid pq split chromosomes are associated with reduced survival in human cancers",
+      "authors": "Schukken KM, Desai TS, Hernando B, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.11.773391",
+      "url": "https://doi.org/10.64898/2026.12.11.773391",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Copy number",
+        "Pan-cancer"
+      ],
+      "summary": "Defines 'pq split' chromosomes, where the p and q arms have different copy numbers, and tests them in the MSK-MET and TCGA cohorts. Patients with pq split chromosomes had shorter median survival than those with whole-chromosome aneuploidy, and the number of pq split chromosomes was associated with reduced survival pan-cancer.",
+      "key_points": [
+        "Higher pq split count tracks with lower median survival",
+        "Exceptions include chromosome 16 in breast cancer and chromosome 10 in brain cancers",
+        "Analysis of MSK-MET and TCGA cohorts"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.17.774758",
+      "date_added": "2026-12-22",
+      "published": "2026-12-19",
+      "title": "Chromosomal instability and genomic evolution in gastrointestinal stromal tumors",
+      "authors": "Gomez-Peregrina D, Aguirre-Carrillo JA, Arbones M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.17.774758",
+      "url": "https://doi.org/10.64898/2026.12.17.774758",
+      "topics": [
+        "Cancer genomics",
+        "Multi-omics",
+        "Copy number",
+        "Sarcoma"
+      ],
+      "summary": "A clinically annotated multi-omic cohort of 148 GIST biopsies shows that near-diploid tumours first accumulate loss of heterozygosity, then undergo whole-genome duplication, then further numerical and structural changes including chromothripsis. Single-cell clonal experiments and paired biopsies point to ongoing chromosomal instability, including under TKI exposure.",
+      "key_points": [
+        "Loss-dominant cytogenetic model of progression",
+        "LOH precedes whole-genome duplication",
+        "CIN acts alongside KIT/PDGFRA dependence"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.09.17.752063",
+      "date_added": "2026-12-22",
+      "published": "2026-09-19",
+      "title": "Single-Cell Study Designs Are Systematically Underpowered for Small-Effect Genes",
+      "authors": "Crampton C, Fawad S, Clark T, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.09.17.752063",
+      "url": "https://doi.org/10.64898/2026.09.17.752063",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Benchmarking"
+      ],
+      "summary": "Uses sex-biased expression across 1,494 donors to derive empirical power for single-cell differential expression. Effects of the size most studies report stay underpowered even with 600 donors, genes in rare cell types are hidden by scarcity, and common DE packages bias towards significance.",
+      "key_points": [
+        "Empirical power from 1,494 donors",
+        "Rare cell types are hard to test",
+        "Gives recommendations for planning single-cell studies"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.11.773388",
+      "date_added": "2026-12-22",
+      "published": "2026-12-18",
+      "title": "Systematic dependency mapping identifies novel gene dependencies and clinically tractable targets in small cell lung cancer",
+      "authors": "Goel A, Augert A",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.11.773388",
+      "url": "https://doi.org/10.64898/2026.12.11.773388",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "Mines the Broad and Sanger CRISPR-Cas9 screens across thousands of cell lines to catalogue pan-SCLC, subtype and genotype-selective dependencies, including SKP2, E2F3, MAT2A and IPPK restricted to SCLC and mitochondrial translation more pronounced in POU2F3+ lines. A transfer-learning synthetic-lethality model recovered CCNE2, SKP2 and E2F3 as partners of RB1 loss.",
+      "key_points": [
+        "Dependency modules include SCF-SKP2, E2F replication and the mevalonate pathway",
+        "Shared neuroendocrine dependencies include ASCL1, FDPS and SDHC",
+        "Purely a re-analysis of public screens; no functional validation yet"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.08.22.746444",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "Continuous tissue fields organize immune composition in pancreatic cancer",
+      "authors": "Wang W, Siolas D, Sarkar S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.08.22.746444",
+      "url": "https://doi.org/10.64898/2026.08.22.746444",
+      "topics": [
+        "Cancer genomics",
+        "Spatial",
+        "Benchmarking"
+      ],
+      "summary": "Compares Visium, CosMx and Xenium spatial data in pancreatic cancer and shows that immune-composition gradients inferred by deconvolving Visium spots were artifacts, since the pipeline produced similar shifts on simulated data with constant composition. Direct single-cell counts show immune density falling with local tumour content and tumour identity varying continuously between basal-like and classical.",
+      "key_points": [
+        "Deconvolution-inferred immune gradients need single-cell validation",
+        "Immune cells sit next to non-myCAF fibroblasts",
+        "Basal-like to classical identity is a continuum"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.18.775067",
+      "date_added": "2026-12-22",
+      "published": "2026-12-18",
+      "title": "QUASAR: Uncertainty-aware deep learning for cell-type deconvolution with confidence and prediction interval estimation",
+      "authors": "Ruff S, Tam W, Bullerjahn C, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.18.775067",
+      "url": "https://doi.org/10.64898/2026.12.18.775067",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Deconvolution",
+        "Machine learning"
+      ],
+      "summary": "QUASAR is an evidential deep-learning approach to cell-type deconvolution that returns confidence and prediction intervals as well as gene-level attributions. It combines domain adaptation, Dirichlet modelling and deep ensembles, and showed high accuracy and generally better interval coverage than competing methods.",
+      "key_points": [
+        "Separates data, model-fitting and finite-training-data uncertainty",
+        "Domain adaptation reduces reference-target mismatch",
+        "Native R implementations of established deep-learning methods provided"
+      ],
+      "data": "",
+      "code": "github.com/SergejRuff/QUASAR"
+    },
+    {
+      "id": "10.64898/2026.12.12.773614",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "Evidence-based reconstruction of cells and tissue domains from Visium HD resolves a tumour-specific signalling niche",
+      "authors": "Islam S",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.12.773614",
+      "url": "https://doi.org/10.64898/2026.12.12.773614",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Benchmarking"
+      ],
+      "summary": "hdbench is an open framework that scores Visium HD cell reconstruction and pooling choices against pathology, immunofluorescence, CODEX and hand-drawn nuclei across five slides. Expression-aware metaspots, a StarDist threshold of 0.1-0.3 and 4 micron nuclear expansion gave the most faithful cells and domains, and resolved a tumour-edge SPP1-CD44 signal in colorectal cancer.",
+      "key_points": [
+        "Replaces untested defaults with reference-backed choices",
+        "Pooling improved tissue-region prediction on every slide",
+        "New methods can be tested against the same references"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.05.18.725966",
+      "date_added": "2026-12-22",
+      "published": "2026-05-20",
+      "title": "A harmonized single-cell RNA-seq atlas of human localized and metastatic prostate cancers and benign tissues",
+      "authors": "Cho H, Zhang Y, Zhou J, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.05.18.725966",
+      "url": "https://doi.org/10.64898/2026.05.18.725966",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Resource"
+      ],
+      "summary": "A harmonised scRNA-seq atlas of the human prostate built from 17 public studies (163 samples, 105 donors, 740,975 cells) spanning normal, benign, primary cancer and metastatic castration-resistant disease. Raw reads were uniformly reprocessed with curated metadata and 18 harmonised cell types; matrices and code are public.",
+      "key_points": [
+        "Uniform reprocessing from FASTQ or BAM",
+        "Unified metadata schema for donor, site, state and grade",
+        "Processed matrices and main code released"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.11.21.768281",
+      "date_added": "2026-12-22",
+      "published": "2026-11-23",
+      "title": "BASIN: Background-Anchored Signal Normalization with Integrated Quality Control for CUT&RUN and CUT&Tag",
+      "authors": "Salzler HR, Vandadi V, Takushi B, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.21.768281",
+      "url": "https://doi.org/10.64898/2026.11.21.768281",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Epigenomics"
+      ],
+      "summary": "BASIN uses recurrent peak-like background in IgG controls as an internal reference to normalise CUT&RUN and CUT&Tag data without spike-ins. It is stable across a more than 100-fold input titration and detected global H3K36me3 loss in Set2 mutants that read-depth normalisation concealed.",
+      "key_points": [
+        "Three pipelines: OVERTURE, HARMONY and CODA",
+        "CODA tests whether normalisation assumptions hold",
+        "Validated universal anchor panel for Drosophila melanogaster"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.14.773844",
+      "date_added": "2026-12-22",
+      "published": "2026-12-21",
+      "title": "A DUX4-driven cleavage-stage program is re-expressed at low level in embryonal pediatric brain tumors",
+      "authors": "Nguyen J, Madrid A, Tycko B, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.14.773844",
+      "url": "https://doi.org/10.64898/2026.12.14.773844",
+      "topics": [
+        "Cancer genomics",
+        "Computational"
+      ],
+      "summary": "Scoring a five-gene DUX4-driven zygotic-genome-activation programme in 2,522 pediatric brain tumour samples found it detected (at least three genes) in 52.7% of ATRT and 37-43% of Group 3/4 medulloblastoma versus 5.8% of gliomas, at low expression and absent from normal brain. The ATRT subtype split did not pass its pre-specified replication test.",
+      "key_points": [
+        "Specificity tested with 1,000 expression-matched decoy gene sets",
+        "Other DUX4 targets also rise in program-on tumours",
+        "Not explained by MYC, DUX4 level, SMARCB1 or promoter methylation"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1038/s41588-026-02864-9",
       "date_added": "2026-12-21",

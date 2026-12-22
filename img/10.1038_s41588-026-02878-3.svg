@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#2B3138">Schizophrenia risk shifts 3'UTR ends</text>
+<!-- neurons -->
+<text x="86" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">iPSC cortical neurons</text>
+<g font-size="13" text-anchor="middle" fill="#2B3138">
+<circle cx="50" cy="110" r="20" fill="#3C9A2E" fill-opacity="0.18" stroke="#3C9A2E" stroke-width="2.5"/><text x="50" y="146">Control</text>
+<circle cx="122" cy="110" r="20" fill="#C8323F" fill-opacity="0.18" stroke="#C8323F" stroke-width="2.5"/><text x="122" y="146">SCZ</text>
+<circle cx="50" cy="190" r="20" fill="#D98A00" fill-opacity="0.18" stroke="#D98A00" stroke-width="2.5"/><text x="50" y="226">Bipolar</text>
+<circle cx="122" cy="190" r="20" fill="#1E5FA8" fill-opacity="0.18" stroke="#1E5FA8" stroke-width="2.5"/><text x="122" y="226">MDD</text>
+</g>
+<path d="M156 150 H206" stroke="#2B3138" stroke-width="2.5"/><path d="M206 142 L220 150 L206 158Z" fill="#2B3138"/>
+<!-- transcript -->
+<text x="420" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">GRIA1 transcript, 3'UTR</text>
+<rect x="232" y="94" width="70" height="26" fill="#1E5FA8" fill-opacity="0.2" stroke="#1E5FA8" stroke-width="2"/>
+<text x="267" y="112" text-anchor="middle" font-size="13" fill="#1E5FA8" font-weight="700">CDS</text>
+<rect x="302" y="100" width="300" height="14" fill="#8A949E" fill-opacity="0.25" stroke="#8A949E" stroke-width="2"/>
+<g font-size="13" text-anchor="middle" fill="#2B3138">
+<path d="M412 124 V140 M412 140 l-5 -8 M412 140 l5 -8" stroke="#2B3138" stroke-width="2" fill="none"/>
+<text x="412" y="158">proximal pA</text>
+<path d="M590 124 V140 M590 140 l-5 -8 M590 140 l5 -8" stroke="#2B3138" stroke-width="2" fill="none"/>
+<text x="578" y="158">distal pA</text>
+</g>
+<text x="420" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#C8323F">Altered pA site usage</text>
+<path d="M380 206 q40 14 80 0" stroke="#C8323F" stroke-width="2.5" fill="none"/>
+<path d="M460 206 l-9 -3 M460 206 l-5 8" stroke="#C8323F" stroke-width="2.5" fill="none"/>
+<path d="M380 206 l9 -3 M380 206 l5 8" stroke="#C8323F" stroke-width="2.5" fill="none"/>
+<!-- RBP -->
+<ellipse cx="290" cy="270" rx="84" ry="28" fill="#D98A00" fill-opacity="0.15" stroke="#D98A00" stroke-width="2.5"/>
+<text x="290" y="267" text-anchor="middle" font-size="14" font-weight="700" fill="#D98A00">PTBP2</text>
+<text x="290" y="284" text-anchor="middle" font-size="13" fill="#2B3138">RNA-binding protein</text>
+<path d="M330 243 L400 216" stroke="#D98A00" stroke-width="2.5"/>
+<path d="M376 270 H470" stroke="#2B3138" stroke-width="2.5"/><path d="M470 262 L484 270 L470 278Z" fill="#2B3138"/>
+<!-- synapse -->
+<text x="560" y="246" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">Synaptic genes</text>
+<circle cx="532" cy="282" r="18" fill="#1E5FA8" fill-opacity="0.15" stroke="#1E5FA8" stroke-width="2.5"/>
+<circle cx="588" cy="282" r="18" fill="#1E5FA8" fill-opacity="0.15" stroke="#1E5FA8" stroke-width="2.5"/>
+<path d="M550 282 H570" stroke="#C8323F" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="560" y="322" text-anchor="middle" font-size="13" fill="#2B3138">network activity changes</text>
+<text x="320" y="378" text-anchor="middle" font-size="13" fill="#2B3138">PTBP2 perturbation recapitulates part of the APA signature</text>
+</svg>
