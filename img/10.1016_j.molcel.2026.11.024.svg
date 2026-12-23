@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#2B3138">ERα as an RNA-binding protein</text>
+<!-- lane 1 -->
+<rect x="24" y="52" width="592" height="146" rx="12" fill="#3C9A2E" fill-opacity="0.07" stroke="#3C9A2E" stroke-width="2"/>
+<text x="40" y="76" font-size="14" font-weight="700" fill="#3C9A2E">ERα binds RNA</text>
+<rect x="40" y="112" width="130" height="16" rx="3" fill="#8A949E" fill-opacity="0.5"/>
+<rect x="170" y="112" width="70" height="16" rx="3" fill="#2B3138"/>
+<text x="205" y="150" text-anchor="middle" font-size="13" fill="#2B3138">3′ UTR</text>
+<text x="105" y="150" text-anchor="middle" font-size="13" fill="#2B3138">NSUN2 mRNA</text>
+<circle cx="205" cy="94" r="17" fill="#1E5FA8"/><text x="205" y="99" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ERα</text>
+<path d="M258 120 H300" stroke="#2B3138" stroke-width="2.5"/><path d="M296 112 L310 120 L296 128Z" fill="#2B3138"/>
+<text x="360" y="108" text-anchor="middle" font-size="13" fill="#3C9A2E" font-weight="700">stable</text>
+<text x="360" y="126" text-anchor="middle" font-size="13" fill="#2B3138">NSUN2 writer</text>
+<path d="M420 120 H450" stroke="#2B3138" stroke-width="2.5"/><path d="M446 112 L460 120 L446 128Z" fill="#2B3138"/>
+<path d="M472 134 H600" stroke="#2B3138" stroke-width="3.5"/>
+<g fill="#C8323F"><circle cx="494" cy="120" r="7"/><circle cx="536" cy="120" r="7"/><circle cx="578" cy="120" r="7"/></g>
+<g stroke="#C8323F" stroke-width="2"><line x1="494" y1="127" x2="494" y2="134"/><line x1="536" y1="127" x2="536" y2="134"/><line x1="578" y1="127" x2="578" y2="134"/></g>
+<text x="536" y="164" text-anchor="middle" font-size="13" fill="#C8323F" font-weight="700">m5C on mRNAs</text>
+<!-- lane 2 -->
+<rect x="24" y="214" width="592" height="146" rx="12" fill="#C8323F" fill-opacity="0.06" stroke="#C8323F" stroke-width="2"/>
+<text x="40" y="236" font-size="14" font-weight="700" fill="#C8323F">ERα RNA-binding mutant</text>
+<rect x="40" y="290" width="130" height="16" rx="3" fill="#8A949E" fill-opacity="0.5"/>
+<rect x="170" y="290" width="70" height="16" rx="3" fill="#2B3138"/>
+<circle cx="205" cy="268" r="17" fill="none" stroke="#1E5FA8" stroke-width="2" stroke-dasharray="4 3"/><text x="205" y="273" text-anchor="middle" font-size="13" fill="#1E5FA8">ERα</text>
+<path d="M252 298 H300" stroke="#2B3138" stroke-width="2.5"/><path d="M296 290 L310 298 L296 306Z" fill="#2B3138"/>
+<text x="360" y="286" text-anchor="middle" font-size="13" fill="#C8323F" font-weight="700">destabilised</text>
+<text x="360" y="304" text-anchor="middle" font-size="13" fill="#2B3138">mRNA lost</text>
+<path d="M420 298 H450" stroke="#2B3138" stroke-width="2.5"/><path d="M446 290 L460 298 L446 306Z" fill="#2B3138"/>
+<path d="M472 312 H600" stroke="#2B3138" stroke-width="3.5"/>
+<circle cx="494" cy="298" r="7" fill="none" stroke="#C8323F" stroke-width="2" stroke-dasharray="3 2"/><circle cx="536" cy="298" r="7" fill="none" stroke="#C8323F" stroke-width="2" stroke-dasharray="3 2"/><circle cx="578" cy="298" r="7" fill="none" stroke="#C8323F" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="536" y="340" text-anchor="middle" font-size="13" fill="#C8323F" font-weight="700">less m5C</text>
+<text x="320" y="384" text-anchor="middle" font-size="13" fill="#2B3138">NSUN2 overexpression boosts tumorigenicity in mutant cells</text>
+</svg>

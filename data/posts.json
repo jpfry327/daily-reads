@@ -1,13 +1,529 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-22T11:10:28Z",
+  "updated": "2026-12-23T11:15:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41592-026-03396-0",
-    "10.1038/s41592-026-03322-4",
-    "10.1038/s41588-026-02878-3"
+    "10.1038/s41588-026-02865-8",
+    "10.1038/s41592-026-03363-9",
+    "10.1016/j.molcel.2026.11.024"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41588-026-02865-8",
+      "date_added": "2026-12-23",
+      "published": "2026-12-22",
+      "title": "Dissection of core promoter syntax through single-nucleotide-resolution modeling of transcription initiation.",
+      "authors": "He AY, Danko CG, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02865-8",
+      "url": "https://doi.org/10.1038/s41588-026-02865-8",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "The authors introduce CLIPNET, a deep learning model trained on population-scale PRO-cap data that predicts the position and quantity of transcription initiation at single-nucleotide resolution from DNA sequence. It identifies core promoter motifs, including DPR motifs and AT-rich candidate TFIID-binding sequences in TATA-less promoters, that explain initiation patterns across most promoters and enhancers.",
+      "key_points": [
+        "CLIPNET predicts where and how much transcription initiates from sequence alone",
+        "Activator motifs mainly drive initiation quantity; core promoter motifs set position",
+        "Core promoter motifs explain initiation patterns at most promoters and enhancers"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02865-8.svg",
+        "caption": "Sequence motifs at a promoter feed the CLIPNET deep model, which predicts per-nucleotide transcription initiation; activator motifs set how much, core promoter motifs set where.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02863-w",
+      "date_added": "2026-12-23",
+      "published": "2026-12-22",
+      "title": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning.",
+      "authors": "Cochran K, Yin M, Mantripragada A, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02863-w",
+      "url": "https://doi.org/10.1038/s41588-026-02863-w",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "ProCapNet is a lightweight neural network that models base-resolution PRO-cap profiles of nascent transcription from local DNA sequence. It separates motifs that position transcription start sites from those that set initiation levels, and in silico perturbations reveal cooperative and competitive motif interactions. Across cell lines, sequence encodes a largely shared initiation code.",
+      "key_points": [
+        "Separates motifs that position start sites from those that set initiation levels",
+        "Promoters and enhancers share a motif repertoire but differ in density, diversity and strength",
+        "Local sequence encodes a largely shared initiation code across cell lines"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03256-x",
+      "date_added": "2026-12-23",
+      "published": "2026-12-22",
+      "title": "Evaluating variant effect prediction across viruses.",
+      "authors": "Gurev S, Youssef N, Jain N, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03256-x",
+      "url": "https://doi.org/10.1038/s41592-026-03256-x",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking"
+      ],
+      "summary": "The authors present EVEREST, a framework that quantifies the reliability of mutation effect predictions for a given protein and model. Calibrated on 45 deep mutational scanning datasets and 31 viral evolution forecasting tasks, it indicates that current evolutionary models are unlikely to give reliable predictions for more than half of WHO priority pandemic-threat viruses.",
+      "key_points": [
+        "EVEREST quantifies how reliable a mutation effect prediction is",
+        "Calibrated on 45 DMS datasets and 31 viral forecasting tasks",
+        "Models are unlikely to be reliable for over half of priority pandemic-threat viruses"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03283-8",
+      "date_added": "2026-12-23",
+      "published": "2026-12-22",
+      "title": "Cellpose4: improved generalization for biological segmentation.",
+      "authors": "Pachitariu M, Rariden M, Stringer C",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03283-8",
+      "url": "https://doi.org/10.1038/s41592-026-03283-8",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "Cellpose4 adapts the pretrained transformer backbones of two foundation models (Segment Anything Model v1 and DINO v3) to the Cellpose framework to improve generalization to unseen image categories. The models outperform interhuman agreement and are robust to channel shuffling, cell size, contrast inversion, noise and blur.",
+      "key_points": [
+        "Foundation-model backbones adapted to Cellpose",
+        "Outperforms interhuman agreement",
+        "Robust to many image perturbations"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03363-9",
+      "date_added": "2026-12-23",
+      "published": "2026-12-22",
+      "title": "mTRACE: modification-enabled tracking of RNA-associated cellular events.",
+      "authors": "Wu F, Lan YL, Shao JY, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03363-9",
+      "url": "https://doi.org/10.1038/s41592-026-03363-9",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "mTRACE is a molecular recording framework that uses RNA modification enzymes to record the history of RNA-associated processes in living cells. After screening 34 enzymes, the authors chose the N6-adenosine methyltransferase M.EcoGII, which writes durable marks on transcripts. They show tracking of RNA-protein interactions, translational activity and subcellular RNA residence.",
+      "key_points": [
+        "Screened 34 RNA modification enzymes; M.EcoGII chosen",
+        "Records RNA-protein interactions and translation",
+        "Records RNA residence across subcellular compartments"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03363-9.svg",
+        "caption": "An RNA-binding protein fused to the M.EcoGII methyltransferase writes durable m6A marks on its RNA, recording protein contact, translation and subcellular residence.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.molcel.2026.11.024",
+      "date_added": "2026-12-23",
+      "published": "2026-12-22",
+      "title": "ERα controls the epitranscriptome of breast cancer as an RNA-binding protein.",
+      "authors": "Mohan N, Dabrowska A, Liu I, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.11.024",
+      "url": "https://doi.org/10.1016/j.molcel.2026.11.024",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "ERα, acting as an RNA-binding protein, controls the stability of a subset of cancer-related mRNAs. Loss of ERα RNA binding to the NSUN2 3′ UTR destabilizes the m5C writer NSUN2 and reduces m5C mRNA methylation in MCF7 and T47D cells. NSUN2 overexpression enhances tumorigenic potential of ERα RNA-binding mutant cells in vivo.",
+      "key_points": [
+        "ERα RNA binding stabilizes a select subset of mRNAs",
+        "Loss of ERα RNA binding destabilizes NSUN2 and lowers m5C mRNA methylation",
+        "NSUN2 overexpression boosts tumorigenicity in vivo"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.11.024.svg",
+        "caption": "ERα bound to the NSUN2 3′ UTR keeps NSUN2 mRNA stable and m5C high on target mRNAs; the RNA-binding mutant loses NSUN2 and m5C.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1158/2159-8290.CD-26-0918",
+      "date_added": "2026-12-23",
+      "published": "2026-12-18",
+      "title": "Phenotype not abundance of intratumoral HPV16-reactive CD8+ T cells associates with response to induction immune checkpoint blockade.",
+      "authors": "Jiang X, Sanber K, Jiang B, et al.",
+      "venue": "Cancer Discovery",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1158/2159-8290.CD-26-0918",
+      "url": "https://doi.org/10.1158/2159-8290.CD-26-0918",
+      "topics": [
+        "Cancer genomics",
+        "Immuno-oncology",
+        "Single-cell"
+      ],
+      "summary": "The authors combined in vitro reactivity assays with single-cell tumour profiling to compare HPV16-reactive CD8 TCR repertoires in HPV16-positive oropharyngeal cancer patients with and without major histopathologic response to induction immune checkpoint blockade. TCR abundance did not differ between groups, but responders had less exhausted CD8+ T cells shifted toward memory and effector states.",
+      "key_points": [
+        "No difference in HPV16 TCR abundance between response groups",
+        "Responders: less exhausted, memory/effector-like CD8+ T cells",
+        "Responders showed IFN signalling and higher malignant-cell HLA-A expression"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s43018-026-01294-0",
+      "date_added": "2026-12-23",
+      "published": "2026-12-16",
+      "title": "TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis.",
+      "authors": "Tiedje V, Sánchez Vela P, Yang JL, et al.",
+      "venue": "Nature Cancer",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s43018-026-01294-0",
+      "url": "https://doi.org/10.1038/s43018-026-01294-0",
+      "topics": [
+        "Cancer genomics",
+        "Immuno-oncology",
+        "Clinical"
+      ],
+      "summary": "TET2-mutant clonal hematopoiesis is enriched in the tumour microenvironment of people with solid tumours and linked to adverse prognosis in some cancer types, including anaplastic thyroid cancer. In mouse models, Tet2-mutant macrophages overexpress TGFβ-family ligands that mediate BRAF/MEK inhibitor resistance, and TGFβ inhibition restores sensitivity.",
+      "key_points": [
+        "TET2-mutant clonal hematopoiesis enriched in tumour microenvironments",
+        "Tet2-mutant macrophages drive BRAF/MEK inhibitor resistance via TGFβ ligands",
+        "Blocking TGFβ signalling restores drug sensitivity"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1385",
+      "date_added": "2026-12-23",
+      "published": "2026-11-23",
+      "title": "PEhub reveals the hierarchical organization of multi-way enhancer hubs in the human brain.",
+      "authors": "Tan J, Sun Y",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1385",
+      "url": "https://doi.org/10.1093/nar/gkag1385",
+      "topics": [
+        "Methods",
+        "Epigenomics",
+        "Computational"
+      ],
+      "summary": "PEhub is a promoter-centric framework that turns stochastic pairwise enhancer-promoter contacts into enhancer co-membership networks, using a null model for distance-dependent decay, to find multi-way enhancer hubs. Hubs from H3K27ac HiChIP in GM12878 cells were validated with single-molecule Pore-C. Applied to six human brain regions, it defines shared, pair-specific and region-specific hub classes.",
+      "key_points": [
+        "Builds multi-way enhancer hubs from pairwise chromatin-interaction data",
+        "Hubs validated by single-molecule Pore-C",
+        "Hierarchical hub classes across six brain regions link to genetic risk and TF deployment"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1194",
+      "date_added": "2026-12-23",
+      "published": "2026-12-16",
+      "title": "Ensembl 2027.",
+      "authors": "Clark EL, Azov AG, Barrera-Enriquez V, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1194",
+      "url": "https://doi.org/10.1093/nar/gkag1194",
+      "topics": [
+        "Methods",
+        "Resource",
+        "Computational"
+      ],
+      "summary": "This update describes the Ensembl genome annotation and analysis platform after its full move to a new web platform built on an updated core data model. The number of genomes displayed grew from 2919 to 8185. A new sequence view supports investigating structural variation in the context of pairwise genomic alignments.",
+      "key_points": [
+        "Full transition to a re-engineered web platform",
+        "Genomes displayed rose from 2919 to 8185",
+        "New sequence view for structural variation within pairwise alignments"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag956",
+      "date_added": "2026-12-23",
+      "published": "2026-12-22",
+      "title": "Neretva: Neural Variational Inference for Allele-level Genotyping of Highly Polymorphic Genes.",
+      "authors": "Zhou Q, Ahmadi SP, Numanagić I",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag956",
+      "url": "https://doi.org/10.1093/bioinformatics/btag956",
+      "topics": [
+        "Methods",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "Neretva models genotyping of highly polymorphic gene families as a probabilistic latent variable model, with inference by auto-encoding variational Bayes. It scales to complex families such as CYP and KIR and gives competitive or better accuracy than current methods on short-read data.",
+      "key_points": [
+        "Latent variable model with neural variational inference",
+        "Scales to CYP and KIR gene families",
+        "Competitive or improved accuracy versus state of the art"
+      ],
+      "data": "",
+      "code": "github.com/0xTCG/neretva"
+    },
+    {
+      "id": "10.1101/gr.282639.126",
+      "date_added": "2026-12-23",
+      "published": "2026-12-21",
+      "title": "The human transcription factor occupancy landscape viewed using high-resolution in situ base-conversion strand-specific single-molecule chromatin accessibility mapping.",
+      "authors": "Marinov GK, Schaepe JM, Doughty BR, et al.",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.282639.126",
+      "url": "https://doi.org/10.1101/gr.282639.126",
+      "topics": [
+        "Methods",
+        "Long-read",
+        "Epigenomics"
+      ],
+      "summary": "The authors present CtoT-SMF, a deaminase-based, strand-specific single-molecule footprinting method that uses methylation-insensitive dsDNA deaminases to convert accessible cytosines to uracils. In human cell lines, in short- and long-read formats, it maps single-molecule accessibility, quantifies occupancy of individual transcription factors and measures TF co-accessibility.",
+      "key_points": [
+        "Higher resolution than methylation-based single-molecule footprinting",
+        "Works with short and long reads",
+        "Quantifies TF occupancy and co-accessibility on single molecules"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1391",
+      "date_added": "2026-12-23",
+      "published": "2026-11-23",
+      "title": "Dysregulation of FMR1 splicing in human fragile X syndrome.",
+      "authors": "Jung S, Richter JD",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1391",
+      "url": "https://doi.org/10.1093/nar/gkag1391",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Isoforms"
+      ],
+      "summary": "In about 70% of fragile X syndrome individuals FMR1 is expressed but mis-spliced to isoform FMR1-217 (exon 1 joined to an intron 1 pseudo-exon), which cannot produce FMRP. Mis-splicing rises with CGG repeat length and correlates negatively with IQ, and splice-switching ASOs restore FMRP.",
+      "key_points": [
+        "FMR1-217 mis-splicing increases with CGG repeat length",
+        "Linked to R-loops, impaired Pol II elongation and PTBP1/PTBP2",
+        "Splice-switching ASOs restore FMRP"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1261/rna.080690.125",
+      "date_added": "2026-12-23",
+      "published": "2026-12-22",
+      "title": "An expanded view of miRNA regulation: a miR-93-5p-ATXN1-miR-20a-5p chain reveals target-directed degradation as a mechanism of miRNA cross-modulation.",
+      "authors": "Hintermayer MA, Heale K, Fournier AE",
+      "venue": "RNA",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1261/rna.080690.125",
+      "url": "https://doi.org/10.1261/rna.080690.125",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "An in silico algorithm predicting trigger RNA-miRNA pairs was combined with validated miRNA targets to build a network of three-member miRNA-trigger mRNA-miRNA chains. Inhibiting miR-93-5p reduced miR-20a-5p post-transcriptionally, depending on ZSWIM8 and the trigger RNA ATXN1.",
+      "key_points": [
+        "Predicts trigger RNA-miRNA pairs to build regulatory chains",
+        "miR-93-5p inhibition lowers miR-20a-5p, dependent on ZSWIM8",
+        "ATXN1 identified as the intermediate trigger RNA"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1399",
+      "date_added": "2026-12-23",
+      "published": "2026-11-23",
+      "title": "The CTCF paralog CTCFL/BORIS relaxes CTCF-mediated 3D genome organization and contributes to transcriptional reprogramming in ovarian cancer.",
+      "authors": "Bhatt DN, Scott A, Krymskaya L, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1399",
+      "url": "https://doi.org/10.1093/nar/gkag1399",
+      "topics": [
+        "Cancer genomics",
+        "Epigenomics"
+      ],
+      "summary": "In ovarian cancer cells, aberrant BORIS activation establishes a transcriptional program that collapses when BORIS chromatin binding is lost. Loss changes CTCF and cohesin occupancy, histone modifications and accessibility. BORIS loss also increases TAD insulation, compartment segregation and loop strength.",
+      "key_points": [
+        "BORIS drives a distinct transcriptional program in ovarian cancer cells",
+        "Changes occur in long-range gene clusters",
+        "BORIS loss strengthens TAD insulation and loops"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.15.774075",
+      "date_added": "2026-12-23",
+      "published": "2026-12-16",
+      "title": "Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes",
+      "authors": "Sun J, Chen Z, Shen M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.15.774075",
+      "url": "https://doi.org/10.64898/2026.12.15.774075",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Deconvolution"
+      ],
+      "summary": "MorEST reconstructs whole-slide, cell-resolved spatial transcriptomes from low-resolution data such as Visium. It combines spot-level expression, H&E histology and single-cell references to infer cell identities and expression in measured and unmeasured regions, and outperforms existing methods in cell-type localisation and expression reconstruction.",
+      "key_points": [
+        "Integrates Visium spots, H&E images and scRNA reference",
+        "Infers cell-level expression between spots",
+        "Benchmarked against existing methods"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.05.27.728126",
+      "date_added": "2026-12-23",
+      "published": "2026-12-17",
+      "title": "Decoding universal principles of codon-mediated regulation of gene expression",
+      "authors": "Tsugama D, Kambara K",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.05.27.728126",
+      "url": "https://doi.org/10.64898/2026.05.27.728126",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "Across seven species, codons show consistent associations with protein abundance, and the authors derive species-specific codon weights from transcriptomic and proteomic data. These predict protein abundance better than existing codon indices, extend to 29 species, and are packaged in the COW-ROC web platform.",
+      "key_points": [
+        "Species-independent framework for codon weights",
+        "Predicts protein abundance better than existing codon indices",
+        "Weights link to ribosome-unoccupied mRNA regions"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.08.13.744681",
+      "date_added": "2026-12-23",
+      "published": "2026-12-16",
+      "title": "RapidMACS: MACS3-identical peak calling, 50x faster",
+      "authors": "Hung L, Yeung K",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.08.13.744681",
+      "url": "https://doi.org/10.64898/2026.08.13.744681",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Epigenomics"
+      ],
+      "summary": "RapidMACS reimplements MACS3 narrow-peak calling as a streaming, multithreaded tool with byte-identical output to MACS2 or MACS3. At 24 threads it is 12-33x faster than MACS3 on BEDPE input and 65-179x faster than MACS2, using far less memory.",
+      "key_points": [
+        "Byte-identical output to MACS2/MACS3",
+        "12-462x faster depending on input and baseline",
+        "MIT-licensed executable and C++ library"
+      ],
+      "data": "",
+      "code": "github.com/morphic-bio/rapidmacs"
+    },
+    {
+      "id": "10.64898/2026.11.08.765171",
+      "date_added": "2026-12-23",
+      "published": "2026-12-17",
+      "title": "In situ single-cell CRISPR screens uncover context-dependent rewiring of glioma states and immune recruitment",
+      "authors": "Hou N, Lia I, Van B, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.11.08.765171",
+      "url": "https://doi.org/10.64898/2026.11.08.765171",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Tumour evolution"
+      ],
+      "summary": "An RCAS-TVA-based in vivo single-cell CRISPR screen couples oncogenic transformation with single or dual-guide perturbation in defined neural progenitors. In glioma, tumour suppressor loss gives genotype-dependent transcriptional states, and Cdkn2a(ARF) perturbation alters malignant-state composition and immune abundance.",
+      "key_points": [
+        "In vivo single-cell CRISPR screen with somatic tumour initiation",
+        "NF1 loss linked to mesenchymal programs; ARF loss reshapes states and immune cells",
+        "Perturbations converge on p53-activation-like states"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.05.22.727292",
+      "date_added": "2026-12-23",
+      "published": "2026-12-17",
+      "title": "dbGIST: An LLM-Assisted Multi-Omics Resource for Target Exploration and Cross-Dataset Validation in Gastrointestinal Stromal Tumors",
+      "authors": "Sun Z, Zhao Q, Li J-H, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.05.22.727292",
+      "url": "https://doi.org/10.64898/2026.05.22.727292",
+      "topics": [
+        "Cancer genomics",
+        "Resource",
+        "Multi-omics",
+        "Sarcoma"
+      ],
+      "summary": "dbGIST harmonises 1,991 assay entries from 37 source groups (genomics, transcriptomics, proteomics, phosphoproteomics, single-cell) with clinical annotations for gastrointestinal stromal tumors. It offers survival, immune, drug-sensitivity and single-cell analyses, public APIs and an optional LLM interface; MCM7 is a case study.",
+      "key_points": [
+        "Dedicated multi-omics resource for GIST with APIs",
+        "Supports molecular-clinical, survival, immune and single-cell analyses",
+        "MCM7 case study validated by knockdown"
+      ],
+      "data": "www.dbgist.com",
+      "code": ""
+    },
     {
       "id": "10.1038/s41592-026-03396-0",
       "date_added": "2026-12-22",

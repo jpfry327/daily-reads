@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#2B3138">Reading the core promoter code</text>
+<!-- DNA -->
+<rect x="30" y="92" width="580" height="14" rx="3" fill="#8A949E" fill-opacity="0.35"/>
+<rect x="50" y="86" width="90" height="26" rx="4" fill="#1E5FA8"/>
+<rect x="190" y="86" width="100" height="26" rx="4" fill="#3C9A2E"/>
+<rect x="380" y="86" width="90" height="26" rx="4" fill="#D98A00"/>
+<text x="95" y="132" text-anchor="middle" font-size="13" fill="#1E5FA8" font-weight="700">Activator motif</text>
+<text x="240" y="132" text-anchor="middle" font-size="13" fill="#3C9A2E" font-weight="700">AT-rich site</text>
+<text x="425" y="132" text-anchor="middle" font-size="13" fill="#D98A00" font-weight="700">DPR motifs</text>
+<!-- TSS -->
+<path d="M335 90 V62 H362" fill="none" stroke="#C8323F" stroke-width="3"/>
+<path d="M360 55 L372 62 L360 69Z" fill="#C8323F"/>
+<text x="378" y="58" font-size="13" fill="#C8323F" font-weight="700">start site</text>
+<!-- arrow to model -->
+<path d="M320 146 V176" stroke="#2B3138" stroke-width="2.5"/><path d="M312 172 L320 186 L328 172Z" fill="#2B3138"/>
+<rect x="200" y="190" width="240" height="46" rx="12" fill="#fff" stroke="#2B3138" stroke-width="2.5"/>
+<text x="320" y="218" text-anchor="middle" font-size="16" font-weight="700" fill="#2B3138">CLIPNET deep model</text>
+<path d="M320 238 V262" stroke="#2B3138" stroke-width="2.5"/><path d="M312 258 L320 272 L328 258Z" fill="#2B3138"/>
+<!-- predicted PRO-cap profile -->
+<line x1="150" y1="342" x2="490" y2="342" stroke="#8A949E" stroke-width="2"/>
+<g stroke="#C8323F" stroke-width="5" stroke-linecap="butt">
+<line x1="296" y1="342" x2="296" y2="326"/><line x1="304" y1="342" x2="304" y2="312"/><line x1="312" y1="342" x2="312" y2="288"/>
+<line x1="320" y1="342" x2="320" y2="300"/><line x1="328" y1="342" x2="328" y2="320"/><line x1="336" y1="342" x2="336" y2="334"/>
+</g>
+<text x="500" y="300" font-size="13" fill="#2B3138">Predicted initiation</text>
+<text x="500" y="318" font-size="13" fill="#2B3138">per nucleotide</text>
+<!-- takeaway -->
+<text x="40" y="384" font-size="13" fill="#1E5FA8" font-weight="700">Activators: how much</text>
+<text x="600" y="384" text-anchor="end" font-size="13" fill="#3C9A2E" font-weight="700">Core motifs: where</text>
+</svg>
