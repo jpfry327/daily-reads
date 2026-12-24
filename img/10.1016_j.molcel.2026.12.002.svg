@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">tRNA modification drives metastasis</text>
+<!-- row 1 -->
+<rect x="20" y="50" width="600" height="150" rx="10" fill="#F1F8EF" stroke="#3C9A2E" stroke-width="2"/>
+<text x="34" y="74" font-size="14" font-weight="bold" fill="#3C9A2E">With mcm5s2U34</text>
+<path d="M60 150 Q60 100 100 100 Q140 100 140 150" fill="none" stroke="#2B3138" stroke-width="4"/>
+<circle cx="80" cy="150" r="9" fill="#3C9A2E"/><text x="80" y="188" text-anchor="middle" font-size="13" fill="#2B3138">U34 + mcm5s2</text>
+<path d="M160 130 L215 130" stroke="#3C9A2E" stroke-width="3" marker-end="url(#g)"/>
+<text x="188" y="114" text-anchor="middle" font-size="13" fill="#3C9A2E">decodes</text>
+<rect x="222" y="105" width="130" height="50" rx="8" fill="#fff" stroke="#3C9A2E" stroke-width="2"/><text x="287" y="127" text-anchor="middle" font-size="13" fill="#2B3138">Codon-biased</text><text x="287" y="144" text-anchor="middle" font-size="13" fill="#2B3138">mRNAs</text>
+<path d="M356 130 L395 130" stroke="#3C9A2E" stroke-width="3" marker-end="url(#g)"/>
+<text x="460" y="108" text-anchor="middle" font-size="13" fill="#2B3138">G3BP1 · G3BP2 · PABPC1</text>
+<circle cx="420" cy="150" r="9" fill="#3C9A2E"/><circle cx="440" cy="138" r="9" fill="#3C9A2E"/><circle cx="458" cy="154" r="9" fill="#3C9A2E"/><circle cx="478" cy="140" r="9" fill="#3C9A2E"/>
+<text x="448" y="186" text-anchor="middle" font-size="13" fill="#2B3138">Stress granules form</text>
+<rect x="525" y="115" width="85" height="40" rx="8" fill="#3C9A2E"/><text x="567" y="140" text-anchor="middle" font-size="13" fill="#fff">Metastasis</text>
+<path d="M500 135 L520 135" stroke="#3C9A2E" stroke-width="3" marker-end="url(#g)"/>
+<!-- row 2 -->
+<rect x="20" y="215" width="600" height="150" rx="10" fill="#FBEFF0" stroke="#C8323F" stroke-width="2"/>
+<text x="34" y="239" font-size="14" font-weight="bold" fill="#C8323F">Modification lost</text>
+<path d="M60 315 Q60 265 100 265 Q140 265 140 315" fill="none" stroke="#2B3138" stroke-width="4"/>
+<circle cx="80" cy="315" r="9" fill="#fff" stroke="#C8323F" stroke-width="3"/><text x="80" y="353" text-anchor="middle" font-size="13" fill="#2B3138">Bare U34</text>
+<path d="M160 295 L215 295" stroke="#C8323F" stroke-width="3" marker-end="url(#r)"/>
+<rect x="222" y="270" width="130" height="50" rx="8" fill="#fff" stroke="#C8323F" stroke-width="2" stroke-dasharray="5 4"/><text x="287" y="292" text-anchor="middle" font-size="13" fill="#2B3138">Poor decoding</text><text x="287" y="309" text-anchor="middle" font-size="13" fill="#2B3138">of those mRNAs</text>
+<path d="M356 295 L395 295" stroke="#C8323F" stroke-width="3" marker-end="url(#r)"/>
+<circle cx="420" cy="315" r="9" fill="#fff" stroke="#C8323F" stroke-width="3"/><circle cx="445" cy="300" r="9" fill="#fff" stroke="#C8323F" stroke-width="3"/><circle cx="470" cy="318" r="9" fill="#fff" stroke="#C8323F" stroke-width="3"/>
+<text x="448" y="351" text-anchor="middle" font-size="13" fill="#2B3138">Few stress granules</text>
+<rect x="525" y="280" width="85" height="40" rx="8" fill="#fff" stroke="#C8323F" stroke-width="3"/><text x="567" y="305" text-anchor="middle" font-size="13" fill="#C8323F">Less spread</text>
+<path d="M500 300 L520 300" stroke="#C8323F" stroke-width="3" marker-end="url(#r)"/>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3C9A2E"/></marker>
+<marker id="r" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C8323F"/></marker></defs>
+</svg>

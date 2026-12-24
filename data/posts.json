@@ -1,13 +1,259 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-23T11:15:00Z",
+  "updated": "2026-12-24T11:10:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41588-026-02865-8",
-    "10.1038/s41592-026-03363-9",
-    "10.1016/j.molcel.2026.11.024"
+    "10.1038/s41588-026-02876-5",
+    "10.1038/s41586-026-11450-2",
+    "10.1016/j.molcel.2026.12.002"
   ],
   "posts": [
+    {
+      "id": "10.1007/s40262-026-01731-4",
+      "date_added": "2026-12-24",
+      "published": "2026-12-23",
+      "title": "Population Pharmacokinetics of Afatinib in Patients with Advanced Chordoma.",
+      "authors": "Rieborn A, Lipplaa A, Gelderblom H, et al.",
+      "venue": "Clinical Pharmacokinetics",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.1007/s40262-026-01731-4",
+      "url": "https://doi.org/10.1007/s40262-026-01731-4",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "A nonlinear mixed-effects model of afatinib pharmacokinetics in advanced chordoma (two-compartment, dose-dependent bioavailability; covariates sex, weight, ALP and bilirubin). A two-point limited sampling model (0 h and 2 h) predicted exposure better than the trough alone (7.1% vs 12.57% error).",
+      "key_points": [
+        "Two-compartment model with sex, weight, ALP and bilirubin covariates",
+        "Two-point sampling beats trough-only sampling",
+        "Supports model-informed dosing"
+      ],
+      "data": "ClinicalTrials.gov NCT03083678",
+      "code": ""
+    },
+    {
+      "id": "10.1158/0008-5472.CAN-26-1831",
+      "date_added": "2026-12-24",
+      "published": "2026-12-23",
+      "title": "Integration Across Primary Liver Tumors Identifies Clinically Relevant Molecular Subtypes of Hepatocellular Carcinoma (HCC).",
+      "authors": "Dhanasekaran R, Castro MAA, Tercan B, et al.",
+      "venue": "Cancer Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1158/0008-5472.CAN-26-1831",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-26-1831",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Multi-omics"
+      ],
+      "summary": "Mutations, copy number, mRNA, lncRNA and methylation from TCGA liver tumours are integrated with five clustering algorithms. The analysis finds five HCC subtypes, including a cholangiocytic subtype not resolved by seven earlier classifications.",
+      "key_points": [
+        "Five multi-omic HCC subtypes",
+        "New cholangiocytic subtype",
+        "Subtypes differ in zonation and immune features"
+      ],
+      "data": "TCGA",
+      "code": ""
+    },
+    {
+      "id": "10.1158/0008-5472.CAN-26-3010",
+      "date_added": "2026-12-24",
+      "published": "2026-12-23",
+      "title": "The TransGCN Framework Combines Hybrid Transformer-Graph Convolutional Network Modeling with Monte Carlo Variability for Spatial Transcriptomics Imputation.",
+      "authors": "Yan S, Jiang L, Kumar N, et al.",
+      "venue": "Cancer Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1158/0008-5472.CAN-26-3010",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-26-3010",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Machine learning"
+      ],
+      "summary": "TransGCN imputes unmeasured transcripts by combining transformer neighbourhood modelling with graph convolution over gene networks learned from more than 400,000 transcriptomes. It shows higher concordance than existing imputation methods across platforms and tissues.",
+      "key_points": [
+        "Gene-network-informed GCN plus transformer",
+        "Benchmarked across platforms and tissues",
+        "Preserves spatial organisation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag947",
+      "date_added": "2026-12-24",
+      "published": "2026-12-23",
+      "title": "Computational array reconstruction with accumap for spatial transcriptomics.",
+      "authors": "Oakes C, Pachter L.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag947",
+      "url": "https://doi.org/10.1093/bioinformatics/btag947",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial"
+      ],
+      "summary": "accumap reconstructs bead positions in optics-free spatial transcriptomics by fitting a Poisson bead-to-bead transfer model with uniform-density and isotropy constraints. It more than halves the median position error of UMAP on calibrated simulations.",
+      "key_points": [
+        "Needs no imaging data",
+        "Poisson transfer model of bead-to-bead signal",
+        "Lower position error than UMAP in simulations"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.cels.2026.101814",
+      "date_added": "2026-12-24",
+      "published": "2026-12-23",
+      "title": "Comparative evaluation of genomic footprinting algorithms for predicting transcription factor binding sites in single-cell data.",
+      "authors": "Everitt A, Whalen S, Pollard KS.",
+      "venue": "Cell Systems",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1016/j.cels.2026.101814",
+      "url": "https://doi.org/10.1016/j.cels.2026.101814",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Benchmarking",
+        "Single-cell"
+      ],
+      "summary": "A benchmarking framework for cell-type-specific footprinting compares three methods across data quality and cell-type similarity. Peak-level coverage best predicts stable footprints, and an ensemble model improves agreement with ChIP-seq.",
+      "key_points": [
+        "Three footprinting tools benchmarked",
+        "Peak-level coverage is the key predictor",
+        "Ensemble improves ChIP-seq concordance"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag964",
+      "date_added": "2026-12-24",
+      "published": "2026-12-23",
+      "title": "ModkitOpt: Accurate RNA modification site calling from nanopore sequencing.",
+      "authors": "Sneddon A, Prodic S, Eyras E.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag964",
+      "url": "https://doi.org/10.1093/bioinformatics/btag964",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Long-read",
+        "RNA modifications"
+      ],
+      "summary": "ModkitOpt optimises modkit filtering thresholds and stoichiometry cutoffs using orthogonally validated sites. It improves site-calling accuracy across modification types and gives recommended parameters for m6A and pseudouridine.",
+      "key_points": [
+        "Tunes modkit thresholds against validated sites",
+        "Works across biological contexts",
+        "Recommended m6A and pseU parameters"
+      ],
+      "data": "",
+      "code": "github.com/comprna/modkitopt"
+    },
+    {
+      "id": "10.1016/j.molcel.2026.12.002",
+      "date_added": "2026-12-24",
+      "published": "2026-12-23",
+      "title": "tRNA modifications are required for stress granule formation and melanoma metastasis.",
+      "authors": "Hughes RO, Davis HJ, Nease LA, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.12.002",
+      "url": "https://doi.org/10.1016/j.molcel.2026.12.002",
+      "topics": [
+        "RNA biology",
+        "RNA modifications",
+        "Clinical"
+      ],
+      "summary": "Loss of the tRNA wobble modification mcm5s2U34 reduces codon-biased translation, invasion and metastatic burden in melanoma PDX models. The stress granule components G3BP1, G3BP2 and PABPC1 are codon-biased and depend on this modification for their translation.",
+      "key_points": [
+        "mcm5s2U34 drives codon-biased translation in melanoma",
+        "G3BP1, G3BP2 and PABPC1 depend on it for stress granule formation",
+        "Loss lowers invasion and metastasis in PDX models"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.12.002.svg",
+        "caption": "With mcm5s2U34, codon-biased stress granule mRNAs are translated and metastasis proceeds; without it, stress granules are scarce and spread is reduced.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41586-026-11450-2",
+      "date_added": "2026-12-24",
+      "published": "2026-12-16",
+      "title": "Genome-wide association study of child health and development in Japan.",
+      "authors": "Japan Environment and Children's Study Group",
+      "venue": "Nature",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41586-026-11450-2",
+      "url": "https://doi.org/10.1038/s41586-026-11450-2",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "A systematic GWAS of 1,255 child health, developmental and parental exposure traits in 80,639 children from the Japan Environment and Children's Study. It provides a population-scale genetic resource for early-life traits.",
+      "key_points": [
+        "80,639 children and 1,255 traits",
+        "Covers health, development and parental exposure traits",
+        "Resource for East Asian paediatric genetics"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41586-026-11450-2.svg",
+        "caption": "Genotypes from Japanese children feed a trait-by-trait GWAS covering child health, development and parental exposures, producing a shared genetic resource.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41588-026-02876-5",
+      "date_added": "2026-12-24",
+      "published": "2026-12-23",
+      "title": "Single-cell genetics identifies cell-type-specific effector genes across complex traits and diseases.",
+      "authors": "Henry A, Senabouth A, Tyebally R, et al.",
+      "venue": "Nature Genetics",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41588-026-02876-5",
+      "url": "https://doi.org/10.1038/s41588-026-02876-5",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Multi-omics"
+      ],
+      "summary": "The authors use TenK10K phase 1 single-cell eQTL results (12,266 eGenes across 28 immune cell types) with Mendelian randomization and colocalization to prioritize effector genes for 69 diseases and 31 biomarker traits. The result is a cell-type-resolved catalog of predicted effector genes.",
+      "key_points": [
+        "Single-cell eQTLs from 28 immune cell types",
+        "Mendelian randomization and colocalization across 100 traits",
+        "Catalog of cell-type-specific effector genes"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41588-026-02876-5.svg",
+        "caption": "Disease risk variants act as eQTLs in specific immune cell types; Mendelian randomization and colocalization then link the shared signal to an effector gene.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
     {
       "id": "10.1038/s41588-026-02865-8",
       "date_added": "2026-12-23",
