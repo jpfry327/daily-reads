@@ -1,13 +1,757 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-24T11:10:00Z",
+  "updated": "2026-12-25T11:15:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1038/s41588-026-02876-5",
-    "10.1038/s41586-026-11450-2",
-    "10.1016/j.molcel.2026.12.002"
+    "10.1016/j.molcel.2026.12.004",
+    "10.1016/j.molcel.2026.12.005",
+    "10.1038/s41586-026-11460-0"
   ],
   "posts": [
+    {
+      "id": "10.1016/j.molcel.2026.12.004",
+      "date_added": "2026-12-25",
+      "published": "2026-12-24",
+      "title": "Single-molecule m^6^A nanopore profiling using ground-truth RNAs reveals compartmentalized gene expression regulation.",
+      "authors": "Zhu C, Chew B, Huang S, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.12.004",
+      "url": "https://doi.org/10.1016/j.molcel.2026.12.004",
+      "topics": [
+        "RNA biology",
+        "Long-read",
+        "RNA modifications",
+        "Machine learning"
+      ],
+      "summary": "The authors synthesised 325-mer ground-truth RNAs covering all 256 NNm6ANN 5-mers with known m6A status per molecule, and used them to train NanoGTR models that call m6A in single nanopore direct-RNA reads at single-nucleotide resolution. Applied to chromatin, nucleoplasm, cytoplasm and polysome RNA from a human cell line, the models linked m6A to poly(A) length, alternative splicing and translation efficiency.",
+      "key_points": [
+        "Ground-truth RNAs with precise m6A status cover every NNm6ANN 5-mer",
+        "NanoGTR predicts m6A per molecule and estimates site-level modification fractions",
+        "Single-molecule m6A crosstalk and compartment-specific patterns relate to poly(A) length, splicing and translation efficiency",
+        "The GTR approach can be extended to other RNA modifications"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.12.004.svg",
+        "caption": "Synthetic RNAs with known m6A train a nanopore model that reads m6A per molecule, which is then compared across cell RNA fractions with poly(A) length, splicing and translation efficiency.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.molcel.2026.12.005",
+      "date_added": "2026-12-25",
+      "published": "2026-12-24",
+      "title": "Upstream AUGs tune translation efficiency in Toxoplasma.",
+      "authors": "Peters ML, Shukla A, Wilson AT, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.12.005",
+      "url": "https://doi.org/10.1016/j.molcel.2026.12.005",
+      "topics": [
+        "RNA biology",
+        "Machine learning"
+      ],
+      "summary": "High-resolution ribosome profiling of Toxoplasma gondii shows that translation efficiency is largely set by 5' UTR features and tuned by the number of upstream AUGs. Ribosomes assemble on uAUGs but rarely translate the uORFs; a reporter screen of more than 30,000 synthetic 5' UTRs confirmed this and trained a model that predicted TE of new designs.",
+      "key_points": [
+        "Ribosome profiling shows 5' UTR features largely control parasite TE",
+        "The number of uAUGs tunes TE, yet uORFs are seldom translated",
+        "A massively parallel reporter assay of >30,000 synthetic 5' UTRs reaffirmed the rules",
+        "A model trained on the assay predicted TE of newly designed 5' UTRs"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.12.005.svg",
+        "caption": "Transcripts with more upstream AUGs carry monosomes on the uAUGs and lower translation efficiency, tested with a synthetic 5' UTR reporter library and a predictive model.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41586-026-11460-0",
+      "date_added": "2026-12-25",
+      "published": "2026-12-23",
+      "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer.",
+      "authors": "Qiu J, Stensland ZC, Lee JJH, et al.",
+      "venue": "Nature",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41586-026-11460-0",
+      "url": "https://doi.org/10.1038/s41586-026-11460-0",
+      "topics": [
+        "Cancer genomics",
+        "Immuno-oncology",
+        "Tumour evolution"
+      ],
+      "summary": "In a retrospective human cohort, T-cell responses in oral premalignant dysplasia appear years before invasive cancer and separate lesions that progress from those that do not. Progressing lesions had CXCL13+ CD8+ T cells near dysplastic cells and interferon-stimulated macrophages expressing CXCL9, CXCL10 and CXCL11; the T cells were clonally expanded and persisted through transformation.",
+      "key_points": [
+        "Progressing lesions show robust infiltration of CXCL13+ CD8+ T cells next to dysplastic epithelium",
+        "Interferon-stimulated macrophages express the T cell-recruiting chemokines CXCL9, CXCL10 and CXCL11",
+        "The T cells are clonally expanded and persist through malignant transformation",
+        "At invasion the T cells shift from epithelium to stroma"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41586-026-11460-0.svg",
+        "caption": "Progressing oral dysplasia has CXCL13+ CD8 T cells and interferon-stimulated macrophages in the epithelium; non-progressing lesions have few, and at invasion the T cells move to the stroma.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s43018-026-01289-x",
+      "date_added": "2026-12-25",
+      "published": "2026-12-23",
+      "title": "Inflammatory remodeling of the spatial bone marrow niche drives cytopenias after CAR T cell therapy of multiple myeloma.",
+      "authors": "Cheung JWL, Panda P, Sinning K, et al.",
+      "venue": "Nature Cancer",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s43018-026-01289-x",
+      "url": "https://doi.org/10.1038/s43018-026-01289-x",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Spatial",
+        "Immuno-oncology"
+      ],
+      "summary": "Single-cell RNA sequencing and Xenium spatial transcriptomics of bone marrow biopsies from 24 people treated with CAR T cells for multiple myeloma show that CAR T cells persist in those with prolonged cytopenia (ICAHT). Their stem cell niche shifts to an inflammatory network of mesenchymal cells and monocytes driven by interferon-γ, IL-1β and IL-6, and their haematopoietic stem cells upregulate a senescence signature.",
+      "key_points": [
+        "scRNA-seq plus Xenium spatial transcriptomics on bone marrow core biopsies (n = 24)",
+        "CAR T cells persist in the marrow of people with ICAHT",
+        "Interferon-γ from T cells licenses an inflammatory mesenchymal-monocyte network with IL-1β and IL-6 feedback",
+        "Haematopoietic stem cells in this niche upregulate a senescence signature"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41592-026-03389-z",
+      "date_added": "2026-12-25",
+      "published": "2026-12-21",
+      "title": "Boltz-1: democratizing biomolecular interaction modeling.",
+      "authors": "Wohlwend J, Corso G, Passaro S, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03389-z",
+      "url": "https://doi.org/10.1038/s41592-026-03389-z",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Benchmarking"
+      ],
+      "summary": "Boltz-1 is an open-source deep learning model that approaches, and in many cases matches, AlphaFold3 accuracy in predicting 3D structures of biomolecular complexes. The authors add Boltz-steering, an inference-time method that corrects physically implausible predictions, and pocket conditioning to guide predictions toward binding sites, and release code, weights, datasets and benchmarks under an MIT licence.",
+      "key_points": [
+        "Open model with accuracy close to AlphaFold3 on diverse analyses",
+        "Boltz-steering corrects physically implausible predictions at inference time",
+        "Pocket conditioning guides predictions toward specific binding sites",
+        "Code, weights, datasets and benchmarks released under an MIT licence"
+      ],
+      "data": "",
+      "code": "MIT-licensed code, weights and benchmarks released"
+    },
+    {
+      "id": "10.1158/0008-5472.CAN-26-0928",
+      "date_added": "2026-12-25",
+      "published": "2026-12-23",
+      "title": "Risdiplam Targets Splicing of Oncogenic Transcription Factors to Elicit Antitumor Activity.",
+      "authors": "Layden HM, Tang H, Kasiappan R, et al.",
+      "venue": "Cancer Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1158/0008-5472.CAN-26-0928",
+      "url": "https://doi.org/10.1158/0008-5472.CAN-26-0928",
+      "topics": [
+        "RNA biology",
+        "Splicing"
+      ],
+      "summary": "Integrated transcriptomic and proteomic analysis of cancer cell lines shows that risdiplam, approved for spinal muscular atrophy, promotes inclusion of a subset of cassette exons at clinical exposures. The effect needs an atypical motif upstream of the 5' splice site that evades U1 snRNA recognition, and it drives poison exon inclusion in cancer-survival genes such as MYB.",
+      "key_points": [
+        "Risdiplam shifts cassette exon inclusion in cancer cells at clinically relevant exposures",
+        "Exon inclusion requires an atypical motif upstream of the 5' splice site that precludes U1 snRNA recognition",
+        "Engineered U1 snRNAs reproduce the splicing phenotype",
+        "Poison exon inclusion in MYB lowers MYB protein"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1261/rna.081231.126",
+      "date_added": "2026-12-25",
+      "published": "2026-12-23",
+      "title": "Analysis of Dynamic A-to-I Editome Reprogramming Identifies SPN as an ADAR-Mediated cis-regulatory Target During T Cell Activation.",
+      "authors": "Ma LT, Cheng WL, Yu RQ, et al.",
+      "venue": "RNA",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1261/rna.081231.126",
+      "url": "https://doi.org/10.1261/rna.081231.126",
+      "topics": [
+        "RNA biology",
+        "RNA modifications"
+      ],
+      "summary": "Time-series RNA-seq from public Th17 and Th0 datasets and in-house Jurkat cells shows that global A-to-I editing levels fall after T cell activation while ADAR expression changes. Differentially edited sites are enriched in 3'UTRs and introns of genes in ribosome biogenesis, metabolism, cell cycle and RNA processing, and SPN emerges as an ADAR-mediated cis-regulatory target.",
+      "key_points": [
+        "Global editing levels decrease after T cell activation across three T cell subtypes",
+        "Differential editing sites sit mainly in 3'UTRs and introns",
+        "Affected genes cluster in ribosome biogenesis, metabolism, cell cycle and RNA processing",
+        "SPN is identified as an ADAR-mediated cis-regulatory target"
+      ],
+      "data": "Public Th17/Th0 time-series RNA-seq plus in-house Jurkat data",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1345",
+      "date_added": "2026-12-25",
+      "published": "2026-11-23",
+      "title": "Systematic characterization of slippery sites reveals frameshift-promoting patterns and coding sequence adaptation.",
+      "authors": "Poehls J, Landerer C, Richter D, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1345",
+      "url": "https://doi.org/10.1093/nar/gkag1345",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "Using a mass spectrometry- and fluorescence-based assay, the authors show that non-programmed ribosomal frameshifting occurs in vitro on a wide range of mRNA 10-mers, often as efficiently as known programmed cases. They built SLIPPERRS, a mechanistic model that identifies slippery sites with over 70% accuracy and find predicted sites are depleted in Gammaproteobacteria genomes.",
+      "key_points": [
+        "Frameshifting occurs on many mRNA 10-mers, sometimes comparable to programmed cases",
+        "SLIPPERRS predicts slippery sites with >70% accuracy",
+        "Predicted slippery sites are depleted in Gammaproteobacteria genomes",
+        "Products of efficient frameshift sites tend to be shorter and less disordered"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag955",
+      "date_added": "2026-12-25",
+      "published": "2026-12-24",
+      "title": "CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution.",
+      "authors": "Wang X, Chen D, Liu Y, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag955",
+      "url": "https://doi.org/10.1093/bioinformatics/btag955",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Deconvolution",
+        "Machine learning"
+      ],
+      "summary": "CNNreg is a convolutional neural network regression framework that estimates cell type proportions from bulk RNA-seq. Compared with BayesPrism, CIBERSORTx, dtangle and Scaden on pseudo-bulk data (glioblastoma, brain, PBMC, Plasmodium), no method won everywhere but CNNreg ranked among the best, and applied to TCGA glioblastoma it linked mesenchymal-like cell proportion to shorter progression-free interval.",
+      "key_points": [
+        "CNN regression for cell type proportions from bulk RNA-seq",
+        "Benchmarked against BayesPrism, CIBERSORTx, dtangle and Scaden on pseudo-bulk with known proportions",
+        "No single method was best in all scenarios; CNNreg was top in several",
+        "In TCGA glioblastoma, more mesenchymal-like cells associated with shorter progression-free interval"
+      ],
+      "data": "TCGA glioblastoma and pseudo-bulk benchmarks",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag957",
+      "date_added": "2026-12-25",
+      "published": "2026-12-23",
+      "title": "FusStatGRA-MLoc: Multi-level fusion of heterogeneous biological information and statistically-enhanced gated residual attention network for miRNA subcellular localization prediction.",
+      "authors": "Chen H, Chen F",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag957",
+      "url": "https://doi.org/10.1093/bioinformatics/btag957",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "FusStatGRA-MLoc is a multi-label graph learning framework that predicts miRNA subcellular localisation by fusing several miRNA-related similarity networks with statistical co-localisation and sequence features in a residual attention architecture. On seven localisations it outperformed representative methods (average AUC 0.9164, AUPR 0.8028) and held up under class imbalance.",
+      "key_points": [
+        "Fuses multiple miRNA similarity networks with sequence-derived features",
+        "Residual attention graph network handles multi-label, imbalanced data",
+        "Average AUC 0.9164 and AUPR 0.8028 across seven localisations",
+        "Case studies support predictions with published experimental evidence"
+      ],
+      "data": "",
+      "code": "github.com/henfbo/FusStatGRA-MLoc"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag938",
+      "date_added": "2026-12-25",
+      "published": "2026-12-23",
+      "title": "OptimJV3: genetic optimization of JARVIS3 parameters for lossless genomic sequence compression.",
+      "authors": "Ferrolho R, Pinho AJ, Pratas D",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag938",
+      "url": "https://doi.org/10.1093/bioinformatics/btag938",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "OptimJV3 uses metameric genetic algorithms to tune the many context and repeat-model parameters of the JARVIS3 reference-free genomic compressor. Across eight genomic datasets it improved compression in seven cases (average 0.795%, maximum 2.469%) and cut compression time and peak memory by about 49% and 58% on average, excluding optimisation overhead.",
+      "key_points": [
+        "Genetic algorithm optimises JARVIS3 configurations for each genome",
+        "Better compression in seven of eight datasets",
+        "Lower compression time and peak memory on average",
+        "Configurations tuned on samples transfer to whole genomes"
+      ],
+      "data": "",
+      "code": "github.com/cobilab/OptimJV3"
+    },
+    {
+      "id": "10.1186/s13073-026-01784-x",
+      "date_added": "2026-12-25",
+      "published": "2026-10-05",
+      "title": "Deconstructing cervical cancer heterogeneity: squamous cell carcinoma subtypes and CCM2 vulnerability in adenocarcinoma.",
+      "authors": "Ye H, Feng Y, Wang Z, et al.",
+      "venue": "Genome Medicine",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1186/s13073-026-01784-x",
+      "url": "https://doi.org/10.1186/s13073-026-01784-x",
+      "topics": [
+        "Cancer genomics",
+        "Multi-omics",
+        "Machine learning"
+      ],
+      "summary": "Deep proteomic profiling of 404 cervical cancer samples (298 SCC, 74 AC, 22 ASC, 10 NEC) shows distinct SCC and adenocarcinoma signatures. Adenocarcinoma is marked by EMT and glycoprotein metabolism with CCM2 validated as a mediator of invasion, and squamous tumours split into three molecular subtypes (immunosuppressive, immune-enriched, oxidative stress response) that stratify survival.",
+      "key_points": [
+        "Proteomic profiles of 404 tumours covering SCC, AC, ASC and NEC",
+        "CCM2 validated as a candidate mediator of adenocarcinoma invasion and migration",
+        "Three cervical squamous molecular subtypes: immunosuppressive, immune-enriched, oxidative stress response",
+        "Classification stratified survival in an independent external cohort"
+      ],
+      "data": "Proteomic profiling of 404 cervical cancer tissues",
+      "code": ""
+    },
+    {
+      "id": "10.1093/nar/gkag1379",
+      "date_added": "2026-12-25",
+      "published": "2026-11-23",
+      "title": "An integrated genome-wide resource reveals distinct replication environments of DNA breakage in human cancer cell lines.",
+      "authors": "Ding B, Ing A, Wang LC, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1379",
+      "url": "https://doi.org/10.1093/nar/gkag1379",
+      "topics": [
+        "Cancer genomics",
+        "Resource"
+      ],
+      "summary": "A lineage-controlled resource of DNA breaks and replication features in U2-OS and HeLa cells, at steady state and under prolonged low-dose polymerase inhibition, with nascent transcription and R-loop maps. Endogenous breaks sit at origin-rich, R-loop-enriched initiation zones, whereas polymerase inhibition shifts breakage to origin-poor, late-replicating domains forming recurrent break clusters, some cell-type-specific.",
+      "key_points": [
+        "Integrated maps of DNA breaks, replication, transcription and R-loops in two cancer cell lines",
+        "Endogenous breaks accumulate at origin-rich, R-loop-enriched initiation zones",
+        "Replication stress redirects breakage to recurrent clusters in long, weakly transcribed genes",
+        "MUS81 and GEN1 knockout alters breakage at the clusters"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1038/s41467-026-78944-5",
+      "date_added": "2026-12-25",
+      "published": "2026-10-28",
+      "title": "Long-read sequencing reveals telomere inheritance patterns from human trios.",
+      "authors": "Zhou Y, Lougheed DR, Cheung WA, et al.",
+      "venue": "Nature Communications",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1038/s41467-026-78944-5",
+      "url": "https://doi.org/10.1038/s41467-026-78944-5",
+      "topics": [
+        "Methods",
+        "Long-read"
+      ],
+      "summary": "PacBio HiFi long-read sequencing of 75 parent-offspring trios (225 people) resolves individual telomeres by chromosome arm. Telomere length is consistent between parents and offspring, parental lengths together predict child length (R² = 0.623), and a new tool uses telomeric variant repeats to trace alleles for about half of inherited telomeres, showing longer paternally transmitted alleles.",
+      "key_points": [
+        "Per-chromosome-arm telomere lengths from HiFi reads in 75 trios",
+        "Maternal and paternal telomere length together strongly predict the child's",
+        "Telomeric variant repeats enable allelic tracing for roughly half of telomeres",
+        "Paternally transmitted alleles are longer than maternal ones, especially from older parents"
+      ],
+      "data": "Genomic Answers for Kids PacBio HiFi trios",
+      "code": ""
+    },
+    {
+      "id": "10.1261/rna.081073.126",
+      "date_added": "2026-12-25",
+      "published": "2026-12-23",
+      "title": "An inserted Alu-derived RNA repeat sequesters NOVA2, impairs neurodevelopmental alternative splicing and disrupts iron location.",
+      "authors": "Figueiredo AS, Loureiro JR, Santos JA, et al.",
+      "venue": "RNA",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1261/rna.081073.126",
+      "url": "https://doi.org/10.1261/rna.081073.126",
+      "topics": [
+        "RNA biology",
+        "Splicing"
+      ],
+      "summary": "In spinocerebellar ataxia type 37, an ATTTC repeat insertion inside an Alu element in the DAB1 5' UTR is transcribed into AUUUC repeat RNA. Expressed in human neural stem cells it forms nuclear RNA aggregates that sequester the splicing regulator NOVA2, impairing neurodevelopmental alternative splicing and altering iron localisation.",
+      "key_points": [
+        "AUUUC repeat RNA from an Alu-embedded insertion forms nuclear aggregates in neural stem cells",
+        "The aggregates sequester the RNA-binding protein NOVA2",
+        "NOVA2 sequestration impairs neurodevelopmental alternative splicing",
+        "Iron localisation is disrupted"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.3390/curroncol33120806",
+      "date_added": "2026-12-25",
+      "published": "2026-12-21",
+      "title": "Comprehensive Review of the Predictive Accuracy and Clinical Readiness of Imaging-Based Prognostic Artificial Intelligence Models in Skull Base Chordoma.",
+      "authors": "Gould J, Athota A, Knutson J, et al.",
+      "venue": "Current Oncology",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.3390/curroncol33120806",
+      "url": "https://doi.org/10.3390/curroncol33120806",
+      "topics": [
+        "Chordoma",
+        "Clinical",
+        "Machine learning"
+      ],
+      "summary": "A review of imaging-based AI prognostic models after skull base chordoma surgery, covering six studies and ten models assessed with PROBAST+AI. Validation AUCs reached 0.857 for four-year recurrence, 0.882 for progression and 0.833 for survival, but calibration was inconsistently reported, no independent centre-held-out validation existed, and all ten models raised high development-quality concerns.",
+      "key_points": [
+        "Six studies, ten models predicting recurrence, progression or survival",
+        "Radiomics models beat clinical-only comparators in two studies",
+        "Calibration inconsistently reported; no independent external validation",
+        "Clinical readiness not yet established"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.3390/tomography12120179",
+      "date_added": "2026-12-25",
+      "published": "2026-12-14",
+      "title": "Risk of Synchronous Pulmonary Metastasis in Chordoma and Implications for Baseline Chest CT: An Analysis of 1311 Cases.",
+      "authors": "Gibson J, Sheldon R, Abreham E, et al.",
+      "venue": "Tomography",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.3390/tomography12120179",
+      "url": "https://doi.org/10.3390/tomography12120179",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "A SEER analysis of 1311 patients with malignant chordoma (2010-2022) found synchronous lung metastasis in 17 (1.3%). Predictors were sacrococcygeal site, other/soft tissue site and dedifferentiated histology (optimism-corrected C-statistic 0.745); estimated risk was below 1% for conventional skull base disease and 11-31% for dedifferentiated sacrococcygeal disease.",
+      "key_points": [
+        "17 of 1311 patients (1.3%) had synchronous lung metastasis",
+        "Sacrococcygeal or other/soft tissue site and dedifferentiated histology predicted it",
+        "Lung metastasis at diagnosis was not associated with overall or chordoma-specific survival",
+        "Estimates rest on 17 events and do not justify changing staging guidance"
+      ],
+      "data": "SEER 22 registries (Nov 2024 submission)",
+      "code": ""
+    },
+    {
+      "id": "10.2174/0115734056471801261118064130",
+      "date_added": "2026-12-25",
+      "published": "2026-12-23",
+      "title": "Ultrasound-Guided Percutaneous Radiofrequency Ablation for the Treatment of Postoperative Recurrence of Sacrococcygeal Chordoma: A Case Report.",
+      "authors": "Yang X, Pang L, Ding L, et al.",
+      "venue": "Current Medical Imaging",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.2174/0115734056471801261118064130",
+      "url": "https://doi.org/10.2174/0115734056471801261118064130",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "Case report of a 62-year-old woman with recurrent sacral chordoma after two resections, treated after multidisciplinary discussion with ultrasound-guided percutaneous radiofrequency ablation as palliation. There were no severe perioperative complications, pain and numbness improved, and imaging showed stable tumour control at short-term follow-up.",
+      "key_points": [
+        "Recurrence at the surgical bed after two prior resections",
+        "Ultrasound-guided percutaneous RFA used for palliative local control",
+        "No severe perioperative complications",
+        "Pain and neurological numbness relieved; stable disease on short-term imaging"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.21.775895",
+      "date_added": "2026-12-25",
+      "published": "2026-12-22",
+      "title": "Generating high-confidence isoform-level transcriptomes for 20 human tissues",
+      "authors": "Mekonen HE, Herwadkar T, Li AO, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.21.775895",
+      "url": "https://doi.org/10.64898/2026.12.21.775895",
+      "topics": [
+        "RNA biology",
+        "Long-read",
+        "Isoforms",
+        "Resource"
+      ],
+      "summary": "The authors combine PacBio Kinnex and ONT R2C2 long-read sequencing across 20 human tissues and compile it with the IG-28 tool into TAHI, a Tissue-Specific Atlas of Human Isoforms. It lists high-confidence full-length isoforms, with raw data and annotations freely available.",
+      "key_points": [
+        "Kinnex and R2C2 long reads across 20 human tissues",
+        "IG-28 identifies and quantifies high-confidence full-length isoforms",
+        "Atlas gives tissue-specific isoform annotation as a resource",
+        "Raw data and annotations released"
+      ],
+      "data": "Raw data and TAHI annotations released by authors",
+      "code": "IG-28 tool"
+    },
+    {
+      "id": "10.64898/2026.12.14.773774",
+      "date_added": "2026-12-25",
+      "published": "2026-12-20",
+      "title": "Pangenome-guided genotyping of structural variants from long reads with SVTP",
+      "authors": "Hu H, Jiang Z, Jiang T, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.14.773774",
+      "url": "https://doi.org/10.64898/2026.12.14.773774",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read",
+        "Structural variants"
+      ],
+      "summary": "SVTP combines local long-read evidence with a haplotype-resolved pangenome reference to genotype structural variants. It improved genotype performance by at least 10% over existing methods in single-sample benchmarks, gave the highest completeness in 100 1000 Genomes samples with 44-55% shorter runtime, and enabled targeted genotyping of 273 hard medically relevant genes and the MUC family.",
+      "key_points": [
+        "Pangenome-guided refinement of long-read SV genotyping",
+        "At least 10% better genotype performance than existing methods in single-sample benchmarks",
+        "Highest completeness and 44-55% less runtime across 100 1000 Genomes samples",
+        "Targeted genotyping of 273 challenging medically relevant genes and MUC genes"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.21.775794",
+      "date_added": "2026-12-25",
+      "published": "2026-12-22",
+      "title": "epiDELO resolves inter- and intra-cellular DNA methylation heterogeneity from nanopore long reads",
+      "authors": "Denkena J, Albinati L, Hellmuth J, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.21.775794",
+      "url": "https://doi.org/10.64898/2026.12.21.775794",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read",
+        "Epigenomics"
+      ],
+      "summary": "epiDELO is a computational pipeline that clusters nanopore reads by shared methylation pattern without a preset cluster number. It recovered cell-line-specific and shared methylation states in an in silico mix of three breast cell lines, and in a leukaemic mantle cell lymphoma sample found heterogeneous regions enriched for polycomb-associated chromatin, plus allele-specific methylation when combined with haplotypes.",
+      "key_points": [
+        "Reads grouped by methylation pattern with no predefined cluster number",
+        "Recovered cell-line-specific signatures in an in silico three-line mixture",
+        "Mantle cell lymphoma regions showed polycomb-associated heterogeneity consistent with epigenetic drift",
+        "Haplotype integration revealed imprinting and putative clonally propagated states"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.19.775492",
+      "date_added": "2026-12-25",
+      "published": "2026-12-22",
+      "title": "Evidence of splicing errors during fly ageing using long-read transcriptomes",
+      "authors": "Hayman DJ, Adams G, Simons M",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.19.775492",
+      "url": "https://doi.org/10.64898/2026.12.19.775492",
+      "topics": [
+        "RNA biology",
+        "Splicing",
+        "Long-read",
+        "Isoforms"
+      ],
+      "summary": "Nanopore long-read transcriptomes of female flies on dietary-restricted and full diets show that splicing fidelity declines with age. Dietary restriction extended lifespan yet also seemed to reduce splicing fidelity, some event classes occurred more often than by chance, and most splicing changes were specific to diet and age.",
+      "key_points": [
+        "First long-read transcriptome study of ageing in female flies on DR and full diets",
+        "Splicing fidelity falls with age",
+        "Dietary restriction extends lifespan but also appears to lower splicing fidelity",
+        "Most specific splicing changes are context-specific"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.21.775890",
+      "date_added": "2026-12-25",
+      "published": "2026-12-22",
+      "title": "TRNseq Reveals 5'UTR Structure as a Major Determinant of Translational Control During ER Stress",
+      "authors": "Saida N, Kadah T, Levy-Adam F, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.21.775890",
+      "url": "https://doi.org/10.64898/2026.12.21.775890",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "TRNSeq, a targeted RNA sequencing screen of thousands of human 5'UTR sequences, shows uORFs are major regulators of translation at baseline, tuned by Kozak context and cap distance. During ER stress uORF effects weaken and 5'UTR secondary structure dominates, with highly structured 5'UTRs preferentially repressed in a PERK- and eIF2-phosphorylation-dependent, eIF4A- and mTOR-independent manner.",
+      "key_points": [
+        "High-throughput functional screen of thousands of human 5'UTRs",
+        "uORFs dominate at baseline, tuned by Kozak context and distance from the cap",
+        "Under ER stress, 5'UTR structure becomes the main determinant of repression",
+        "Dependence on PERK and eIF2 phosphorylation, not eIF4A or mTOR"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.18.774787",
+      "date_added": "2026-12-25",
+      "published": "2026-12-18",
+      "title": "Clonal evolution at single-cell resolution uncovers adaptive responses and off-target treatment resistance in ALK-positive lung cancer",
+      "authors": "Petzold A, Darbalaei M, Tüns AI, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.18.774787",
+      "url": "https://doi.org/10.64898/2026.12.18.774787",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Copy number",
+        "Tumour evolution"
+      ],
+      "summary": "High-complexity single-cell barcoding of patient-derived EML4-ALK lung cancer models under brigatinib showed clonal selection in vitro, but tumour-initiating capacity rather than drug selection shaped clones in mice. Treatment-enriched clones carried copy number gains at the CEACAM6 locus, and CEACAM6-high clones resisted ALK inhibition and T cell killing.",
+      "key_points": [
+        "Cell barcoding tracks clonal evolution under ALK inhibition",
+        "Persister cells show genomic heterogeneity and clonal selection in vitro",
+        "In vivo clonal composition follows tumour-initiating capacity",
+        "CEACAM6 copy gain and expression mark resistant clones"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.18.775278",
+      "date_added": "2026-12-25",
+      "published": "2026-12-22",
+      "title": "Convergent genomic evolution from early to lethal HR+/HER2- metastatic breast cancer",
+      "authors": "Priedigkeit N, Hughes ME, Weipert C, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.18.775278",
+      "url": "https://doi.org/10.64898/2026.12.18.775278",
+      "topics": [
+        "Cancer genomics",
+        "Tumour evolution",
+        "Copy number",
+        "Clinical"
+      ],
+      "summary": "Paired ctDNA profiling (>700 genes with methylation-derived tumour fraction) of 57 HR+/HER2- metastatic breast cancer patients, at metastatic diagnosis and near death, found convergence on cell-cycle and endocrine/growth-factor pathways through polyclonal, mostly subclonal driver accumulation. Hypermutation (27%, mostly APOBEC) and clonal sweeps appeared only in hypermutated or MSI-high tumours.",
+      "key_points": [
+        "Paired plasma samples from the EMBRACE cohort; 24 patients had tumour fraction above 1% at both times",
+        "91% of clonal driver mutations at death were already present early",
+        "Nearly half of patients had multiple driver mutations in one gene, most often ESR1",
+        "Structural variants in ESR1, PTEN, RB1 and BRCA1/2 were almost only in lethal samples"
+      ],
+      "data": "Dana-Farber EMBRACE cohort ctDNA",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.18.775126",
+      "date_added": "2026-12-25",
+      "published": "2026-12-19",
+      "title": "Longitudinal cytogenetic and genomic profiling in newly diagnosed myelodysplastic syndrome",
+      "authors": "Singh V, Klein AM, Velu PD, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.18.775126",
+      "url": "https://doi.org/10.64898/2026.12.18.775126",
+      "topics": [
+        "Cancer genomics",
+        "Tumour evolution",
+        "Clinical"
+      ],
+      "summary": "Serial cytogenetics and targeted sequencing of 57 myeloid genes in 76 patients with MDS, followed for up to 14 years, showed that acquiring new mutations during follow-up, not baseline mutational burden, associated with transformation to secondary AML. Integrating mutations and cytogenetics defined four evolutionary trajectories with different transformation rates.",
+      "key_points": [
+        "76 patients, 316 mutational and 387 cytogenetic events over up to 14 years",
+        "New mutations during follow-up associated with sAML (69% vs 32%)",
+        "Four trajectories: parallel, mutation-only, cytogenetic-only, stable",
+        "Baseline DNMT3A mutations linked to a stable trajectory; TP53 to none in particular"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.22.775993",
+      "date_added": "2026-12-25",
+      "published": "2026-12-22",
+      "title": "Shin-RamDA-seq: High-sensitivity stranded total RNA sequencing for identifying genomic structural variations through breakpoint detection at single-base and single-cell resolution",
+      "authors": "Hayashi T, Ozaki H, Kuse M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.22.775993",
+      "url": "https://doi.org/10.64898/2026.12.22.775993",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Structural variants"
+      ],
+      "summary": "Shin-RamDA-seq is a single-cell full-length stranded total RNA protocol using RT-RamDA amplification and Tn5 tagmentation that covers non-polyadenylated transcripts and so detects intronic and intergenic fusion junctions. It matched genomic breakpoints to the base for three known fusions in K562 cells and found candidate de novo junctions after etoposide.",
+      "key_points": [
+        "Reduces rRNA reads and keeps strand information at single-cell level",
+        "Detects intronic and intergenic fusion junctions",
+        "Single-base concordance with genomic DNA breakpoints for three known K562 fusions",
+        "Candidate de novo junctions after etoposide, with microhomology and transcription"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.18.775329",
+      "date_added": "2026-12-25",
+      "published": "2026-12-21",
+      "title": "Full-length transcript sequencing maps RNA isoform diversity in primary human hepatocytes",
+      "authors": "Chen X, Khandelwal G, Zheng Z, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.18.775329",
+      "url": "https://doi.org/10.64898/2026.12.18.775329",
+      "topics": [
+        "RNA biology",
+        "Long-read",
+        "Isoforms",
+        "Machine learning"
+      ],
+      "summary": "Nanopore long-read RNA sequencing of primary human hepatocytes from healthy donors and MASLD/MASH patients captured over 400,000 transcripts from over 70,000 genes, including many novel ones. Machine learning classified transcript biotypes, and differential transcript analyses found disease-specific and NMD-sensitive isoform changes, offering a resource for isoform-targeting therapeutics.",
+      "key_points": [
+        "Over 400,000 transcripts from over 70,000 genes in hepatocytes",
+        "Many novel genes and transcripts",
+        "ML-based prediction of transcript biotypes",
+        "Disease-specific and NMD-sensitive isoform changes in MASLD/MASH"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1007/s40262-026-01731-4",
       "date_added": "2026-12-24",

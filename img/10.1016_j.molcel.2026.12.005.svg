@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">Upstream AUGs tune Toxoplasma translation</text>
+<!-- mRNA A: few uAUG -->
+<text x="20" y="64" font-size="14" font-weight="bold" fill="#3C9A2E">Fewer uAUGs</text>
+<rect x="20" y="76" width="22" height="22" rx="4" fill="#8A949E"/><text x="31" y="92" text-anchor="middle" font-size="13" fill="#fff">5'</text>
+<rect x="42" y="82" width="438" height="10" fill="#E3E7EB" stroke="#8A949E"/>
+<text x="260" y="112" text-anchor="middle" font-size="13" fill="#8A949E">long 5' UTR</text>
+<path d="M150 70 L150 80" stroke="#D98A00" stroke-width="3"/><circle cx="150" cy="67" r="7" fill="#D98A00"/>
+<rect x="480" y="76" width="110" height="22" rx="4" fill="#1E5FA8"/><text x="535" y="92" text-anchor="middle" font-size="13" fill="#fff">main CDS</text>
+<ellipse cx="520" cy="62" rx="16" ry="9" fill="#3C9A2E"/><ellipse cx="548" cy="62" rx="16" ry="9" fill="#3C9A2E"/>
+<text x="600" y="66" text-anchor="middle" font-size="13" fill="#3C9A2E">high TE</text>
+<!-- mRNA B: many uAUG -->
+<text x="20" y="150" font-size="14" font-weight="bold" fill="#C8323F">More uAUGs</text>
+<rect x="20" y="180" width="22" height="22" rx="4" fill="#8A949E"/><text x="31" y="196" text-anchor="middle" font-size="13" fill="#fff">5'</text>
+<rect x="42" y="186" width="438" height="10" fill="#E3E7EB" stroke="#8A949E"/>
+<g fill="#D98A00"><circle cx="110" cy="171" r="7"/><circle cx="190" cy="171" r="7"/><circle cx="260" cy="171" r="7"/><circle cx="340" cy="171" r="7"/><circle cx="415" cy="171" r="7"/></g>
+<g stroke="#D98A00" stroke-width="3"><path d="M110 178 L110 184"/><path d="M190 178 L190 184"/><path d="M260 178 L260 184"/><path d="M340 178 L340 184"/><path d="M415 178 L415 184"/></g>
+<g fill="#8A949E"><ellipse cx="110" cy="214" rx="14" ry="8"/><ellipse cx="260" cy="214" rx="14" ry="8"/><ellipse cx="340" cy="214" rx="14" ry="8"/></g>
+<text x="230" y="240" text-anchor="middle" font-size="13" fill="#2B3138">monosomes sit on uAUGs, rarely translate uORFs</text>
+<rect x="480" y="180" width="110" height="22" rx="4" fill="#1E5FA8"/><text x="535" y="196" text-anchor="middle" font-size="13" fill="#fff">main CDS</text>
+<ellipse cx="534" cy="166" rx="16" ry="9" fill="#C8323F" opacity="0.35"/>
+<text x="600" y="170" text-anchor="middle" font-size="13" fill="#C8323F">lower TE</text>
+<!-- validation strip -->
+<rect x="20" y="268" width="600" height="116" rx="10" fill="#EAF1F9" stroke="#1E5FA8" stroke-width="2"/>
+<text x="34" y="292" font-size="14" font-weight="bold" fill="#1E5FA8">Check by reporter assay</text>
+<rect x="34" y="306" width="150" height="56" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="109" y="330" text-anchor="middle" font-size="13" fill="#2B3138">Synthetic 5' UTR</text><text x="109" y="348" text-anchor="middle" font-size="13" fill="#2B3138">library</text>
+<path d="M188 334 L236 334" stroke="#1E5FA8" stroke-width="3" marker-end="url(#b)"/>
+<rect x="240" y="306" width="150" height="56" rx="8" fill="#fff" stroke="#1E5FA8" stroke-width="2"/>
+<text x="315" y="330" text-anchor="middle" font-size="13" fill="#2B3138">Measure TE in</text><text x="315" y="348" text-anchor="middle" font-size="13" fill="#2B3138">T. gondii</text>
+<path d="M394 334 L442 334" stroke="#1E5FA8" stroke-width="3" marker-end="url(#b)"/>
+<rect x="446" y="306" width="160" height="56" rx="8" fill="#1E5FA8"/>
+<text x="526" y="330" text-anchor="middle" font-size="13" fill="#fff">Model predicts TE</text><text x="526" y="348" text-anchor="middle" font-size="13" fill="#fff">of new 5' UTRs</text>
+<defs><marker id="b" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1E5FA8"/></marker></defs>
+</svg>

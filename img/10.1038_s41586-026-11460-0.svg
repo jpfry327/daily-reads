@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">T cells mark oral lesions that progress</text>
+<!-- three tissue panels -->
+<g>
+<rect x="14" y="48" width="200" height="270" rx="10" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<rect x="14" y="48" width="200" height="110" rx="10" fill="#F4E8F1"/>
+<rect x="14" y="140" width="200" height="178" fill="#F4F6F8"/>
+<path d="M14 150 L214 150" stroke="#8A949E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="114" y="70" text-anchor="middle" font-size="13" font-weight="bold" fill="#2B3138">Non-progressing</text>
+<text x="30" y="172" font-size="13" fill="#8A949E">stroma</text>
+<text x="30" y="132" font-size="13" fill="#8A949E">epithelium</text>
+<circle cx="70" cy="100" r="11" fill="#C9A0C0"/><circle cx="110" cy="96" r="11" fill="#C9A0C0"/><circle cx="150" cy="102" r="11" fill="#C9A0C0"/><circle cx="188" cy="98" r="11" fill="#C9A0C0"/>
+<circle cx="130" cy="124" r="7" fill="#1E5FA8"/>
+</g>
+<g>
+<rect x="224" y="48" width="200" height="270" rx="10" fill="#fff" stroke="#C8323F" stroke-width="2"/>
+<rect x="224" y="48" width="200" height="110" rx="10" fill="#F4E8F1"/>
+<rect x="224" y="140" width="200" height="178" fill="#F4F6F8"/>
+<path d="M224 150 L424 150" stroke="#8A949E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="324" y="70" text-anchor="middle" font-size="13" font-weight="bold" fill="#C8323F">Progressing dysplasia</text>
+<circle cx="256" cy="100" r="11" fill="#C9A0C0"/><circle cx="300" cy="96" r="11" fill="#C9A0C0"/><circle cx="346" cy="102" r="11" fill="#C9A0C0"/><circle cx="392" cy="98" r="11" fill="#C9A0C0"/>
+<g fill="#1E5FA8"><circle cx="278" cy="124" r="7"/><circle cx="322" cy="120" r="7"/><circle cx="368" cy="126" r="7"/><circle cx="270" cy="82" r="7"/><circle cx="372" cy="82" r="7"/></g>
+<g fill="#D98A00"><circle cx="300" cy="140" r="9"/><circle cx="346" cy="138" r="9"/></g>
+<text x="324" y="176" text-anchor="middle" font-size="13" fill="#D98A00">IFN-stimulated</text>
+<text x="324" y="193" text-anchor="middle" font-size="13" fill="#D98A00">macrophages</text>
+<text x="324" y="226" text-anchor="middle" font-size="13" fill="#2B3138">CXCL9 · CXCL10 · CXCL11</text>
+<text x="324" y="244" text-anchor="middle" font-size="13" fill="#2B3138">recruit CXCL13+ CD8 T</text>
+</g>
+<g>
+<rect x="434" y="48" width="192" height="270" rx="10" fill="#fff" stroke="#8A949E" stroke-width="2"/>
+<rect x="434" y="48" width="192" height="110" rx="10" fill="#F4E8F1"/>
+<rect x="434" y="140" width="192" height="178" fill="#F4F6F8"/>
+<path d="M434 150 L626 150" stroke="#8A949E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="530" y="70" text-anchor="middle" font-size="13" font-weight="bold" fill="#2B3138">Invasive cancer</text>
+<path d="M470 100 Q480 132 520 120 Q560 170 590 130 Q600 110 598 98" fill="#C9A0C0" stroke="#C8323F" stroke-width="2"/>
+<g fill="#1E5FA8"><circle cx="470" cy="190" r="7"/><circle cx="510" cy="206" r="7"/><circle cx="552" cy="188" r="7"/><circle cx="590" cy="208" r="7"/><circle cx="530" cy="232" r="7"/></g>
+<text x="530" y="268" text-anchor="middle" font-size="13" fill="#1E5FA8">T cells move to stroma</text>
+</g>
+<!-- legend -->
+<circle cx="40" cy="352" r="7" fill="#1E5FA8"/><text x="54" y="357" font-size="13" fill="#2B3138">CXCL13+ CD8 T cell</text>
+<circle cx="230" cy="352" r="11" fill="#C9A0C0"/><text x="248" y="357" font-size="13" fill="#2B3138">dysplastic epithelial cell</text>
+<circle cx="450" cy="352" r="9" fill="#D98A00"/><text x="466" y="357" font-size="13" fill="#2B3138">macrophage</text>
+<text x="320" y="386" text-anchor="middle" font-size="13" fill="#8A949E">Human retrospective cohort, years before cancer</text>
+</svg>
