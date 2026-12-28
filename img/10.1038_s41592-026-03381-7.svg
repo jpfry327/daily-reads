@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2B3138">C-SPIKES: spikes from GCaMP signal</text>
+<!-- true spikes -->
+<text x="20" y="62" font-size="14" font-weight="bold" fill="#C8323F">Neuron spikes</text>
+<g stroke="#C8323F" stroke-width="3"><path d="M30 120V84M52 120V84M64 120V84M110 120V84M190 120V84M204 120V84"/></g>
+<path d="M20 120H230" stroke="#8A949E" stroke-width="2"/>
+<!-- indicator model -->
+<rect x="250" y="52" width="370" height="84" rx="10" fill="#EAF1F9" stroke="#1E5FA8" stroke-width="2"/>
+<text x="435" y="74" text-anchor="middle" font-size="14" font-weight="bold" fill="#1E5FA8">Multistate GCaMP model</text>
+<rect x="262" y="90" width="92" height="32" rx="6" fill="#fff" stroke="#1E5FA8" stroke-width="2"/><text x="308" y="111" text-anchor="middle" font-size="13" fill="#2B3138">dim GCaMP</text>
+<rect x="388" y="90" width="92" height="32" rx="6" fill="#fff" stroke="#1E5FA8" stroke-width="2"/><text x="434" y="111" text-anchor="middle" font-size="13" fill="#2B3138">Ca-bound</text>
+<rect x="516" y="90" width="92" height="32" rx="6" fill="#fff" stroke="#1E5FA8" stroke-width="2"/><text x="562" y="111" text-anchor="middle" font-size="13" fill="#2B3138">bright</text>
+<path d="M356 106H386M482 106H514" stroke="#1E5FA8" stroke-width="3"/>
+<path d="M232 102H248" stroke="#8A949E" stroke-width="3"/>
+<!-- fluorescence -->
+<rect x="20" y="160" width="290" height="124" rx="10" fill="#F4F6F8" stroke="#8A949E" stroke-width="2"/>
+<text x="165" y="182" text-anchor="middle" font-size="14" font-weight="bold" fill="#2B3138">Fluorescence trace</text>
+<path d="M32 262H60L64 214Q80 250 96 258L100 224Q116 250 132 258L148 262L152 206Q190 246 240 256L260 258H298" fill="none" stroke="#3C9A2E" stroke-width="3"/>
+<text x="165" y="276" text-anchor="middle" font-size="13" fill="#C8323F">decay slows after bursts</text>
+<!-- linear fail -->
+<rect x="330" y="160" width="290" height="124" rx="10" fill="#FDF3F3" stroke="#C8323F" stroke-width="2"/>
+<text x="475" y="182" text-anchor="middle" font-size="14" font-weight="bold" fill="#C8323F">Linear methods</text>
+<text x="475" y="208" text-anchor="middle" font-size="13" fill="#2B3138">assume fixed kinetics</text>
+<text x="475" y="232" text-anchor="middle" font-size="13" fill="#2B3138">systematic spike errors</text>
+<path d="M440 252l30 20M470 252l-30 20" stroke="#C8323F" stroke-width="4"/>
+<path d="M312 222H328" stroke="#8A949E" stroke-width="3"/>
+<!-- decoders -->
+<rect x="20" y="306" width="200" height="74" rx="10" fill="#F1F8EF" stroke="#3C9A2E" stroke-width="2"/>
+<text x="120" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#3C9A2E">Biophys SMC</text>
+<text x="120" y="356" text-anchor="middle" font-size="13" fill="#2B3138">Bayesian inference</text>
+<rect x="240" y="306" width="200" height="74" rx="10" fill="#F1F8EF" stroke="#3C9A2E" stroke-width="2"/>
+<text x="340" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#3C9A2E">Biophys ML</text>
+<text x="340" y="356" text-anchor="middle" font-size="13" fill="#2B3138">net trained on simulation</text>
+<path d="M440 343H468" stroke="#8A949E" stroke-width="3"/>
+<rect x="470" y="306" width="150" height="74" rx="10" fill="#fff" stroke="#C8323F" stroke-width="2"/>
+<text x="545" y="330" text-anchor="middle" font-size="13" fill="#2B3138">Inferred spikes</text>
+<g stroke="#C8323F" stroke-width="3"><path d="M492 366V344M510 366V344M552 366V344M594 366V344"/></g>
+<path d="M120 286V304M340 286V304" stroke="#8A949E" stroke-width="3"/>
+</svg>

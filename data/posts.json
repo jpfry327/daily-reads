@@ -1,13 +1,383 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-25T11:15:00Z",
+  "updated": "2026-12-28T11:20:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1016/j.molcel.2026.12.004",
-    "10.1016/j.molcel.2026.12.005",
-    "10.1038/s41586-026-11460-0"
+    "10.1038/s41592-026-03381-7",
+    "10.1038/s41592-026-03350-0",
+    "10.1016/j.molcel.2026.12.004"
   ],
   "posts": [
+    {
+      "id": "10.1038/s41592-026-03381-7",
+      "date_added": "2026-12-28",
+      "published": "2026-12-21",
+      "title": "Precise calcium-to-spike inference using biophysical generative models.",
+      "authors": "Broussard GJ, Diana G, Urra Quiroz FJ, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03381-7",
+      "url": "https://doi.org/10.1038/s41592-026-03381-7",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "The authors built C-SPIKES, a spike-inference framework based on a multistate biophysical model of the GCaMP calcium indicator. Stopped-flow and neuronal recordings showed history-dependent slowing of fluorescence decay that causes systematic errors in linear methods. Both a Bayesian decoder and a neural-network decoder trained on simulated data improved spike timing and detection across cell types.",
+      "key_points": [
+        "Indicator kinetics are activity dependent, e.g. decay slows after prior activity",
+        "Two decoders: Biophys_SMC (Bayesian) and Biophys_ML (neural network trained on synthetic data)",
+        "Dataset-specific calibration lets simulation-trained decoders beat ones trained only on experimental data",
+        "Applies to a variety of calcium indicators"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03381-7.svg",
+        "caption": "Calcium indicator states and slowing decay after bursts explain why linear methods mis-call spikes, while two biophysical decoders infer spikes from the trace.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1038/s41592-026-03350-0",
+      "date_added": "2026-12-28",
+      "published": "2026-12-23",
+      "title": "Comprehensive atomic-scale 3D viral-host protein interactomes dissect key mechanisms of viral pathogenesis.",
+      "authors": "Li L, Guha Roy P, Liu Y, et al.",
+      "venue": "Nature Methods",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1038/s41592-026-03350-0",
+      "url": "https://doi.org/10.1038/s41592-026-03350-0",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "The authors used AlphaFold-Multimer to predict structures for 11,666 viral-host protein interactions across 33 viral families, giving a structural resource for studying viral pathogenesis, where 99% of validated interactions had no structure. Integrating the models with genetic data revealed signatures of selection on interfaces. They also report a mechanism by which HSV UL37 disrupts the TRAF6-MAVS signalosome.",
+      "key_points": [
+        "Viral interfaces are less conserved than non-interfaces",
+        "E6-KPNA2 binding patterns differ between high-risk and low-risk oncogenic HPV and can classify uncharacterised HPVs",
+        "HSV UL37 disrupts the TRAF6-MAVS signalosome to suppress antiviral immunity",
+        "Browsable at 3d-viralhuman.yulab.org"
+      ],
+      "data": "3d-viralhuman.yulab.org",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1038_s41592-026-03350-0.svg",
+        "caption": "AlphaFold-Multimer models of known viral-human protein pairs feed analyses of interface selection, HPV E6-KPNA2 binding and HSV UL37-TRAF6.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1101/gr.282214.126",
+      "date_added": "2026-12-28",
+      "published": "2026-12-22",
+      "title": "A sweep line algorithm for finding haplotype block cores.",
+      "authors": "Naseri A, Sanaullah A, Zhang S, et al.",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.282214.126",
+      "url": "https://doi.org/10.1101/gr.282214.126",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "The authors extend haplotype blocks to 'block cores', where several width-maximal blocks overlap, and give an efficient sweep line algorithm to find them. Applied to UK Biobank haplotypes, block cores can be used to detect signals of selection and give information complementary to IBD-rate analysis.",
+      "key_points": [
+        "Defines block cores as overlaps of multiple haplotype blocks",
+        "Efficient sweep line algorithm for phased data",
+        "Applied to UK Biobank haplotypes",
+        "Complements IBD-rate approaches for selection signals"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.ejrad.2026.113422",
+      "date_added": "2026-12-28",
+      "published": "2026-12-23",
+      "title": "Beyond the Midline: imaging clues to differentiate skull base chordoma (subtypes) from chondrosarcoma.",
+      "authors": "Cabré AM, Lam SW, Akif R, et al.",
+      "venue": "European Journal of Radiology",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.1016/j.ejrad.2026.113422",
+      "url": "https://doi.org/10.1016/j.ejrad.2026.113422",
+      "topics": [
+        "Chordoma",
+        "Clinical"
+      ],
+      "summary": "A narrative review with illustrative cases from a tertiary bone and soft-tissue tumour centre, covering CT and MR features of skull base chordoma subtypes and chondrosarcoma with histopathologic correlation. Location alone is insufficient to separate them; combining location with imaging pattern improves diagnostic confidence.",
+      "key_points": [
+        "Conventional chordoma: T2-hyperintense with honeycomb or lace-like enhancement; dedifferentiated shows a bimorphic T2 pattern; poorly differentiated shows diffuse T2 hypointensity",
+        "Chondrosarcoma usually shows septonodular enhancement",
+        "ADC is highest in chondrosarcoma, lower in conventional chordoma, lowest in poorly differentiated chordoma"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.22.776192",
+      "date_added": "2026-12-28",
+      "published": "2026-12-23",
+      "title": "Recurrence as a signal axis enables variant detection from low-pass single-cell genome sequencing",
+      "authors": "West JA, Wallace BD, Hukari KW, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.22.776192",
+      "url": "https://doi.org/10.64898/2026.12.22.776192",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Single-cell",
+        "Copy number"
+      ],
+      "summary": "REVEAL extracts variants from ultra-low-pass single-cell DNA sequencing by requiring features to recur across independently sampled cells. Applied to 9,094 cells from 8 primary breast tumours at about 1M reads per cell, it recovers CNVs, SNVs/indels, focal amplifications and mitochondrial lineage markers.",
+      "key_points": [
+        "Recurrence across cells filters stochastic sequencing and amplification errors",
+        "Found a ~899 kb focal MYC amplicon with recurrent breakpoints in one tumour",
+        "Nuclear and mitochondrial variants add resolution within CNV-defined clones"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.16.774684",
+      "date_added": "2026-12-28",
+      "published": "2026-12-23",
+      "title": "Decoding context-specific DNA methylation from local chromatin across human tissues and cancers",
+      "authors": "Ding Z, Xu Y, Qin Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.16.774684",
+      "url": "https://doi.org/10.64898/2026.12.16.774684",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Epigenomics"
+      ],
+      "summary": "ChromaMethyl are compact sequence decoders conditioned on a 10-kb local chromatin neighbourhood to predict single-CpG methylation. They were tested across 38 human cell types and in 404 TCGA tumours from 23 cancer types.",
+      "key_points": [
+        "Smaller models outperform 40-78 M parameter sequence-only models across 38 cell types",
+        "Generalised without retraining to external samples and to unseen lineages in TCGA",
+        "Limitations reported for acute chromatin loss, sparse scATAC and within-cancer heterogeneity"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.21.775736",
+      "date_added": "2026-12-28",
+      "published": "2026-12-22",
+      "title": "OmegaRNA: An RNA Language Model for MicroRNA Precursor Recognition Across Species and Families",
+      "authors": "Rahimi A, Behnam E, Talebniya S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.21.775736",
+      "url": "https://doi.org/10.64898/2026.12.21.775736",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning",
+        "Benchmarking"
+      ],
+      "summary": "OmegaRNA is an RNA language model pretrained on 48.0 M RNAcentral sequences to predict masked nucleotides and per-position pairing state, then compared with 21 systems on the pre-miRBench v4 benchmark of 31,328 windows.",
+      "key_points": [
+        "Ranks first on mAP, locus recall and family recall",
+        "Leads when species and families are withheld",
+        "Largest advantage in smaller miRNA families"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.18.775202",
+      "date_added": "2026-12-28",
+      "published": "2026-12-21",
+      "title": "SEAReg decodes multi-scale chromatin regulation from spatial epigenomics data across diverse tissues, modalities and developmental stages",
+      "authors": "Xie M, Dang D, Dong K, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.18.775202",
+      "url": "https://doi.org/10.64898/2026.12.18.775202",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Epigenomics"
+      ],
+      "summary": "SEAReg is a heterogeneous graph representation-learning framework that jointly embeds tissue spots, peaks and TF motifs from spatial epigenomic data. It was applied to mouse embryo, postnatal mouse brain and human tonsil data covering ATAC and histone marks.",
+      "key_points": [
+        "Supports spatial domain identification, signal imputation and TF activity inference",
+        "Cross-modality analysis prioritises enhancers and TF-enhancer-target links in brain",
+        "Tonsil analysis reveals spatial regulatory programs tied to B-cell states"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.22.776055",
+      "date_added": "2026-12-28",
+      "published": "2026-12-23",
+      "title": "Recovering high-fidelity DNA methylation profiles from low-depth whole-genome bisulfite sequencing data with ASAHI",
+      "authors": "Singh J, Yao V",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.22.776055",
+      "url": "https://doi.org/10.64898/2026.12.22.776055",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Epigenomics"
+      ],
+      "summary": "ASAHI is a slice-based self-supervised transformer that jointly denoises and imputes genome-wide methylation from low-depth WGBS, evaluated on low-depth profiles simulated from a deeply sequenced cohort spanning 39 cell types.",
+      "key_points": [
+        "Outperforms baselines across depths on unseen donors and cell types",
+        "Generalises to an independent WGBS dataset without retraining",
+        "Better preserves cell-type-specific DMR patterns"
+      ],
+      "data": "",
+      "code": "github.com/ylaboratory/ASAHI"
+    },
+    {
+      "id": "10.64898/2026.12.14.773525",
+      "date_added": "2026-12-28",
+      "published": "2026-12-21",
+      "title": "Integrating spatial multi-omics through adaptive microenvironment weighting with SIGMA",
+      "authors": "Wang L, Yang Z, Cai Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.14.773525",
+      "url": "https://doi.org/10.64898/2026.12.14.773525",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Multi-omics"
+      ],
+      "summary": "SIGMA balances spot-specific signal against microenvironmental context and integrates paired and mosaic spatial multi-omics with a multimodal VAE using product-of-experts fusion.",
+      "key_points": [
+        "Improves spatial domain recovery and imputes missing RNA and protein",
+        "On 8 mouse embryo sections with 6 modalities it resolves hindbrain and spine subdomains",
+        "On spatial RNA plus Hi-C brain data it delineates CA1-CA3"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.21.775863",
+      "date_added": "2026-12-28",
+      "published": "2026-12-22",
+      "title": "Pan4NGS: A pangenome-guided framework for germline and somatic variant analysis from short-read whole-genome sequencing",
+      "authors": "Chai Y, Tang X, Yang Z, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.21.775863",
+      "url": "https://doi.org/10.64898/2026.12.21.775863",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Structural variants",
+        "Benchmarking"
+      ],
+      "summary": "Pan4NGS is a Nextflow pipeline that builds a personalised graph per sample from near-T2T pangenome references and combines graph alignment, deep-learning small-variant calling and alignment-free SV genotyping, with modules for CNV, tandem repeats and candidate somatic variants.",
+      "key_points": [
+        "On HG002 at 30x, SNV F1 99.21% and indel F1 96.28%, with fewer errors than BWA-MEM plus DeepVariant",
+        "SV genotyping mean F1 74.8% vs 53.6% for GraphTyper2, though assemblies and panels differed",
+        "Accepts FASTQ, BAM or CRAM"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.10.773140",
+      "date_added": "2026-12-28",
+      "published": "2026-12-16",
+      "title": "Cross-dataset Consensus and Robustness of Tumour-against-Normal Gene Expression in Three Gynaecological Cancers",
+      "authors": "Deshpande H, Misar S, Ebnezer J, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.10.773140",
+      "url": "https://doi.org/10.64898/2026.12.10.773140",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Pan-cancer"
+      ],
+      "summary": "Every GEO series for cervical, ovarian and endometrial cancer was graded as dataset units for whether it can answer the tumour-versus-normal question; eligible units were combined by robust rank aggregation and validated in TCGA against GTEx and TCGA normals.",
+      "key_points": [
+        "Only 43 of 131 dataset units from 116 series could vote",
+        "Consensus up and down gene lists for each cancer; down lists were less robust",
+        "All eight validation tests were met, with the endometrial down list passing narrowly"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.17.772930",
+      "date_added": "2026-12-28",
+      "published": "2026-12-26",
+      "title": "Fusion genes are common, ctDNA-detectable drivers of resistance, and n-of-1 amplification-related CRISPR dependencies in breast cancer",
+      "authors": "Priedigkeit N, Lebron-Torres A, Santos K, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.17.772930",
+      "url": "https://doi.org/10.64898/2026.12.17.772930",
+      "topics": [
+        "Cancer genomics",
+        "Multi-omics",
+        "Structural variants"
+      ],
+      "summary": "The authors integrated RNA-seq of 466 metastatic breast cancer biopsies, fusion-sensitive ctDNA profiling of 973 samples from 454 HR+/HER2- patients and genome-scale CRISPR screens. High-confidence fusion RNAs were found in 89% of patients.",
+      "key_points": [
+        "Most fusions are private but converge on recurrent partner genes and tumour-suppressor loss",
+        "ESR1 rearrangements were the most recurrent plasma-detected rearrangement (9.9%)",
+        "Partners of outlier fusions were enriched for CRISPR dependencies at amplified loci"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.15.774147",
+      "date_added": "2026-12-28",
+      "published": "2026-12-22",
+      "title": "An in-silico pipeline for miRNA therapeutic identification, ranking and functional assessment in solid tumour cancers",
+      "authors": "Golby LJ, Edwards K, James DW, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.15.774147",
+      "url": "https://doi.org/10.64898/2026.12.15.774147",
+      "topics": [
+        "RNA biology",
+        "Cancer genomics",
+        "Computational"
+      ],
+      "summary": "An open-source pipeline combines differential expression, validated targeting, target expression, hallmark enrichment and survival data into one suitability score for miRNA restoration, applied to colorectal and ovarian cancer with limited wet-lab follow-up.",
+      "key_points": [
+        "Recovered known tumour-suppressor miRNAs without manual curation",
+        "Differential expression alone correlated only weakly with final rank",
+        "miR-28-5p reduced viability in two ovarian cancer cell lines"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1016/j.molcel.2026.12.004",
       "date_added": "2026-12-25",
