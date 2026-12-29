@@ -1,13 +1,446 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-28T11:20:00Z",
+  "updated": "2026-12-29T11:30:00Z",
   "retention_days": 90,
   "featured": [
+    "10.1016/j.cell.2026.11.035",
     "10.1038/s41592-026-03381-7",
-    "10.1038/s41592-026-03350-0",
-    "10.1016/j.molcel.2026.12.004"
+    "10.1038/s41592-026-03350-0"
   ],
   "posts": [
+    {
+      "id": "10.1016/j.cell.2026.11.035",
+      "date_added": "2026-12-29",
+      "published": "2026-12-22",
+      "title": "Synapse-seq reveals cytotoxic CD4+ T cell suppression of human antibody responses.",
+      "authors": "Kathuria KR, Liu DD, Mallajosyula V, et al.",
+      "venue": "Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.cell.2026.11.035",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.035",
+      "topics": [
+        "Methods",
+        "Single-cell"
+      ],
+      "summary": "The authors developed Synapse-seq, an image-enabled cell-interaction sorting and transcriptomic profiling approach, and used it on CD4 T-B cell interactions in human spleen organoids. Regulatory T cells interacting with B cells expressed perforin and granzymes, and knocking out cytotoxic genes raised antibody responses. A cytotoxic Treg population was also enriched in people with lupus.",
+      "key_points": [
+        "Synapse-seq profiles interacting cells without cell engineering",
+        "FOXP3+ Tregs engaged with B cells expressed perforin and granzymes A and B",
+        "T cell-specific knockouts of cytotoxic genes increased antibody responses",
+        "Cytotoxic-enriched Treg population larger in SLE patients than in controls"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.cell.2026.11.035.svg",
+        "caption": "Synapse-seq sorts interacting T-B cell pairs from spleen organoids; FOXP3+ Tregs carrying perforin and granzymes limit antibody responses, and cytotoxic-enriched Tregs are more common in lupus.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1093/bioinformatics/btag967",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "SEMGC: Structural enhancement with multi-group consistency for spatial transcriptomics.",
+      "authors": "Ding Y, He R, Zou M, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag967",
+      "url": "https://doi.org/10.1093/bioinformatics/btag967",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Machine learning"
+      ],
+      "summary": "SEMGC is a spatial domain identification framework aimed at low-resolution, spot-based data. A structural position enhancement module refines spatial neighbourhoods, and a multi-group consistency module learns shared features across group spaces. It improved clustering accuracy across several datasets and supported ligand-receptor and marker-gene analyses.",
+      "key_points": [
+        "Refines spatial neighbourhoods and adds spectral position embeddings",
+        "Mutual-information based multi-group consistency",
+        "Checked with marker gene localization and GO enrichment"
+      ],
+      "data": "Zenodo 19160669",
+      "code": "zenodo.org/records/19160669"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag954",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.",
+      "authors": "Do VH, Vuong TL, Vo NS, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag954",
+      "url": "https://doi.org/10.1093/bioinformatics/btag954",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Machine learning"
+      ],
+      "summary": "stGPTNet combines pretrained transcriptomic foundation models with spatial graph modelling to do supervised spatial domain identification. It transfers annotations across samples and platforms, works with limited labels, and carried human-pretrained representations over to mouse tissue.",
+      "key_points": [
+        "Supervised domain identification instead of unsupervised clustering",
+        "Annotation transfer across samples and platforms",
+        "Cross-species transfer from human to mouse"
+      ],
+      "data": "",
+      "code": "github.com/CamiLQDTULab/stGPTNet"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag968",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "bedder: flexible genome interval intersection with user-defined scripting and index-aware streaming.",
+      "authors": "Pedersen BS, Vollger MR, Quinlan AR",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag968",
+      "url": "https://doi.org/10.1093/bioinformatics/btag968",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "bedder is a Rust command-line tool and library for interval intersection from the BEDTools authors. Users customise intersections, output columns and VCF fields with small Python functions, and indexes are used for faster queries.",
+      "key_points": [
+        "Complements BEDTools",
+        "Python scripting on intersection results",
+        "Index-aware streaming and customisable intersection rules"
+      ],
+      "data": "",
+      "code": "github.com/quinlan-lab/bedder-rs"
+    },
+    {
+      "id": "10.1101/gad.354038.126",
+      "date_added": "2026-12-29",
+      "published": "2026-12-24",
+      "title": "Mechanism and key RNA determinants of SARS-CoV-2 Nsp1-induced endonucleolytic cleavage of mRNA.",
+      "authors": "Abaeva IS, Jena AB, Hellen CUT, et al.",
+      "venue": "Genes & Development",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gad.354038.126",
+      "url": "https://doi.org/10.1101/gad.354038.126",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "The authors show that Nsp1, bound to the 40S subunit, cleaves host mRNA by transesterification, with the ribose 2′OH attacking the neighbouring phosphodiester bond. Cleavage needs a guanosine about 10 to 22 nt from the 5′ end and happens in a narrow window upstream of it. SARS-CoV-2 mRNA resists cleavage because of its G position and a pyrimidine-rich upstream stretch.",
+      "key_points": [
+        "Products have 5′OH and 2′,3′-cyclic phosphate ends",
+        "Requires a guanosine ~10-22 nt from the 5′ end",
+        "Viral mRNA escapes through G position and lack of purines at -7/-8"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1158/1078-0432.CCR-26-1615",
+      "date_added": "2026-12-29",
+      "published": "2026-12-23",
+      "title": "Prognostic Impact of 21-Gene Assay and Intrinsic Subtypes on Early and Late Recurrence in HER2-Positive Breast Cancer: N9831 Trial.",
+      "authors": "Eiamprapaporn P, Susiriwatananont T, Li Z, et al.",
+      "venue": "Clinical Cancer Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1158/1078-0432.CCR-26-1615",
+      "url": "https://doi.org/10.1158/1078-0432.CCR-26-1615",
+      "topics": [
+        "Cancer genomics",
+        "Clinical"
+      ],
+      "summary": "In 783 HER2-positive patients from the N9831 trial, gene- and axis-level components of the 21-gene recurrence score were combined with NanoString PAM50 subtypes. Invasion genes predicted early recurrence, while estrogen-axis and risk-group effects on late recurrence differed by arm. No biomarker predicted late recurrence with trastuzumab.",
+      "key_points": [
+        "Invasion axis predicted early recurrence in both arms",
+        "Basal subtype and high Oncotype risk linked to worse early outcome with trastuzumab",
+        "No biomarker predicted late recurrence in trastuzumab-treated patients"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.3389/fimmu.2026.2001458",
+      "date_added": "2026-12-29",
+      "published": "2026-12-11",
+      "title": "Efficacy and safety of immune checkpoint inhibitor-based therapies for bone sarcomas: a systematic review and meta-analysis.",
+      "authors": "Wang X-B, Xu B-P, Chang J-L, et al.",
+      "venue": "Frontiers in Immunology",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.3389/fimmu.2026.2001458",
+      "url": "https://doi.org/10.3389/fimmu.2026.2001458",
+      "topics": [
+        "Chordoma",
+        "Immuno-oncology",
+        "Sarcoma",
+        "Clinical"
+      ],
+      "summary": "A meta-analysis of 31 studies (717 patients) of checkpoint-inhibitor therapy in bone sarcoma found a pooled objective response rate of 11.7%. The pooled ORR for chordoma was 19.4%, with subtype and regimen differences judged exploratory and very low certainty.",
+      "key_points": [
+        "Pooled ORR 11.7%, DCR 48.7%",
+        "Chordoma ORR 19.4% vs 9.4% for osteosarcoma",
+        "Grade 3-5 adverse events in 30.7%"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.23.776368",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "Multiclonal evolution and ongoing genomic instability in multiple myeloma",
+      "authors": "McPherson A, Myers MA, Sereewattanawoot S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.23.776368",
+      "url": "https://doi.org/10.64898/2026.12.23.776368",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Copy number",
+        "Tumour evolution"
+      ],
+      "summary": "Single-cell whole-genome sequencing (DLP+) of 22 myeloma patients, validated in 66 more with single-cell copy-number data, shows clones from a common ancestor that coexisted for years before diagnosis. A subset had ongoing genomic instability, linked to early progression.",
+      "key_points": [
+        "Hyperdiploidy and 1q gain arise as ancestral, subclonal and single-cell events",
+        "Instability: diversifying complex SVs with APOBEC, compound CN events, outlier cells",
+        "Associated with early progression"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.06.771780",
+      "date_added": "2026-12-29",
+      "published": "2026-12-09",
+      "title": "Benchmarking scale, reference-population, and smoothness-frontier sensitivity in spatial cell-type colocalization",
+      "authors": "Park Y, Jung H",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.06.771780",
+      "url": "https://doi.org/10.64898/2026.12.06.771780",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Benchmarking"
+      ],
+      "summary": "Controlled simulations and two breast cancer imaging mass cytometry cohorts show that the choice of reference population and null model can flip cell-type colocalization conclusions, for example fibroblast-CD8 T-cell enrichment to depletion in METABRIC. The authors urge reporting reference, null model, scale and software version.",
+      "key_points": [
+        "Three workflow families compared",
+        "Image-wide permutation often rejects under varying composition",
+        "CRAWDAD v1.0.1 audit found sign reversals across shuffle widths"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.04.02.716219",
+      "date_added": "2026-12-29",
+      "published": "2026-04-06",
+      "title": "sctrial: Participant-Level Differential Analysis for Longitudinal Single-Cell Experiments",
+      "authors": "Vasanthakumari P, Valencia I, Aghmiouni MR, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.04.02.716219",
+      "url": "https://doi.org/10.64898/2026.04.02.716219",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Benchmarking"
+      ],
+      "summary": "sctrial is an open-source Python framework, integrated with scverse, that maps longitudinal, paired and cross-sectional designs to participant-level estimands. In 93 simulation scenarios its change-score implementation held null type I error at 4.5-5.5%, and it was applied to six clinical datasets.",
+      "key_points": [
+        "Difference-in-differences with wild cluster bootstrap and permutation",
+        "5.8-fold faster than limma-voom at 2,000 genes",
+        "Applied to cancer, COVID-19, vaccination and CAR-T datasets"
+      ],
+      "data": "",
+      "code": "omar-lab.com/sctrial"
+    },
+    {
+      "id": "10.64898/2026.12.23.776331",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "Uncertainty-Aware Discovery of Significant Evolutionary Trajectories in Tumor Multi-Phylogenies",
+      "authors": "Bianchin U, Pellegrina L, Vandin F",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.23.776331",
+      "url": "https://doi.org/10.64898/2026.12.23.776331",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Tumour evolution"
+      ],
+      "summary": "MAESTRI finds significantly conserved orderings of somatic alterations across patients from weighted sets of candidate tumour phylogenies, rather than committing to one tree per patient. It uses a null model that captures patient-level dependencies and resampling-based false-discovery control, and was applied to 1315 breast cancer patients and TRACERx lung cancer data.",
+      "key_points": [
+        "Handles uncertainty in phylogenetic reconstruction",
+        "Controls false discoveries on synthetic data where existing methods do not",
+        "Committing to one tree caused false discoveries and missed trajectories"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.22.776155",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "Learning the RNA Off-Target Landscape of Base Editors",
+      "authors": "Harel S, Berlin E, Shmuel-Eidelman M, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.22.776155",
+      "url": "https://doi.org/10.64898/2026.12.22.776155",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning",
+        "RNA modifications"
+      ],
+      "summary": "BE-RNAmap is a deep learning model that predicts RNA off-target editing susceptibility of base editors from sequence and predicted secondary structure. Across 14 editor datasets, the top 0.1% of coding positions had editing indices 8 to 83 times the coding average, and preferences transferred between related editors.",
+      "key_points": [
+        "Deaminase-specific, reproducible hotspots despite sparse individual events",
+        "Models trained on related editors can predict engineered low-off-target variants",
+        "Prioritizes potentially harmful edits such as premature stop codons"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.24.776540",
+      "date_added": "2026-12-29",
+      "published": "2026-12-29",
+      "title": "UTR-CoMap: context-aware joint modeling of translation and stability for rational mRNA design",
+      "authors": "Luo S, Cai J, Zhang S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.24.776540",
+      "url": "https://doi.org/10.64898/2026.12.24.776540",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "UTR-CoMap is a deep learning framework that jointly models ribosome load, translation efficiency and mRNA half-life by combining endogenous transcriptomics with synthetic reporter assays. Joint learning improved translation efficiency prediction in most human and mouse contexts, and a generative pipeline for 5′UTR design highly prioritized the BNT162b2 and mRNA-1273 UTRs.",
+      "key_points": [
+        "Joint learning improved TE prediction in 73/78 human and 67/68 mouse contexts",
+        "Synthetic supervision mainly helps half-life prediction",
+        "Conditional generative 5′UTR design for specific antigen coding sequences"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.27.777027",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "PyraMeth: A Lightweight Framework for Low-Coverage Nanopore 5mC Methylation Quantification",
+      "authors": "Xiao Y, Sheng T, Zhong Z, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.27.777027",
+      "url": "https://doi.org/10.64898/2026.12.27.777027",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read",
+        "Epigenomics"
+      ],
+      "summary": "PyraMeth is a two-stage read-to-site framework that estimates CpG methylation frequencies from low-coverage nanopore data using read-probability distributions and neighbouring-CpG context. Trained on HG002, it improved agreement with WGBS or EM-seq references and kept tumour-normal methylation effects in COLO829 without retraining.",
+      "key_points": [
+        "Clearest gains at low coverage",
+        "Generalized to an independent 2.9x MinION run",
+        "Compact encoder runs offline on consumer laptop GPUs"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.23.776539",
+      "date_added": "2026-12-29",
+      "published": "2026-12-29",
+      "title": "How should sub-cellular spatial transcriptomics be quality controlled? A guideline from a benchmark with injected damage",
+      "authors": "Lin CT, Hsieh C-S",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.23.776539",
+      "url": "https://doi.org/10.64898/2026.12.23.776539",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Benchmarking"
+      ],
+      "summary": "The authors injected synthetic low-quality regions of known position, size and type into 40 Visium HD sections at four sequencing depths to score QC methods. Neighbourhood, section-wide and region tests each failed in a different way, and aggregating to coarser bins before returning verdicts to native bins mitigated all three, with trade-offs.",
+      "key_points": [
+        "Neighbourhood test missed large damaged regions",
+        "Section-wide test removed more intact tissue at low depth",
+        "No approach was best in every condition; settings should follow depth and damage size"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.22.776254",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "Whole-cell RT&Tag uncovers intronic polyadenylated transcripts throughout the human transcriptome",
+      "authors": "Kaya-Okur HS, Khyzha N, Henikoff JG, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.22.776254",
+      "url": "https://doi.org/10.64898/2026.12.22.776254",
+      "topics": [
+        "RNA biology",
+        "Single-cell"
+      ],
+      "summary": "Whole-cell RT&Tag profiles the 3′ ends of poly(A) mRNAs in intact cells without lysis or RNA extraction. Separate amplification of supernatant and bead-bound fractions revealed prematurely cleaved and polyadenylated transcripts, enriched among transcripts passing nuclear speckles and more common at lower expression.",
+      "key_points": [
+        "One-step workflow suited to low input and single cells",
+        "PCPA transcripts enriched near nuclear speckles",
+        "Consistent with competition between splicing and polyadenylation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.23.776394",
+      "date_added": "2026-12-29",
+      "published": "2026-12-28",
+      "title": "Butt-seq of sub-cellular fractions reveals dynamics of the full transcriptome",
+      "authors": "Bryson TD, Carter LM, Ahmad K, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.23.776394",
+      "url": "https://doi.org/10.64898/2026.12.23.776394",
+      "topics": [
+        "RNA biology"
+      ],
+      "summary": "Butt-seq maps nascent RNA 3′-OH ends with TGIRT template-switching, here applied to nascent, nucleoplasmic and cytoplasmic fractions. It inferred export dynamics of rDNA-derived microRNAs and showed that Pol II depletion uniquely upregulated H4C3 in non-nascent fractions, suggesting RNA-processing feedback on histone gene transcription.",
+      "key_points": [
+        "Throughput increased and extended to small RNAs in archival sections",
+        "Export dynamics of rDNA-array microRNAs and an ~80-nt foldback RNA",
+        "Pol I or Pol II depletion reduced S-phase histone transcription in proportion to expression"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1038/s41592-026-03381-7",
       "date_added": "2026-12-28",
