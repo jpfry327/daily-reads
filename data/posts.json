@@ -1,13 +1,480 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-29T11:30:00Z",
+  "updated": "2026-12-30T11:00:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1016/j.cell.2026.11.035",
-    "10.1038/s41592-026-03381-7",
-    "10.1038/s41592-026-03350-0"
+    "10.1016/j.ccell.2026.12.002",
+    "10.1016/j.molcel.2026.12.007",
+    "10.1016/j.cell.2026.11.035"
   ],
   "posts": [
+    {
+      "id": "10.1016/j.ccell.2026.12.002",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "Progenitor-exhausted T cell dynamics and tumor immune architecture distinguish immunotherapy outcomes in non-small cell lung cancer.",
+      "authors": "Choi H, Cho Y, Lee K, et al.",
+      "venue": "Cancer Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.ccell.2026.12.002",
+      "url": "https://doi.org/10.1016/j.ccell.2026.12.002",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Spatial",
+        "Immuno-oncology"
+      ],
+      "summary": "The authors combined single-cell profiling of 100 lung samples with spatial analysis and longitudinal blood single-cell and TCR sequencing before and after checkpoint blockade. They found a cytotoxic-biased CD8 T cell state related to progenitor-exhausted T cells (Tpex) in both tumour and blood, and Tpex-linked clonotypes expanded preferentially in patients who benefited.",
+      "key_points": [
+        "Cytotoxic-biased CD8 T cell state related to Tpex found in tumour and blood",
+        "Tpex and the cytotoxic-biased state share clonotypes",
+        "Tpex-associated clonotypes expanded in the cytotoxic-biased state in patients with clinical benefit",
+        "In an independent spatial cohort, Tpex and B-lineage signals co-occurred more often in benefit patients"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.ccell.2026.12.002.svg",
+        "caption": "Tpex-like and cytotoxic-biased CD8 T cells sit in the tumour near B-lineage signal and share clonotypes with blood, where Tpex clonotypes expand in patients who benefit from checkpoint blockade.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.molcel.2026.12.007",
+      "date_added": "2026-12-30",
+      "published": "2026-12-24",
+      "title": "PreciCE: Precision engineering of cell fates via data-driven multi-gene control of transcriptional networks.",
+      "authors": "Magnusson JP, Roohani Y, Stauber D, et al.",
+      "venue": "Molecular Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.molcel.2026.12.007",
+      "url": "https://doi.org/10.1016/j.molcel.2026.12.007",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "The authors built bidirectional CRISPR systems (dCas12a, Cas13d, dCas9) that activate and repress several genes at once, and a machine-learning algorithm that uses scRNA-seq data to predict which perturbation sets convert one cell type into another. Predicted modulation of six transcription factors programmed human pluripotent stem cells into posterior second heart field mesoderm progenitors.",
+      "key_points": [
+        "Bidirectional CRISPR systems activate and repress multiple genes simultaneously",
+        "ML algorithm on scRNA-seq predicts perturbation sets for a target cell state",
+        "PreciCE suppressed alternative fates during early differentiation",
+        "Six predicted transcription factors programmed hPSCs into posterior second heart field mesoderm"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.molcel.2026.12.007.svg",
+        "caption": "A scRNA-seq-trained algorithm picks which transcription factors to activate or repress with dCas12a, Cas13d and dCas9 to convert hPSCs into posterior second heart field mesoderm.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1101/gr.282171.126",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "Diversity and genomic organization of non-B DNA motifs in haplotype-resolved human genome assemblies.",
+      "authors": "Turco A, Boev N, Kumar S",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.282171.126",
+      "url": "https://doi.org/10.1101/gr.282171.126",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Long-read",
+        "Structural variants"
+      ],
+      "summary": "Using 130 haplotype-resolved assemblies from 65 people, the authors mapped six classes of non-B DNA motifs and scored their predicted structural stability. Motif abundance and stability vary between individuals and populations, with structure-specific enrichment in centromeres, segmental duplications, SV breakpoints and mobile element insertions.",
+      "key_points": [
+        "130 haplotype-resolved assemblies from 65 individuals analysed",
+        "Six non-B DNA motif classes separated into stable and unstable structures",
+        "Population-level variation in motif abundance and predicted stability",
+        "Enrichment in centromeres, segmental duplications, SV breakpoints and mobile elements"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gr.281028.125",
+      "date_added": "2026-12-30",
+      "published": "2026-12-28",
+      "title": "Predicting cell type-specific coverage profiles from DNA sequence.",
+      "authors": "Linder J, Yuan H, Kelley DR",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.281028.125",
+      "url": "https://doi.org/10.1101/gr.281028.125",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning",
+        "Isoforms"
+      ],
+      "summary": "The authors extended the Borzoi sequence model by training on single-cell 3'-seq profiles from Tabula Sapiens, Tabula Muris and the Adult Brain Atlas, aggregated by cell type. The new model, Borzoi Prime, interprets variants across diverse cell types and improves prediction of cell- and tissue-specific alternative polyadenylation.",
+      "key_points": [
+        "Borzoi Prime trained on cell type-aggregated single-cell 3'-seq profiles",
+        "Variant interpretation across cell types from erythrocytes to microglia",
+        "Better prediction of cell- and tissue-specific alternative polyadenylation",
+        "In silico mutagenesis of 3' UTRs reveals learned determinants of cell type-specific regulation"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gr.282468.126",
+      "date_added": "2026-12-30",
+      "published": "2026-12-28",
+      "title": "Single-cell lineage prediction and cell-state transition marker discovery with the spatiotemporal dynamic deep learning framework scLineagePred.",
+      "authors": "Wang H, Tang Z, Wang L, et al.",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.282468.126",
+      "url": "https://doi.org/10.1101/gr.282468.126",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "scLineagePred is a deep learning framework that predicts cell lineage progression from time-resolved single-cell data lacking clonal labels. It uses dynamic optimal transport to build pseudoclonal trajectories, then a spatiotemporal model to forecast fate from partial trajectories and to prioritise transition markers.",
+      "key_points": [
+        "Dynamic optimal transport reconstructs pseudoclonal trajectories without clonal labels",
+        "Predicts fate using only cells observed up to the prediction point",
+        "Perturbing latent dynamics ranks candidate transition markers and pathways",
+        "Tested on five real single-cell data sets with higher accuracy than existing methods"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gr.281939.126",
+      "date_added": "2026-12-30",
+      "published": "2026-12-28",
+      "title": "Transformer-based Hi-C upscaling reveals 3D genome structure at low-resolution sequencing.",
+      "authors": "Li C, Mowlaei ME, Ni L, et al.",
+      "venue": "Genome Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gr.281939.126",
+      "url": "https://doi.org/10.1101/gr.281939.126",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Machine learning",
+        "Epigenomics"
+      ],
+      "summary": "TRUHiC is a transformer-based generative method that augments low-depth Hi-C data. It improves identification of TADs and loops across cell lines and species, and a pretrained model for lymphoblastoid cell lines is provided for transfer to other contexts.",
+      "key_points": [
+        "Deep generative upscaling of low-coverage Hi-C contact maps",
+        "More reliable TAD and loop calls in several cell lines and species",
+        "Validated against an independent ultra-high-resolution data set from the same individual",
+        "Pretrained TRUHiC-LCL model released"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1093/bioinformatics/btag982",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "scUSALT: A Unified Structure- and Alignment-Aware Framework for scRNA-seq to scATAC-seq Label Transfer.",
+      "authors": "Chen X, Wu J, Hu H, et al.",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag982",
+      "url": "https://doi.org/10.1093/bioinformatics/btag982",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "scUSALT transfers cell-type labels from annotated scRNA-seq references to unlabelled scATAC-seq cells by learning a shared latent space with cross-modal anchor alignment, domain-adversarial alignment and graph contrastive learning. It matched or beat six baselines on paired, unpaired and cross-platform data.",
+      "key_points": [
+        "Cross-modal label transfer from scRNA-seq to scATAC-seq",
+        "Two-level anchor alignment plus domain-adversarial alignment",
+        "Competitive or superior to six baselines on paired, unpaired and cross-platform data"
+      ],
+      "data": "",
+      "code": "github.com/chenxin1232/scUSALT"
+    },
+    {
+      "id": "10.1093/bioinformatics/btag965",
+      "date_added": "2026-12-30",
+      "published": "2026-12-28",
+      "title": "CellChatESS: efficient signal streaming for CellChat inference.",
+      "authors": "Deng Z, Zhang F, Qin Q",
+      "venue": "Bioinformatics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/bioinformatics/btag965",
+      "url": "https://doi.org/10.1093/bioinformatics/btag965",
+      "topics": [
+        "Methods",
+        "Single-cell",
+        "Computational",
+        "Benchmarking"
+      ],
+      "summary": "CellChatESS is an R/Rcpp reimplementation of the CellChat inference workflow that selects interaction-referenced genes before densification and caches bootstrap summaries. It reproduces CellChat outputs while running much faster.",
+      "key_points": [
+        "Median 27.5-fold running-time speed-up over CellChat across 216 paired runs",
+        "Maximum absolute probability difference of about 1e-16",
+        "Exact agreement in empirical p-values and aggregate counts"
+      ],
+      "data": "",
+      "code": "github.com/Blake-Deng/CellChatESS"
+    },
+    {
+      "id": "10.64898/2026.12.28.777212",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "EagleC2 enables genome-wide detection of subkilobase structural variations from chromatin interaction data",
+      "authors": "Xue F, Shi D, Liu Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.28.777212",
+      "url": "https://doi.org/10.64898/2026.12.28.777212",
+      "topics": [
+        "Methods",
+        "Structural variants",
+        "Single-cell",
+        "Machine learning"
+      ],
+      "summary": "EagleC2 combines a lightweight fully convolutional network with ensemble learning to call structural variants from Hi-C-type data at bin sizes down to 10 bp. It beats existing Hi-C-based callers, finds SVs missed by whole-genome sequencing callers in repeats, and in glioblastoma single-cell Hi-C reveals SV-defined subpopulations and ecDNA changes.",
+      "key_points": [
+        "Detects SVs at bin sizes as small as 10 bp",
+        "Higher precision and recall than existing Hi-C-based methods",
+        "Finds germline SVs of about 100 bp and SVs missed by WGS callers",
+        "Single-cell Hi-C in glioblastoma shows SV-defined subpopulations and ecDNA changes"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.18.775209",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "A computational framework for identifying cancer patients genomically predisposed to acquire specific actionable events",
+      "authors": "Lösch A, Böhme D, Hu YL, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.18.775209",
+      "url": "https://doi.org/10.64898/2026.12.18.775209",
+      "topics": [
+        "Cancer genomics",
+        "Tumour evolution",
+        "Computational",
+        "Clinical"
+      ],
+      "summary": "The authors trained cancer-type-specific Mutual Hazard Networks on more than 15,000 primary tumour profiles from MSK-CHORD (breast, colorectal, lung, pancreas, prostate) and used forward simulation to score how likely each absent genomic event is to arise soon. The scores tracked events seen later in metastases and, in some cases, clinical outcome.",
+      "key_points": [
+        "Progression models trained on over 15,000 primary tumours in five cancer types",
+        "Patient-specific risk scores for events not yet present",
+        "Scores associated with alterations seen later in metastases and with subclonal events",
+        "Risk linked to overall outcome in 11 of 20 testable cases and to post-treatment outcome in 4 of 30"
+      ],
+      "data": "MSK-CHORD",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.05.08.723931",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "Machine Learning Analysis to Define Cell Lineage in Leiomyosarcoma",
+      "authors": "van IJzendoorn DGP, Przybyl J, Hastie T, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.05.08.723931",
+      "url": "https://doi.org/10.64898/2026.05.08.723931",
+      "topics": [
+        "Cancer genomics",
+        "Sarcoma",
+        "Epigenomics",
+        "Machine learning"
+      ],
+      "summary": "The authors profiled DNA methylation in 49 normal smooth muscle samples and trained a random forest to separate vessel-wall from myometrial smooth muscle, then applied it to 67 leiomyosarcomas with RNA-seq. The methylation lineage signature tracked site of origin, with exceptions, and tumours with a vessel signature showed more PD-1 pathway activation and immune signal.",
+      "key_points": [
+        "EPIC methylation of 49 normal smooth muscle samples used to train a random forest",
+        "Classifier applied to 67 leiomyosarcomas with matched RNA-seq",
+        "Signature correlated with site of origin, with some exceptions",
+        "Vessel-like tumours showed higher PD-1 pathway activation and immune-cell signatures"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.07.771142",
+      "date_added": "2026-12-30",
+      "published": "2026-12-25",
+      "title": "Improved global accuracy in RNA structure prediction with Nucleo",
+      "authors": "Joshi CK, Porebski PJ, Lee Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.07.771142",
+      "url": "https://doi.org/10.64898/2026.12.07.771142",
+      "topics": [
+        "RNA biology",
+        "Computational",
+        "Machine learning",
+        "Benchmarking"
+      ],
+      "summary": "Nucleo is an RNA and RNA-complex co-folding model built on AlphaFold 3 and Protenix with RNA-specific alignments, templates, constraints and self-distillation from over 800,000 predicted RNA structures. It improves on both on a 60-structure benchmark and ranked first in the blind CASP17 assessment.",
+      "key_points": [
+        "Builds on AlphaFold 3 and Protenix with RNA-specific modules",
+        "Self-distillation expands scarce PDB training data nearly 150-fold",
+        "Better global accuracy on a benchmark of 60 challenging RNA structures",
+        "Ranked first by CASP Z-score in CASP17; agentic workflow adds further gains"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.23.776515",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "Complete Long Fragment Read (cLFR): A method for analyzing millions of single molecule full-length mRNA transcripts",
+      "authors": "Zhang X, Cai Y, Liang S, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.23.776515",
+      "url": "https://doi.org/10.64898/2026.12.23.776515",
+      "topics": [
+        "Methods",
+        "Isoforms",
+        "Splicing",
+        "Resource"
+      ],
+      "summary": "cLFR is a library preparation method that UMI-barcodes full-length cDNA, fragments and circularises it, so short reads sharing a barcode can be assembled into full-length transcripts. More than 60 million transcripts can be assembled from one flowcell, shown on UHRR, HG002 and ERCC samples.",
+      "key_points": [
+        "Co-barcoded short reads assemble into single-molecule full-length transcripts",
+        "Over 60 million transcripts per flowcell, up to 16 samples multiplexed",
+        "Demonstrated on UHRR, GIAB HG002 and ERCC controls",
+        "Aimed at splicing, gene fusions and transcript editing"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.21.775390",
+      "date_added": "2026-12-30",
+      "published": "2026-12-23",
+      "title": "An interactive browser for pangenome reference graphs",
+      "authors": "Bu X, Turner D, Massarat AR, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.21.775390",
+      "url": "https://doi.org/10.64898/2026.12.21.775390",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Resource"
+      ],
+      "summary": "The UCSD Pangenome Browser displays HPRC release 2 pangenome graphs for requested genes or regions alongside annotation tracks, using a new linear layout algorithm. It also renders assembly-specific gene annotations, local ancestry inferences and population metadata, and works with GRCh38 and T2T-CHM13 coordinates.",
+      "key_points": [
+        "Interactive display of HPRC release 2 graphs at several resolutions",
+        "Novel linear layout algorithm",
+        "Shows assembly-specific annotations, local ancestry and population metadata",
+        "Compatible with GRCh38 and T2T-CHM13"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.27.777020",
+      "date_added": "2026-12-30",
+      "published": "2026-12-28",
+      "title": "GeneField discovers shared gene expression gradients with spatially varying directions",
+      "authors": "Hu Y, Li X, Jin T, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.27.777020",
+      "url": "https://doi.org/10.64898/2026.12.27.777020",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Computational"
+      ],
+      "summary": "GeneField reports each shared spatial gradient as a region, a gene group and a direction field that can vary across the region. It recovered all three in 78% of simulated programs versus at most 36% for other methods, and in head and neck, gastric and liver cancers its fields followed tumour boundaries and lymphoid niches.",
+      "key_points": [
+        "Reports region, gene group and direction together",
+        "78% of preset programs fully recovered in 336 simulated slices",
+        "Directions followed tumour boundaries in 20 of 21 head and neck cancers",
+        "Fields located lymphoid niches in hepatocellular carcinomas after immunotherapy"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.28.777211",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "GRACE: Spatial Domain Identification in Serial Sections via Spatial Expression Gradient Graph and Continual Learning",
+      "authors": "Zhang M, Wu H, Pan Y, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.28.777211",
+      "url": "https://doi.org/10.64898/2026.12.28.777211",
+      "topics": [
+        "Methods",
+        "Spatial",
+        "Machine learning",
+        "Computational"
+      ],
+      "summary": "GRACE identifies spatial domains across serial tissue sections by combining a 3D spatial expression gradient graph within slices with continual learning across adjacent slices. It outperforms existing methods across platforms and highlights invasive stromal niches in breast cancer and cell-cell communication in colorectal cancer.",
+      "key_points": [
+        "3D expression gradient graph captures within-slice variation",
+        "Continual learning enforces consistency across adjacent slices",
+        "Better performance than state-of-the-art methods across ST platforms",
+        "Identifies invasive stromal niches in breast cancer"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.17.774854",
+      "date_added": "2026-12-30",
+      "published": "2026-12-29",
+      "title": "A contextual transformer framework for joint molecular state inference across cancers",
+      "authors": "Zhang T, Mardinoglu A",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.17.774854",
+      "url": "https://doi.org/10.64898/2026.12.17.774854",
+      "topics": [
+        "Cancer genomics",
+        "Multi-omics",
+        "Machine learning",
+        "Pan-cancer"
+      ],
+      "summary": "The authors built a contextual transformer that uses RNA expression, paired reference profiles and patient-specific measurements to infer joint distributions of unmeasured protein signals. It was trained on 5,777 TCGA patients across 21 cancer types with paired RPPA data, and beat Ridge-Gaussian, DeepGxP-Gaussian and scVAEIT.",
+      "key_points": [
+        "5,777 patients across 21 cancer types with paired RNA and RPPA data",
+        "Outperformed Ridge-Gaussian, DeepGxP-Gaussian and scVAEIT on 1,172 evaluation patients",
+        "References helped most when the target cancer type was held out",
+        "Recovered HER2-EGFR phosphorylation and a PI3K/AKT pathway score"
+      ],
+      "data": "",
+      "code": ""
+    },
     {
       "id": "10.1016/j.cell.2026.11.035",
       "date_added": "2026-12-29",

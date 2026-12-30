@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#2B3138">PreciCE: predicted multi-gene control</text>
+<!-- ML -->
+<rect x="170" y="46" width="300" height="50" rx="10" fill="#fff" stroke="#D98A00" stroke-width="3"/>
+<text x="320" y="67" text-anchor="middle" font-size="14" font-weight="700" fill="#D98A00">ML on scRNA-seq</text>
+<text x="320" y="86" text-anchor="middle" font-size="13" fill="#2B3138">predicts perturbation sets</text>
+<path d="M320 96 V120" stroke="#D98A00" stroke-width="3"/><polygon points="312,118 328,118 320,130" fill="#D98A00"/>
+<!-- TFs -->
+<g font-size="13" fill="#2B3138" text-anchor="middle">
+<rect x="164" y="134" width="52" height="38" rx="6" fill="#fff" stroke="#8A949E" stroke-width="2"/><text x="190" y="158">TF</text>
+<rect x="244" y="134" width="52" height="38" rx="6" fill="#fff" stroke="#8A949E" stroke-width="2"/><text x="270" y="158">TF</text>
+<rect x="324" y="134" width="52" height="38" rx="6" fill="#fff" stroke="#8A949E" stroke-width="2"/><text x="350" y="158">TF</text>
+<rect x="404" y="134" width="52" height="38" rx="6" fill="#fff" stroke="#8A949E" stroke-width="2"/><text x="430" y="158">TF</text>
+</g>
+<text x="480" y="158" font-size="13" fill="#8A949E">Six TFs in all</text>
+<!-- activate / repress -->
+<g stroke-width="4" fill="none"><path d="M190 208 V184" stroke="#3C9A2E"/><path d="M270 184 V208" stroke="#C8323F"/><path d="M350 208 V184" stroke="#3C9A2E"/><path d="M430 184 V208" stroke="#C8323F"/></g>
+<g fill="#3C9A2E"><polygon points="182,188 198,188 190,174"/><polygon points="342,188 358,188 350,174"/></g>
+<g stroke="#C8323F" stroke-width="4"><path d="M260 182 H280"/><path d="M420 182 H440"/></g>
+<text x="480" y="192" font-size="13" fill="#3C9A2E" font-weight="700">Activate</text>
+<text x="480" y="212" font-size="13" fill="#C8323F" font-weight="700">Repress</text>
+<!-- tools -->
+<rect x="150" y="210" width="330" height="40" rx="10" fill="#F4F6F8" stroke="#8A949E" stroke-width="2"/>
+<text x="315" y="235" text-anchor="middle" font-size="14" fill="#2B3138">dCas12a · Cas13d · dCas9</text>
+<!-- cells -->
+<ellipse cx="90" cy="324" rx="58" ry="42" fill="#E8F0FA" stroke="#1E5FA8" stroke-width="3"/>
+<text x="90" y="321" text-anchor="middle" font-size="14" font-weight="700" fill="#1E5FA8">Human</text>
+<text x="90" y="339" text-anchor="middle" font-size="14" font-weight="700" fill="#1E5FA8">PSC</text>
+<ellipse cx="540" cy="324" rx="86" ry="52" fill="#FBEAEC" stroke="#C8323F" stroke-width="3"/>
+<text x="540" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#C8323F">Posterior second</text>
+<text x="540" y="330" text-anchor="middle" font-size="13" font-weight="700" fill="#C8323F">heart field</text>
+<text x="540" y="348" text-anchor="middle" font-size="13" font-weight="700" fill="#C8323F">mesoderm</text>
+<path d="M156 324 H430" stroke="#8A949E" stroke-width="3"/><polygon points="428,315 446,324 428,333" fill="#8A949E"/>
+<text x="296" y="312" text-anchor="middle" font-size="13" fill="#2B3138">Fate converted</text>
+<path d="M315 252 V292" stroke="#8A949E" stroke-width="2" stroke-dasharray="4 3"/>
+</svg>
