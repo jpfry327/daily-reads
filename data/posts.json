@@ -1,13 +1,410 @@
 {
   "site": "Daily Reads",
-  "updated": "2026-12-30T11:00:00Z",
+  "updated": "2026-12-31T11:00:00Z",
   "retention_days": 90,
   "featured": [
-    "10.1016/j.ccell.2026.12.002",
-    "10.1016/j.molcel.2026.12.007",
-    "10.1016/j.cell.2026.11.035"
+    "10.1016/j.cell.2026.11.039",
+    "10.1016/j.ccell.2026.12.003",
+    "10.1016/j.ccell.2026.12.002"
   ],
   "posts": [
+    {
+      "id": "10.1016/j.cell.2026.11.039",
+      "date_added": "2026-12-31",
+      "published": "2026-12-30",
+      "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+      "authors": "Humphrey J, Oku S, Byrska-Bishop M, et al.",
+      "venue": "Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.cell.2026.11.039",
+      "url": "https://doi.org/10.1016/j.cell.2026.11.039",
+      "topics": [
+        "Methods",
+        "Resource",
+        "Multi-omics",
+        "Splicing"
+      ],
+      "summary": "The NYGC ALS Consortium released whole-genome sequencing from 4,746 donors and bulk RNA-seq from 2,574 samples covering 8 brain and spinal cord regions from 695 donors. The variant catalogue, expression and splicing analyses and QTL mapping are all made public.",
+      "key_points": [
+        "Variant catalogue spans small variants, structural variants and short tandem repeats; likely pathogenic mutations in 15.6% of ALS cases",
+        "Expression and splicing analysis shows shared and region-specific features, with microglial and T cell dysregulation in the spinal cord",
+        "Expression and splicing QTL mapping links 6 ALS risk loci; allele-specific analysis finds expression effects for C9orf72 and OPTN",
+        "All data are immediately public"
+      ],
+      "data": "NYGC ALS Consortium data, publicly available",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.cell.2026.11.039.svg",
+        "caption": "Whole genomes and regional RNA-seq from brain and spinal cord feed a variant catalogue, expression and splicing analysis, and QTL mapping at 6 ALS risk loci.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1016/j.ccell.2026.12.003",
+      "date_added": "2026-12-31",
+      "published": "2026-12-30",
+      "title": "Spatially resolved blood-brain barrier stability states across gliomas and brain metastases.",
+      "authors": "Forero A, Pirani A, De S, et al.",
+      "venue": "Cancer Cell",
+      "type": "Article",
+      "tier": 1,
+      "doi": "10.1016/j.ccell.2026.12.003",
+      "url": "https://doi.org/10.1016/j.ccell.2026.12.003",
+      "topics": [
+        "Cancer genomics",
+        "Single-cell",
+        "Spatial",
+        "Multi-omics"
+      ],
+      "summary": "The authors integrated single-cell and spatial transcriptomics from glioblastoma, low-grade diffuse gliomas and brain metastases to define tumour-associated neurovascular states. Endothelial cells form a continuum from barrier-specialised to vascular-remodelling states, and a barrier stability axis separates tumour types.",
+      "key_points": [
+        "Brain metastases converge on low-stability endothelium marked by MFSD2A loss and PLVAP gain",
+        "Glioblastomas keep barrier-associated programs, but unevenly within single tumours",
+        "Low-stability regions show more plasma-protein extravasation",
+        "VEGF-A blockade transiently shifts vessels toward a barrier-specialised phenotype"
+      ],
+      "data": "",
+      "code": "",
+      "figure": {
+        "kind": "illustration",
+        "src": "img/10.1016_j.ccell.2026.12.003.svg",
+        "caption": "A barrier stability axis runs from barrier-specialised to vascular-remodelling endothelium, with metastases at the leaky end and glioblastoma uneven, and VEGF-A blockade nudging vessels back.",
+        "credit": "Illustration by Claude, based on the paper's abstract"
+      }
+    },
+    {
+      "id": "10.1093/nar/gkag1398",
+      "date_added": "2026-12-31",
+      "published": "2026-11-23",
+      "title": "eTRex reveals oncogenic transcriptional regulatory programs across human cancers.",
+      "authors": "Lu Y, Yang Y, Gao Y, et al.",
+      "venue": "Nucleic Acids Research",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1093/nar/gkag1398",
+      "url": "https://doi.org/10.1093/nar/gkag1398",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Epigenomics",
+        "Pan-cancer"
+      ],
+      "summary": "eTRex is a variational Bayesian hierarchical model that infers transcriptional regulator activity from ATAC-seq. Applied to 4,819 cancer-related ATAC-seq datasets from cell-line models across 19 cancer types, it gives a pan-cancer atlas of regulator profiles that keep the context of each dataset.",
+      "key_points": [
+        "Shared systems across cancers include AP-1 factors, SWI/SNF remodelers and CTCF/cohesin-associated architecture",
+        "Also recovers programs that separate cancer types, lineages and molecular subtypes",
+        "Flags understudied regulators as candidates",
+        "Checked against independent CRISPR screens, somatic mutation and transcriptomic data"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1016/j.xgen.2026.101462",
+      "date_added": "2026-12-31",
+      "published": "2026-12-30",
+      "title": "An atlas of expressed transcripts in the prenatal and postnatal human cortex.",
+      "authors": "Bamford R, Leung C, Chundru K, et al.",
+      "venue": "Cell Genomics",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1016/j.xgen.2026.101462",
+      "url": "https://doi.org/10.1016/j.xgen.2026.101462",
+      "topics": [
+        "RNA biology",
+        "Long-read",
+        "Isoforms",
+        "Splicing"
+      ],
+      "summary": "Long-read transcriptome sequencing of human cortex from 6 weeks post-conception to 83 years identified thousands of novel transcripts, with different transcript diversity before and after birth. Many have high coding potential, and some have peptides detected in proteomic data.",
+      "key_points": [
+        "Thousands of novel transcripts; prenatal and postnatal cortex differ in transcript diversity",
+        "Many uncharacterised transcripts are likely coding, supported by mass-spec peptides",
+        "Novel coding sequences are conserved and overlap de novo mutations in neurodevelopmental disorder genes",
+        "Annotations released as a resource"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1101/gad.354139.126",
+      "date_added": "2026-12-31",
+      "published": "2026-12-30",
+      "title": "Decoding the BRCA2 reversion principles underlying PARP inhibitor resistance.",
+      "authors": "Horacek A, Kueper J, Lu Y, et al.",
+      "venue": "Genes & Development",
+      "type": "Article",
+      "tier": 2,
+      "doi": "10.1101/gad.354139.126",
+      "url": "https://doi.org/10.1101/gad.354139.126",
+      "topics": [
+        "Cancer genomics"
+      ],
+      "summary": "Using an isogenic cell system and CRISPR editing, the authors define what governs BRCA2 reversion mutations, a major route to PARP inhibitor resistance. Local sequence context shapes which reading-frame restorations occur, and domain architecture decides which are selected as resistant.",
+      "key_points": [
+        "Two restoration routes: DNA-level reading frame restoration and transcript-level rescue by alternative splicing",
+        "Exon 11 restoration includes large genomic deletions and recurrent splice isoforms that bypass loss of the canonical donor",
+        "Aims at a predictive code for resistance-conferring reversions"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.1177/15578100261520850",
+      "date_added": "2026-12-31",
+      "published": "2026-12-30",
+      "title": "Cross-Cohort Evidence-Layer Integration of Public Transcriptomic and Proteomic Data Prioritizes Immune/Interferon and TBXT-Linked Programs in Chordoma.",
+      "authors": "Caribé Sena A, Santana M, de Oliveira Cruz J, et al.",
+      "venue": "OMICS",
+      "type": "Article",
+      "tier": null,
+      "doi": "10.1177/15578100261520850",
+      "url": "https://doi.org/10.1177/15578100261520850",
+      "topics": [
+        "Chordoma",
+        "Computational",
+        "Multi-omics",
+        "Immuno-oncology"
+      ],
+      "summary": "The authors integrated eight public transcriptomic and proteomic chordoma datasets without merging matrices. The DNA methylation-defined chordoma_I subtype had higher immune/interferon scores and lower TBXT expression than chordoma_C, though a held-out primary-recurrent check did not replicate after correction.",
+      "key_points": [
+        "chordoma_I (n=23) vs chordoma_C (n=9) in GSE230168: higher immune/interferon, lower TBXT; association only",
+        "TBXT blockade reduced chordoma-identity and proliferative programs; palbociclib reduced E2F and G2/M scores in xenografts",
+        "Six primary-recurrent pairs were statistically null (FDR 0.529); proteomic coverage of the TBXT-linked program was zero",
+        "Authors state the findings are not prognostic or treatment-guiding"
+      ],
+      "data": "Public GEO datasets incl. GSE230168, GSE312699; PRIDE PXD025894",
+      "code": ""
+    },
+    {
+      "id": "10.1101/2025.11.24.690257",
+      "date_added": "2026-12-31",
+      "published": "2025-11-27",
+      "title": "Mapping spatial gradients in spatial transcriptomics data with score matching",
+      "authors": "Wang A, Geman D, Chitra U, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.1101/2025.11.24.690257",
+      "url": "https://doi.org/10.1101/2025.11.24.690257",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Machine learning"
+      ],
+      "summary": "SLOPER models transcript locations with an inhomogeneous Poisson point process and uses score matching to learn a spatial gradient per gene, then integrates them into spatial potential functions describing axes of continuous variation. It works on sequencing- and imaging-based spatial data without cell segmentation. This is a revised version (v2).",
+      "key_points": [
+        "Learns continuous spatial gradients rather than assuming one spatial axis",
+        "Segmentation-free for imaging-based data",
+        "Improves tissue organisation, spatially variable gene modules and cell-state gradients over existing methods"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.11.773232",
+      "date_added": "2026-12-31",
+      "published": "2026-12-18",
+      "title": "Beyond the noisy ground truth: when do in silico predictions outperform spatial transcriptomics observations?",
+      "authors": "Vert J-P",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.11.773232",
+      "url": "https://doi.org/10.64898/2026.12.11.773232",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Spatial",
+        "Benchmarking"
+      ],
+      "summary": "Spatial transcriptomics measurements are noisy, low-count samples, so a histology-based prediction can be closer to the truth than the measurement it is scored against. The author derives a criterion, testable from observed data, for when prediction beats measurement. This is a revised version (v2).",
+      "key_points": [
+        "Prediction-measurement correlation factorises into the product of each one's correlation with the truth",
+        "Prediction beats Visium for 35-71% of genes when trained on the same slide, 27% across patients, and 18-32% zero-shot",
+        "On Xenium the zero-shot prediction wins for 8% of genes (5,000-gene panel) and 2% with standard panels"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.09.27.754849",
+      "date_added": "2026-12-31",
+      "published": "2026-10-07",
+      "title": "AmbiDose: per-cell removal budgets for ambient RNA contamination",
+      "authors": "Li Z, James A, Li S",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.09.27.754849",
+      "url": "https://doi.org/10.64898/2026.09.27.754849",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell"
+      ],
+      "summary": "AmbiDose is a Python package for ambient RNA removal in droplet single-cell and single-nucleus RNA-seq. It sets a per-cell removal budget from an empty-droplet profile and subtracts counts in two stages that protect lineage markers. This is a revised version (v2).",
+      "key_points": [
+        "Removed 96.5% of cross-species UMIs in a human-mouse mixture while keeping 99.999% of same-species UMIs",
+        "Lowered marker leakage in kidney-tumour and fetal-liver cohorts with no count inflation",
+        "Integrates with Scanpy"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.24.772771",
+      "date_added": "2026-12-31",
+      "published": "2026-12-30",
+      "title": "Accurate detection of 8-oxoguanosine from nanopore direct RNA sequencing using an attention-based neural network",
+      "authors": "Shi Z-X, Wu S, Zhou H-X, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.24.772771",
+      "url": "https://doi.org/10.64898/2026.12.24.772771",
+      "topics": [
+        "RNA biology",
+        "RNA modifications",
+        "Long-read",
+        "Machine learning"
+      ],
+      "summary": "PoreFormer-RNA is a dual-branch attention network that combines current waveforms with basecaller-derived features to classify reads containing 8-oxoguanosine. Training data came from engineered RNA adapters carrying guanosine or 8-oxo-G at a defined position.",
+      "key_points": [
+        "98.64% balanced accuracy on held-out reads and 97.93% on 2.44 million reads from a second batch",
+        "Beat a current-only model (96.62%)",
+        "Per-window current normalisation improved cross-batch transfer; shown on adapters, not native RNA"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.08.08.743679",
+      "date_added": "2026-12-31",
+      "published": "2026-08-18",
+      "title": "scFair: Geometry-Aware Gene Budgets and Same-Rank Extension for Highly Variable Gene Selection",
+      "authors": "Li Z, James A, Li S",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.08.08.743679",
+      "url": "https://doi.org/10.64898/2026.08.08.743679",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell",
+        "Benchmarking"
+      ],
+      "summary": "scFair replaces the fixed ~2,000-gene cutoff for highly variable gene selection with a geometry-based gene budget plus specificity-gated marker selection. It was evaluated on 18 labelled scRNA-seq datasets.",
+      "key_points": [
+        "A 2,000-gene cutoff was ARI-optimal on only 1 of 18 datasets",
+        "Macro marker recall rose by 0.104 at a mean of about 2,000 genes",
+        "Clustering agreement changed little and fell on some datasets"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.01.29.702677",
+      "date_added": "2026-12-31",
+      "published": "2026-01-30",
+      "title": "ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays",
+      "authors": "Singh J, Lee W-h, Yu G, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.01.29.702677",
+      "url": "https://doi.org/10.64898/2026.01.29.702677",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Epigenomics",
+        "Machine learning"
+      ],
+      "summary": "ARUNA is a self-supervised framework that reconstructs genome-wide methylomes from sparse RRBS data, learning local co-methylation and cross-sample covariation from public WGBS, without paired data or retraining.",
+      "key_points": [
+        "Outperforms state-of-the-art methods on held-out donors, tissues and independent datasets",
+        "In Down syndrome placenta, upscaling recovered candidate DMRs in CpG-poor loci RRBS does not cover"
+      ],
+      "data": "",
+      "code": "github.com/ylaboratory/ARUNA"
+    },
+    {
+      "id": "10.64898/2026.08.01.742250",
+      "date_added": "2026-12-31",
+      "published": "2026-08-06",
+      "title": "PGViS: Personal Genome Variant interpretation Score for lung cancer genomes",
+      "authors": "Surana P, Dutta P, Boffetta P, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.08.01.742250",
+      "url": "https://doi.org/10.64898/2026.08.01.742250",
+      "topics": [
+        "Cancer genomics",
+        "Computational",
+        "Machine learning"
+      ],
+      "summary": "PGViS scores each patient's non-coding germline regulatory burden in non-small cell lung cancer by combining DNABERT-predicted disruption of transcription factor and splice sites with change in regulatory interaction strength. It was applied to germline WGS from 1,102 TCGA and CPTAC patients against 1000 Genomes controls.",
+      "key_points": [
+        "Moderately higher in adenocarcinoma and squamous patients than ancestry-matched controls (European AUC 0.65-0.78)",
+        "Prioritised loci map to PI3K-Akt, Wnt, DNA damage response and EMT programs",
+        "Separate scoring of smokers and non-smokers did not improve pooled separation"
+      ],
+      "data": "TCGA, CPTAC, 1000 Genomes",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.26.776836",
+      "date_added": "2026-12-31",
+      "published": "2026-12-30",
+      "title": "Repeat Enrichment Analysis of sequencing Datasets (READs) identifies transcription and repair dynamics of human satellites",
+      "authors": "Marselli V, Corda L, Black E, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.26.776836",
+      "url": "https://doi.org/10.64898/2026.12.26.776836",
+      "topics": [
+        "Methods",
+        "Computational"
+      ],
+      "summary": "READs is a multimapping-aware pipeline that quantifies repeat-associated enrichment in short-read data using curated annotations of the human repeatome, resolving over 96% of aligned reads to unique labels. Reanalysing public datasets, it profiles repeat DNA damage, nascent transcription and chromatin state.",
+      "key_points": [
+        "HSat1A and HSat1B emerge as damage hotspots with opposite break-signalling and repair dynamics",
+        "Repeat transcription persists through mitosis before distinct G1 trajectories",
+        "Finds a CENPA-gamma-satellite association and JQ1-induced BRD4 accumulation at HSat1B"
+      ],
+      "data": "",
+      "code": ""
+    },
+    {
+      "id": "10.64898/2026.12.24.776716",
+      "date_added": "2026-12-31",
+      "published": "2026-12-30",
+      "title": "SPINE: A scalable distribution-aware eQTL mapping statistical framework for heterogeneous cellular differentiation systems",
+      "authors": "Chatterjee S, Meshram S, Arunkumar G, et al.",
+      "venue": "bioRxiv",
+      "type": "Preprint",
+      "tier": null,
+      "doi": "10.64898/2026.12.24.776716",
+      "url": "https://doi.org/10.64898/2026.12.24.776716",
+      "topics": [
+        "Methods",
+        "Computational",
+        "Single-cell"
+      ],
+      "summary": "SPINE is a rank-based eQTL test that uses Wasserstein similarities between donors' pseudotime distributions, so uneven cell-state coverage across donors is handled without discretising pseudotime. It is an R package.",
+      "key_points": [
+        "Good calibration and competitive performance under static regulation in simulations; better recovery under dynamic regulation with uneven sampling",
+        "In cardiomyocyte and hepatocyte differentiation it found complementary associations, including GSTO1 and SMDT1"
+      ],
+      "data": "",
+      "code": "github.com/QuireMatics/SPINE"
+    },
     {
       "id": "10.1016/j.ccell.2026.12.002",
       "date_added": "2026-12-30",
@@ -38349,556 +38746,6 @@
       "key_points": [
         "Across pan-cancer genomes about three-quarters of clonal gains are punctuated multichromosomal events, most of them whole-genome duplication.",
         "The highest copy-number states arise in abrupt bursts around WGD, recurring at oncogenes."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.47391/JPMA-7ANOS-ABS-35",
-      "date_added": "2026-10-01",
-      "published": "2026-09-01",
-      "title": "En Bloc Resection of a Giant Sacrococcygeal Chordoma Presenting with Urinary Bladder Distension to the L4 Level: A Case Report",
-      "authors": "John S, Khaliq T, Brohi G, et al.",
-      "venue": "J Pak Med Assoc",
-      "type": "Article",
-      "tier": null,
-      "doi": "10.47391/JPMA-7ANOS-ABS-35",
-      "url": "https://doi.org/10.47391/JPMA-7ANOS-ABS-35",
-      "topics": [
-        "Chordoma",
-        "Clinical"
-      ],
-      "summary": "A 54-year-old man with a giant S3-S5 sacrococcygeal chordoma presented with urinary retention and bladder distension to L4. A nerve-sparing posterior en bloc resection with neuromonitoring gave an R0 resection and restored voiding.",
-      "key_points": [
-        "Bladder distension from mechanical outlet obstruction had not been described with sacrococcygeal chordoma.",
-        "Bilateral S1-S2 nerve roots were preserved and bowel and limb function stayed intact.",
-        "No recurrence at one-year follow-up."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.1016/j.ijrobp.2026.06.3078",
-      "date_added": "2026-10-01",
-      "published": "2026-09-25",
-      "title": "International Consensus Guidelines for Radiation Target Volume Delineation for Skull Base Chordoma - A Particle Therapy Co-operative Group Initiative",
-      "authors": "McDonald MW, Zhou J, Holtzman AL, et al.",
-      "venue": "Int J Radiat Oncol Biol Phys",
-      "type": "Article",
-      "tier": null,
-      "doi": "10.1016/j.ijrobp.2026.06.3078",
-      "url": "https://doi.org/10.1016/j.ijrobp.2026.06.3078",
-      "topics": [
-        "Chordoma",
-        "Clinical"
-      ],
-      "summary": "Fifteen particle-therapy radiation oncologists contoured three skull base chordoma cases, and a modified Delphi process turned the overlap into consensus target-volume guidelines. Preoperative tumour volumes were contoured consistently, while residual disease varied most.",
-      "key_points": [
-        "Preoperative GTV agreement was highest (mean Dice 0.85); residual GTV was lowest (0.45).",
-        "Intermediate-dose CTV should cover the tumour bed plus the rest of the clivus with a median 5 mm margin.",
-        "High-dose CTV covers bone and mucosa of the primary tumour bed and any residual disease."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.3390/curroncol33090569",
-      "date_added": "2026-10-01",
-      "published": "2026-09-20",
-      "title": "Pre-Spondylectomy Radiofrequency Ablation for Spinal Chordoma: An Illustrative Case and Systematic Review of Clinical Applications and Outcomes",
-      "authors": "Husbands H, Johnston D, Tharakan M, et al.",
-      "venue": "Curr Oncol",
-      "type": "Article",
-      "tier": null,
-      "doi": "10.3390/curroncol33090569",
-      "url": "https://doi.org/10.3390/curroncol33090569",
-      "topics": [
-        "Chordoma",
-        "Clinical"
-      ],
-      "summary": "A systematic review of 13 studies (33 patients) found that thermal ablation, mostly cryoablation or RFA, has been used for spinal and sacral chordoma before resection, as primary treatment, or for palliation. The authors add an L4 case treated with RFA before staged en bloc spondylectomy.",
-      "key_points": [
-        "Most reports described pain relief and few major complications.",
-        "The L4 case had no new neurological deficit or recurrence at 18 months.",
-        "Evidence is sparse and heterogeneous; ablation should not replace en bloc resection when that is safe."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.1038/s41592-026-03224-5",
-      "date_added": "2026-10-01",
-      "published": "2026-09-30",
-      "title": "CytoVI: deep generative modeling of antibody-based single cell data",
-      "authors": "Ingelfinger F, et al.",
-      "venue": "Nature Methods",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41592-026-03224-5",
-      "url": "https://doi.org/10.1038/s41592-026-03224-5",
-      "topics": [
-        "Methods",
-        "Computational",
-        "Single-cell",
-        "Machine learning"
-      ],
-      "summary": "CytoVI is a probabilistic generative model for flow cytometry, mass cytometry and CITE-seq protein data. One model handles embedding, batch correction, imputation, differential protein testing and cell annotation.",
-      "key_points": [
-        "Used to build a B-cell maturation atlas covering 350 proteins.",
-        "Found disease-associated T-cell states in B-cell non-Hodgkin lymphoma.",
-        "Open source in scvi-tools."
-      ],
-      "data": "",
-      "code": "scvi-tools.org"
-    },
-    {
-      "id": "10.1038/s41592-026-03212-9",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "ResolVI: addressing noise and bias in spatial transcriptomics",
-      "authors": "Ergen C, et al.",
-      "venue": "Nature Methods",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41592-026-03212-9",
-      "url": "https://doi.org/10.1038/s41592-026-03212-9",
-      "topics": [
-        "Methods",
-        "Computational",
-        "Spatial",
-        "Machine learning"
-      ],
-      "summary": "resolVI is a probabilistic model that runs after any cell segmentation tool on subcellular-resolution spatial data. It corrects molecule-to-cell misassignment, batch effects and other nuisance factors.",
-      "key_points": [
-        "Improves separation of cell states and detection of subtle spatial expression changes.",
-        "Works with any segmentation method.",
-        "Enables integration across spatial datasets."
-      ],
-      "data": "",
-      "code": "scvi-tools"
-    },
-    {
-      "id": "10.1038/s41556-026-02067-8",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "The dual-enhanced graph learning framework DePass allows paired data integration in single-cell and spatial multiomics",
-      "authors": "Li W, et al.",
-      "venue": "Nature Cell Biology",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41556-026-02067-8",
-      "url": "https://doi.org/10.1038/s41556-026-02067-8",
-      "topics": [
-        "Methods",
-        "Computational",
-        "Multi-omics",
-        "Benchmarking"
-      ],
-      "summary": "DePass is a graph-learning framework that couples denoising and integration for paired single-cell and spatial multi-omics. It was benchmarked on 6 modalities, 9 tissues and 13 platforms, and applied to in-house colorectal cancer data.",
-      "key_points": [
-        "Iterative denoise-and-integrate design.",
-        "Superior integration accuracy across a broad benchmark.",
-        "Revealed immune niche substructure and spatial heterogeneity in colorectal cancer."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.1038/s41588-026-02756-y",
-      "date_added": "2026-10-01",
-      "published": "2026-09-30",
-      "title": "ArchMap is a web-based platform for reference-based analysis of single-cell datasets",
-      "authors": "Lotfollahi M, et al.",
-      "venue": "Nature Genetics",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41588-026-02756-y",
-      "url": "https://doi.org/10.1038/s41588-026-02756-y",
-      "topics": [
-        "Methods",
-        "Computational",
-        "Single-cell",
-        "Resource"
-      ],
-      "summary": "ArchMap is a no-code web platform for mapping query single-cell data onto integrated reference atlases and annotating cell types automatically. It supports collaborative use and extension of atlases such as the Human Cell Atlas.",
-      "key_points": [
-        "Lowers the compute and expertise barrier to reference mapping.",
-        "Automated cell-type annotation against integrated references.",
-        "Reference atlases can be extended by users."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.1038/s41586-026-10836-6",
-      "date_added": "2026-10-01",
-      "published": "2026-09-23",
-      "title": "Single-nucleus transcriptome-wide association study of human brain disorders",
-      "authors": "Venkatesh S, et al.",
-      "venue": "Nature",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41586-026-10836-6",
-      "url": "https://doi.org/10.1038/s41586-026-10836-6",
-      "topics": [
-        "Methods",
-        "Computational",
-        "Single-cell",
-        "Multi-omics"
-      ],
-      "summary": "The authors built cell-type-specific models that impute genetically regulated expression from PsychAD single-nucleus data, then applied them to neuropsychiatric and neurodegenerative GWAS. The models revealed gene-trait associations that bulk tissue models miss.",
-      "key_points": [
-        "Thousands of associations were not visible in bulk-tissue TWAS.",
-        "Results were replicated across ancestries in the Million Veteran Program.",
-        "Purely computational, built on existing single-nucleus and GWAS data."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.1038/s41588-026-02753-1",
-      "date_added": "2026-10-01",
-      "published": "2026-09-23",
-      "title": "Genetic factor analysis for characterizing phenome-wide patterns of genetic pleiotropy",
-      "authors": "Morrison J, et al.",
-      "venue": "Nature Genetics",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41588-026-02753-1",
-      "url": "https://doi.org/10.1038/s41588-026-02753-1",
-      "topics": [
-        "Methods",
-        "Computational",
-        "Machine learning"
-      ],
-      "summary": "Genetic factor analysis (GFA) is a multi-phenotype method that finds shared patterns of association across traits. It chooses the number of factors automatically, handles overlapping samples and allows non-orthogonal factors.",
-      "key_points": [
-        "Decomposed 22 coronary artery disease and type 2 diabetes risk factors into 15 pleiotropic components.",
-        "Improved multivariable Mendelian randomization.",
-        "Applied to blood-cell traits."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.1038/s41588-026-02758-w",
-      "date_added": "2026-10-01",
-      "published": "2026-09-30",
-      "title": "Single-cell profiling and genetic regulation of alternative polyadenylation in the human brain",
-      "authors": "Nan J, et al.",
-      "venue": "Nature Genetics",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41588-026-02758-w",
-      "url": "https://doi.org/10.1038/s41588-026-02758-w",
-      "topics": [
-        "RNA biology",
-        "Single-cell",
-        "Isoforms",
-        "Multi-omics"
-      ],
-      "summary": "A single-cell atlas of alternative polyadenylation (APA) built from about 2 million cells across 379 aged human brains. Mapping cell-type 3'aQTLs for 4,288 genes linked 168 GWAS loci to 3' UTR choice.",
-      "key_points": [
-        "Only 17.5% of these GWAS loci are shared with eQTLs, so APA adds distinct information.",
-        "3'aQTLs colocalise with pQTLs more than eQTLs do.",
-        "The SNCA 3' UTR choice changes mRNA localisation."
-      ],
-      "data": "",
-      "code": "",
-      "figure": {
-        "kind": "illustration",
-        "src": "img/10.1038_s41588-026-02758-w.svg",
-        "caption": "A 3′aQTL changes which poly(A) site is used, mapped per brain cell type; these GWAS loci overlap little with eQTLs.",
-        "credit": "Illustration drawn by Claude from the abstract, not a figure from the paper"
-      }
-    },
-    {
-      "id": "10.1158/2159-8290.CD-25-1779",
-      "date_added": "2026-10-01",
-      "published": "2026-09-29",
-      "title": "Peripheral Blood as the Sole Source for Cancer Neoantigen and Reactive T-Cell Discovery",
-      "authors": "Garcia-Garijo A, et al.",
-      "venue": "Cancer Discovery",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1158/2159-8290.CD-25-1779",
-      "url": "https://doi.org/10.1158/2159-8290.CD-25-1779",
-      "topics": [
-        "Cancer genomics",
-        "Immuno-oncology",
-        "Clinical",
-        "Multi-omics"
-      ],
-      "summary": "Neoantigens were predicted from cell-free DNA exome sequencing, and reactive T cells were isolated from blood by PD-1/CD39 co-expression. In 8 patients the blood-only pipeline recovered most biopsy-derived neoantigens and found extra ones.",
-      "key_points": [
-        "Needs no tumour biopsy.",
-        "Roughly half of 69 metastatic patients may be eligible.",
-        "Combines cfDNA genomics with T-cell reactivity."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.1038/s41588-026-02745-1",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "Divergent medulloblastoma chromatin states disclose KDM2B as a selective dependency",
-      "authors": "Tao R, et al.",
-      "venue": "Nature Genetics",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41588-026-02745-1",
-      "url": "https://doi.org/10.1038/s41588-026-02745-1",
-      "topics": [
-        "Cancer genomics",
-        "Epigenomics",
-        "Multi-omics"
-      ],
-      "summary": "Integrating histone marks, mutations, methylation and transcriptomes across medulloblastoma subgroups showed a bivalent enhancer state at neurodevelopmental promoters in Group 3/4. KDM2B emerged as a selective dependency.",
-      "key_points": [
-        "Aberrant KDM2B binding recruits PRC1 and PRC2 and represses neuronal differentiation.",
-        "Knockout or degradation of KDM2B suppresses growth in vitro and in vivo.",
-        "Combines new chromatin profiling with computational integration."
-      ],
-      "data": "",
-      "code": "",
-      "figure": {
-        "kind": "illustration",
-        "src": "img/10.1038_s41588-026-02745-1.svg",
-        "caption": "KDM2B binds bivalent neuronal promoters in Group 3/4 tumours and recruits PRC1/PRC2; losing KDM2B slows growth.",
-        "credit": "Illustration drawn by Claude from the abstract, not a figure from the paper"
-      }
-    },
-    {
-      "id": "10.1038/s41586-026-11048-8",
-      "date_added": "2026-10-01",
-      "published": "2026-09-23",
-      "title": "MMEJ repair of breaks at TA repeats maintains ecDNA and cancer fitness",
-      "authors": "Billing D, et al.",
-      "venue": "Nature",
-      "type": "Article",
-      "tier": 1,
-      "doi": "10.1038/s41586-026-11048-8",
-      "url": "https://doi.org/10.1038/s41586-026-11048-8",
-      "topics": [
-        "Cancer genomics",
-        "Structural variants",
-        "Copy number"
-      ],
-      "summary": "Inhibiting microhomology-mediated end joining (MMEJ) selectively depletes extrachromosomal DNA (ecDNA). TA-rich loci on ecDNA are break hotspots, protected by FANCM and repaired through ERCC1-ERCC4 and Pol theta.",
-      "key_points": [
-        "Single-cell whole-genome sequencing and human tumours show ecDNA rearrangement breakpoints at TA repeats.",
-        "Pol theta inhibition destabilises ecDNA.",
-        "Points to a therapeutic vulnerability of ecDNA-bearing cancers."
-      ],
-      "data": "",
-      "code": "",
-      "figure": {
-        "kind": "illustration",
-        "src": "img/10.1038_s41586-026-11048-8.svg",
-        "caption": "Breaks at TA repeats on ecDNA are repaired by MMEJ; blocking Pol θ loses the ecDNA and the cells' growth advantage.",
-        "credit": "Illustration drawn by Claude from the abstract, not a figure from the paper"
-      }
-    },
-    {
-      "id": "10.64898/2026.09.18.752791",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "PeakATail: precision-first poly(A)-site calling and calibrated alternative polyadenylation analysis in single-cell RNA-seq",
-      "authors": "Tabat AA, Zendeh EB, Kaymaz Y",
-      "venue": "bioRxiv",
-      "type": "Preprint",
-      "tier": null,
-      "doi": "10.64898/2026.09.18.752791",
-      "url": "https://doi.org/10.64898/2026.09.18.752791",
-      "topics": [
-        "RNA biology",
-        "Computational",
-        "Single-cell",
-        "Isoforms"
-      ],
-      "summary": "PeakATail calls polyadenylation sites from single-cell reads that still carry part of the poly(A) tail and ranks them by supporting molecules. It pairs them with a differential test whose false-positive rate was measured on shuffled labels.",
-      "key_points": [
-        "71-83% of calls fall within 100 bases of a curated atlas.",
-        "Cell-type switches replicated across twelve lung cancer patients and none appeared in shuffled-label runs.",
-        "Built for precision, at a cost to sensitivity; one pre-registered target was missed."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.64898/2026.09.21.753192",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "FlowMap: Geometry Dynamics Consistent Embedding of RNA Velocity for Interpretable Cellular Trajectories",
-      "authors": "Hu J, Singh H, Das J, et al.",
-      "venue": "bioRxiv",
-      "type": "Preprint",
-      "tier": null,
-      "doi": "10.64898/2026.09.21.753192",
-      "url": "https://doi.org/10.64898/2026.09.21.753192",
-      "topics": [
-        "Methods",
-        "Computational",
-        "Single-cell",
-        "Machine learning"
-      ],
-      "summary": "FlowMap jointly learns a low-dimensional manifold of gene expression and constrains RNA velocity to follow its local geometry. This gives coherent, denoised cellular trajectories.",
-      "key_points": [
-        "Recovers continuous progressions, branching, cycles and stable-like states.",
-        "Highlights genes and programs involved in development.",
-        "Extends to spatial transcriptomics."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.64898/2026.09.20.752979",
-      "date_added": "2026-10-01",
-      "published": "2026-09-25",
-      "title": "Copy number signatures in targeted gene panels associate with patient outcomes in routine clinical data",
-      "authors": "Netz E, Moris C, Hasanovic A, et al.",
-      "venue": "bioRxiv",
-      "type": "Preprint",
-      "tier": null,
-      "doi": "10.64898/2026.09.20.752979",
-      "url": "https://doi.org/10.64898/2026.09.20.752979",
-      "topics": [
-        "Cancer genomics",
-        "Computational",
-        "Copy number",
-        "Clinical"
-      ],
-      "summary": "Copy-number signatures were recovered from targeted gene panels in two real-world cohorts of 1,726 patients across 62 tumour types. They recapitulated genome-wide signature associations and tracked survival in ovarian, pancreatic and colorectal cancer.",
-      "key_points": [
-        "Links to homologous recombination deficiency and TP53 alterations were reproduced.",
-        "In ovarian cancer, CN2 tracked CCNE1 amplification and shorter survival under paclitaxel/carboplatin, validated in an independent SNP-array cohort.",
-        "The underlying data are public."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.64898/2026.09.23.753593",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "Somatic DDX41 mutations confer neomorphic splicing activity in the pathogenesis of myelodysplastic neoplasms",
-      "authors": "Venkataraman R, Puccio N, Hsueh T-Y, et al.",
-      "venue": "bioRxiv",
-      "type": "Preprint",
-      "tier": null,
-      "doi": "10.64898/2026.09.23.753593",
-      "url": "https://doi.org/10.64898/2026.09.23.753593",
-      "topics": [
-        "RNA biology",
-        "Splicing"
-      ],
-      "summary": "Hotspot somatic DDX41 mutations (R525H, G530D) behave as gain-of-function alleles that drive widespread splicing changes, unlike germline mutations. DDX41-R525H binds RNA more tightly, and its aberrantly spliced targets overlap its binding.",
-      "key_points": [
-        "SEPTIN7 mis-splicing creates a premature stop codon and lowers protein level.",
-        "SEPTIN7 mis-splicing was seen in CD34+ cells only from patients with both germline and somatic DDX41 mutations.",
-        "Consistent across isogenic AML lines, mouse progenitors and patient cells."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.64898/2026.09.18.752546",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "Ultra-fast and scalable high-resolution full-length single-cell RNA sequencing using CHART-seq",
-      "authors": "Zhang W, Chen A, Ye K, et al.",
-      "venue": "bioRxiv",
-      "type": "Preprint",
-      "tier": null,
-      "doi": "10.64898/2026.09.18.752546",
-      "url": "https://doi.org/10.64898/2026.09.18.752546",
-      "topics": [
-        "Methods",
-        "Single-cell",
-        "Isoforms"
-      ],
-      "summary": "CHART-seq uses orthogonally indexed Tn5 complexes on RNA/cDNA heteroduplexes so samples can be pooled early, up to 96 cells per library. Library prep takes about 3 hours at under US$1 per cell.",
-      "key_points": [
-        "Detected more genes and annotated isoforms than Smart-seq2, Smart-seq3, Flash-seq and SHERRY2 at matched depth.",
-        "Compatible with 384-well expansion.",
-        "The biological findings in vascular smooth muscle cells are exploratory (no independent replicates)."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.64898/2026.09.18.752721",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "An open imaging and AI resource enabling unbiased quantification of extrachromosomal DNA at scale",
-      "authors": "Behnamie P, Summers R, Chen J, et al.",
-      "venue": "bioRxiv",
-      "type": "Preprint",
-      "tier": null,
-      "doi": "10.64898/2026.09.18.752721",
-      "url": "https://doi.org/10.64898/2026.09.18.752721",
-      "topics": [
-        "Cancer genomics",
-        "Resource",
-        "Benchmarking",
-        "Machine learning"
-      ],
-      "summary": "The authors release 2,986 metaphase FISH image sets with manual annotations and benchmarks for ecDNA quantification. Comparing rule-based, deep-learning and probabilistic methods exposed count-dependent underestimation, which motivated the new method ecCount.",
-      "key_points": [
-        "ecCount reaches an object-level F1 of 0.939 on held-out images with minimal count bias.",
-        "Images, annotations, retrainable models and workflows are shared.",
-        "Mixed: new imaging data plus computational methods."
-      ],
-      "data": "",
-      "code": ""
-    },
-    {
-      "id": "10.64898/2026.03.09.710580",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "STAR Suite: Integrating transcriptomics through AI software engineering in the NIH MorPhiC consortium",
-      "authors": "Hung L-H, Yeung KY",
-      "venue": "bioRxiv",
-      "type": "Preprint",
-      "tier": null,
-      "doi": "10.64898/2026.03.09.710580",
-      "url": "https://doi.org/10.64898/2026.03.09.710580",
-      "topics": [
-        "Methods",
-        "Computational",
-        "Single-cell",
-        "Resource"
-      ],
-      "summary": "STAR Suite folds trimming, feature-barcode assignment, probe handling, SLAM-seq analysis and quantification into the STAR codebase as a drop-in executable. It handles bulk RNA-seq, scRNA-seq, Perturb-seq, 10x Flex and SLAM-seq.",
-      "key_points": [
-        "Up to 41-fold faster than Cell Ranger 9.0.1 on Flex, with high concordance (gene-level correlation 0.98-1.0).",
-        "First open-source Perturb-seq feature-barcode processing at production scale, per the authors.",
-        "Built through a human-directed, AI-implemented workflow; MIT licence."
-      ],
-      "data": "",
-      "code": "MIT-licensed source (see paper)"
-    },
-    {
-      "id": "10.64898/2026.03.29.707813",
-      "date_added": "2026-10-01",
-      "published": "2026-09-24",
-      "title": "Evaluating the reliability of tools for mRNA annotation and IRES studies",
-      "authors": "May GE, Akirtava C, McManus J",
-      "venue": "bioRxiv",
-      "type": "Preprint",
-      "tier": null,
-      "doi": "10.64898/2026.03.29.707813",
-      "url": "https://doi.org/10.64898/2026.03.29.707813",
-      "topics": [
-        "RNA biology",
-        "Benchmarking"
-      ],
-      "summary": "The authors show that back-splicing circRNA plasmids create linear mRNA artifacts that give false-positive cellular IRES signals. Orthogonal assays validated with viral IRESes found no activity in putative cellular IRESes.",
-      "key_points": [
-        "smFISH and qRT-PCR can misidentify nuclear ncRNAs as mRNAs.",
-        "A single-molecule sequencing assay is validated for identifying mRNA 5' ends.",
-        "A response to proposed approaches for IRES studies."
       ],
       "data": "",
       "code": ""
