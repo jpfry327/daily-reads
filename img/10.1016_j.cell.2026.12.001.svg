@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Noto Sans, Arial, sans-serif">
+<rect width="640" height="400" fill="#fff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#2B3138">Tissue pQTLs vs plasma pQTLs</text>
+<!-- left: tissue proteomes -->
+<rect x="24" y="56" width="180" height="250" rx="12" fill="#F4F6F8" stroke="#8A949E" stroke-width="3"/>
+<text x="114" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">5 GTEx tissues</text>
+<text x="114" y="98" text-anchor="middle" font-size="13" fill="#2B3138">720 specimens</text>
+<g fill="#E8F0FA" stroke="#1E5FA8" stroke-width="2.5">
+<rect x="44" y="114" width="140" height="28" rx="6"/><rect x="44" y="150" width="140" height="28" rx="6"/><rect x="44" y="186" width="140" height="28" rx="6"/>
+</g>
+<text x="114" y="133" text-anchor="middle" font-size="13" fill="#1E5FA8">protein levels</text>
+<text x="114" y="169" text-anchor="middle" font-size="13" fill="#1E5FA8">genotype</text>
+<text x="114" y="205" text-anchor="middle" font-size="13" fill="#1E5FA8">sex and age</text>
+<rect x="44" y="230" width="140" height="56" rx="6" fill="#FBEAEC" stroke="#C8323F" stroke-width="2.5"/>
+<text x="114" y="254" text-anchor="middle" font-size="13" fill="#C8323F">matched RNA-seq:</text>
+<text x="114" y="272" text-anchor="middle" font-size="13" fill="#C8323F">weak match to protein</text>
+<!-- arrows -->
+<path d="M206 130 H258" stroke="#3C9A2E" stroke-width="3"/><polygon points="256,122 272,130 256,138" fill="#3C9A2E"/>
+<path d="M206 230 H258" stroke="#C8323F" stroke-width="3" stroke-dasharray="6 4"/><polygon points="256,222 272,230 256,238" fill="#C8323F"/>
+<!-- right top: cis -->
+<rect x="278" y="56" width="340" height="110" rx="12" fill="#fff" stroke="#3C9A2E" stroke-width="3"/>
+<text x="448" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#3C9A2E">Nearly 2,000 cis-pQTLs</text>
+<text x="448" y="102" text-anchor="middle" font-size="13" fill="#2B3138">shared across tissues</text>
+<g fill="#3C9A2E"><circle cx="370" cy="134" r="14"/><circle cx="410" cy="134" r="14"/><circle cx="450" cy="134" r="14"/><circle cx="490" cy="134" r="14"/><circle cx="530" cy="134" r="14"/></g>
+<path d="M384 134 H396 M424 134 H436 M464 134 H476 M504 134 H516" stroke="#fff" stroke-width="3"/>
+<!-- right bottom: plasma -->
+<rect x="278" y="190" width="340" height="116" rx="12" fill="#fff" stroke="#D98A00" stroke-width="3"/>
+<text x="448" y="216" text-anchor="middle" font-size="14" font-weight="700" fill="#D98A00">Tissue-plasma gap</text>
+<text x="448" y="236" text-anchor="middle" font-size="13" fill="#2B3138">plasma trans-pQTLs transfer less</text>
+<rect x="336" y="252" width="90" height="38" rx="8" fill="#FFF6E0" stroke="#D98A00" stroke-width="2.5"/>
+<text x="381" y="276" text-anchor="middle" font-size="13" fill="#2B3138">plasma</text>
+<path d="M430 271 H464" stroke="#8A949E" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="447" y="264" text-anchor="middle" font-size="16" font-weight="700" fill="#C8323F">✕</text>
+<rect x="470" y="252" width="90" height="38" rx="8" fill="#E8F0FA" stroke="#1E5FA8" stroke-width="2.5"/>
+<text x="515" y="276" text-anchor="middle" font-size="13" fill="#2B3138">tissue</text>
+<!-- bottom takeaway -->
+<rect x="24" y="328" width="594" height="48" rx="10" fill="#FFF6E0" stroke="#D98A00" stroke-width="3"/>
+<text x="321" y="357" text-anchor="middle" font-size="14" font-weight="700" fill="#2B3138">A resource for interpreting GWAS loci</text>
+</svg>
